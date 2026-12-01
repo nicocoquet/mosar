@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generated_at": "2026-10-30T04:46:54+00:00",
+    "generated_at": "2026-12-01T13:48:31+00:00",
     "cluster_id": 146,
     "mirabel_active_titles": 196,
     "mirabel_unique_reviews": 196,
     "mosar_source": "XLSX Mosar",
-    "mosar_ids": 196,
+    "mosar_ids": 193,
     "matched_ids": [
       22,
       28,
@@ -81,7 +81,6 @@
       1588,
       1600,
       1604,
-      1607,
       1744,
       1826,
       1849,
@@ -166,7 +165,6 @@
       14206,
       14231,
       14234,
-      14830,
       15743,
       17811,
       17917,
@@ -201,11 +199,10 @@
       27695,
       27696,
       27697,
-      27698,
-      27765
+      27698
     ],
-    "matched_count": 196,
-    "mirabel_without_mosar_count": 0,
+    "matched_count": 193,
+    "mirabel_without_mosar_count": 3,
     "mosar_outside_cluster_ids": [],
     "duplicate_active_title_review_ids": []
   },
@@ -275,7 +272,7 @@
         "issn_print_present": false,
         "issn_electronic_present": true,
         "perimetre": [
-          "MSH Mondes"
+          "Non renseigné"
         ],
         "laboratoires": [
           "MSH Mondes (UAR 3225)"
@@ -346,7 +343,7 @@
         "issn_print_present": false,
         "issn_electronic_present": true,
         "perimetre": [
-          "MSH Mondes"
+          "Non renseigné"
         ],
         "laboratoires": [
           "MSH Mondes (UAR 3225)"
@@ -498,7 +495,8 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "MSH Mondes"
+          "Université Paris Nanterre",
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [
           "MSH Mondes (UAR 3225)"
@@ -661,7 +659,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "MSH Mondes"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [
           "MSH Mondes (UAR 3225)"
@@ -735,7 +733,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "MSH Mondes"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [
           "MSH Mondes (UAR 3225)"
@@ -805,7 +803,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "MSH Mondes"
+          "Non renseigné"
         ],
         "laboratoires": [
           "MSH Mondes (UAR 3225)"
@@ -897,7 +895,8 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "MSH Mondes"
+          "Université Paris Nanterre",
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [
           "MSH Mondes (UAR 3225)"
@@ -989,7 +988,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "MSH Mondes"
+          "Non renseigné"
         ],
         "laboratoires": [
           "MSH Mondes (UAR 3225)"
@@ -1087,7 +1086,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "MSH Mondes"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [
           "MSH Mondes (UAR 3225)"
@@ -1155,7 +1154,6 @@
         "issn_print_present": false,
         "issn_electronic_present": true,
         "perimetre": [
-          "MSH Mondes",
           "Université Paris Nanterre"
         ],
         "laboratoires": [
@@ -1260,7 +1258,7 @@
       ],
       "country": null,
       "periodicity": "semestriel",
-      "publication_format": "Papier et numérique",
+      "publication_format": "Numérique",
       "publication_fees": null,
       "labels": [
         "DDH diamond journal"
@@ -1455,7 +1453,8 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Université Paris Nanterre"
+          "Université Paris Nanterre",
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [
           "La Contemporaine"
@@ -1622,7 +1621,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "MSH Mondes"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [
           "MSH Mondes (UAR 3225)"
@@ -1707,6 +1706,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
+          "Université Paris Nanterre",
           "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [
@@ -1880,13 +1880,14 @@
       "mosar": {
         "proximity_level": "1",
         "open_access": "Accès ouvert",
-        "discipline": "Économie",
+        "discipline": "Pluridisciplinaire",
         "editorial_structure": "éditeur public",
         "licence": "CC BY-NC-ND 4.0",
         "licence_mentioned": "oui",
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
+          "Université Paris Nanterre",
           "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
@@ -1894,7 +1895,7 @@
         "diffuseurs_numeriques": [
           "OpenEdition Journals"
         ],
-        "discipline_normalized": "Économie, gestion, finance, marketing",
+        "discipline_normalized": "Pluridisciplinaire",
         "editorial_structure_normalized": "Éditeur public",
         "licence_normalized": "Licence Creative Commons"
       }
@@ -2143,7 +2144,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "MSH Mondes"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [
           "MSH Mondes (UAR 3225)"
@@ -2315,7 +2316,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "MSH Mondes"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [
           "MSH Mondes (UAR 3225)"
@@ -2533,7 +2534,8 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Université Paris Nanterre"
+          "Université Paris Nanterre",
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [
           "Laboratoire de sociologie, philosophie et anthropologie politiques (Sophiapol, EA 3932)"
@@ -2737,7 +2739,7 @@
         "fre"
       ],
       "publishers": [
-        "Dispositifs d'Information et de Communication à l'Ère Numérique (Dicen-IdF)"
+        "Association éditions Pluriverse"
       ],
       "country": null,
       "periodicity": "semestriel",
@@ -2756,7 +2758,7 @@
         "proximity_level": "2",
         "open_access": "Accès restreint",
         "discipline": "Information-communication",
-        "editorial_structure": "organisme de recherche public",
+        "editorial_structure": "association",
         "licence": "Tous droits réservés",
         "licence_mentioned": "oui",
         "issn_print_present": false,
@@ -2765,14 +2767,20 @@
           "Université Paris Nanterre"
         ],
         "laboratoires": [
-          "Dispositifs d'information et de communication à l'ère numérique (Dicen-IdF, EA 7339)"
+          "Dispositifs d'information et de communication à l'ère numérique (Dicen, EA 7339)",
+          "Pôle de recherche Francophonies, Interculturel, Communication, Sociolinguistique (PREFICS, EA 7469)",
+          "Communications, Médiations, Organisations, Savoirs (CIMEOS, UR 4177) de l'université Bourgogne Europe",
+          "Paragraphe (EA 349)",
+          "Médiations, Informations, Communication, Arts (MICA, UR 4426)"
         ],
-        "associations": [],
+        "associations": [
+          "éditions Pluriverse"
+        ],
         "diffuseurs_numeriques": [
           "Cairn.info"
         ],
         "discipline_normalized": "Information-communication",
-        "editorial_structure_normalized": "Organisme de recherche public",
+        "editorial_structure_normalized": "Association",
         "licence_normalized": "Tous droits réservés"
       }
     },
@@ -3049,7 +3057,8 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Université Paris Nanterre"
+          "Université Paris Nanterre",
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -3275,7 +3284,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Université Paris 1 Panthéon-Sorbonne"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [
           "Études romanes (EA 369)"
@@ -3287,97 +3296,6 @@
         "discipline_normalized": "Littérature",
         "editorial_structure_normalized": "Organisme de recherche public",
         "licence_normalized": "Tous droits réservés"
-      }
-    },
-    {
-      "mirabel_id": 659,
-      "title": "Cybergeo",
-      "subtitle": "european journal of geography",
-      "mirabel_title": "Cybergeo : Revue européenne de géographie",
-      "sigle": "",
-      "issn": [
-        "1278-3366"
-      ],
-      "issn_details": [
-        {
-          "issn": "1278-3366",
-          "support": "electronique"
-        }
-      ],
-      "languages": [
-        "fre",
-        "eng",
-        "ita",
-        "spa",
-        "ger",
-        "por",
-        "gre"
-      ],
-      "publishers": [
-        "Géographie-cités"
-      ],
-      "country": null,
-      "periodicity": "parution continue",
-      "publication_format": "Numérique",
-      "publication_fees": null,
-      "labels": [
-        "DDH diamond journal"
-      ],
-      "is_diamond": true,
-      "references": {
-        "ROAD": {
-          "label": "ROAD",
-          "url": "http://road.issn.org/issn/1278-3366"
-        },
-        "DOAJ": {
-          "label": "DOAJ",
-          "url": "https://doaj.org/toc/1278-3366"
-        },
-        "DDH": {
-          "label": "DDH",
-          "url": "https://ddh.diamas.org/en/journals/2997"
-        },
-        "Wikidata": {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q3008153"
-        },
-        "Wikipédia": {
-          "label": "Wikipédia",
-          "url": "https://fr.wikipedia.org/wiki/Cybergeo"
-        }
-      },
-      "ddh": {
-        "url": "https://ddh.diamas.org/en/journals/2997",
-        "label": "DDH"
-      },
-      "themes": [
-        "Cultures et sociétés",
-        "Géographie, cartographie"
-      ],
-      "journal_url": "https://journals.openedition.org/cybergeo",
-      "mirabel_url": "https://reseau-mirabel.info/revue/659",
-      "mosar": {
-        "proximity_level": "2",
-        "open_access": "Accès ouvert",
-        "discipline": "Géographie",
-        "editorial_structure": "organisme de recherche public",
-        "licence": "CC BY",
-        "licence_mentioned": "oui",
-        "issn_print_present": false,
-        "issn_electronic_present": true,
-        "perimetre": [
-          "Université Paris 1 Panthéon-Sorbonne"
-        ],
-        "laboratoires": [
-          "Géographie-cités (UMR 8504)"
-        ],
-        "associations": [],
-        "diffuseurs_numeriques": [
-          "OpenEdition Journals"
-        ],
-        "discipline_normalized": "Géographie",
-        "editorial_structure_normalized": "Organisme de recherche public",
-        "licence_normalized": "Licence Creative Commons"
       }
     },
     {
@@ -3963,6 +3881,77 @@
       }
     },
     {
+      "mirabel_id": 1571,
+      "title": "Monde(s)",
+      "subtitle": "Histoire, Espaces, Relations",
+      "mirabel_title": "Monde(s) : histoire, espaces, relations",
+      "sigle": "",
+      "issn": [
+        "2261-6268",
+        "2260-7927"
+      ],
+      "issn_details": [
+        {
+          "issn": "2261-6268",
+          "support": "papier"
+        },
+        {
+          "issn": "2260-7927",
+          "support": "electronique"
+        }
+      ],
+      "languages": [
+        "fre"
+      ],
+      "publishers": [
+        "Presses universitaires de Rennes"
+      ],
+      "country": null,
+      "periodicity": "semestriel",
+      "publication_format": "Papier et numérique",
+      "publication_fees": null,
+      "labels": [],
+      "is_diamond": false,
+      "references": {
+        "Wikidata": {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q96716175"
+        }
+      },
+      "ddh": null,
+      "themes": [
+        "Histoire",
+        "Sciences politiques"
+      ],
+      "journal_url": "https://shs.cairn.info/revue-mondes",
+      "mirabel_url": "https://reseau-mirabel.info/revue/1571",
+      "mosar": {
+        "proximity_level": "2",
+        "open_access": "Accès ouvert",
+        "discipline": "Histoire",
+        "editorial_structure": "éditeur public",
+        "licence": "Tous droits réservés",
+        "licence_mentioned": "oui",
+        "issn_print_present": true,
+        "issn_electronic_present": true,
+        "perimetre": [
+          "Université Paris 1 Panthéon-Sorbonne"
+        ],
+        "laboratoires": [
+          "Sorbonne – Identités, relations internationales et civilisations de l'Europe (SIRICE, UMR 8138)"
+        ],
+        "associations": [
+          "Association de géographes français (AGF)"
+        ],
+        "diffuseurs_numeriques": [
+          "Cairn.info"
+        ],
+        "discipline_normalized": "Histoire",
+        "editorial_structure_normalized": "Éditeur public",
+        "licence_normalized": "Tous droits réservés"
+      }
+    },
+    {
       "mirabel_id": 768,
       "title": "Mètis",
       "subtitle": "Anthropologie des mondes grecs et romains",
@@ -4326,64 +4315,6 @@
       }
     },
     {
-      "mirabel_id": 27765,
-      "title": "Pratiques picturales",
-      "subtitle": "peindre, regarder, énoncer",
-      "mirabel_title": "Pratiques picturales",
-      "sigle": "",
-      "issn": [
-        "2677-2752"
-      ],
-      "issn_details": [
-        {
-          "issn": "2677-2752",
-          "support": "papier"
-        }
-      ],
-      "languages": [
-        "fre"
-      ],
-      "publishers": [
-        "Institut Acte"
-      ],
-      "country": null,
-      "periodicity": "irrégulier",
-      "publication_format": "Numérique",
-      "publication_fees": null,
-      "labels": [],
-      "is_diamond": false,
-      "references": {},
-      "ddh": null,
-      "themes": [
-        "Arts visuels"
-      ],
-      "journal_url": "https://pratiques-picturales.net/",
-      "mirabel_url": "https://reseau-mirabel.info/revue/27765",
-      "mosar": {
-        "proximity_level": "2",
-        "open_access": "Accès ouvert",
-        "discipline": "Arts",
-        "editorial_structure": "organisme de recherche public",
-        "licence": "Tous droits réservés",
-        "licence_mentioned": "oui",
-        "issn_print_present": false,
-        "issn_electronic_present": false,
-        "perimetre": [
-          "Université Paris 1 Panthéon-Sorbonne"
-        ],
-        "laboratoires": [
-          "Arts, Créations, Théories, Esthétique (Acte, UR 7539)"
-        ],
-        "associations": [],
-        "diffuseurs_numeriques": [
-          "site web de la revue"
-        ],
-        "discipline_normalized": "Arts",
-        "editorial_structure_normalized": "Organisme de recherche public",
-        "licence_normalized": "Tous droits réservés"
-      }
-    },
-    {
       "mirabel_id": 696,
       "title": "Revue d'histoire du XIXe siècle",
       "subtitle": "",
@@ -4716,8 +4647,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Université Paris Nanterre",
-          "Université Paris 1 Panthéon-Sorbonne"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [
           "Institutions et dynamiques historiques de l'économie et de la société (IDHE.S, 8533)"
@@ -5086,7 +5016,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -5148,7 +5078,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -5216,7 +5146,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -5290,7 +5220,8 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre",
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -5364,7 +5295,8 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Université Paris Nanterre"
+          "Université Paris Nanterre",
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [
@@ -5429,6 +5361,7 @@
         "issn_print_present": false,
         "issn_electronic_present": true,
         "perimetre": [
+          "Université Paris Nanterre",
           "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
@@ -5568,7 +5501,6 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "MSH Mondes",
           "Université Paris Nanterre",
           "Université Paris 1 Panthéon-Sorbonne"
         ],
@@ -5745,7 +5677,8 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Université Paris Nanterre"
+          "Université Paris Nanterre",
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -5821,7 +5754,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -5893,7 +5826,7 @@
         "issn_print_present": false,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [
@@ -5939,7 +5872,12 @@
       "publication_fees": null,
       "labels": [],
       "is_diamond": false,
-      "references": {},
+      "references": {
+        "Wikidata": {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q15753944"
+        }
+      },
       "ddh": null,
       "themes": [
         "Philosophie"
@@ -5956,7 +5894,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -5996,7 +5934,7 @@
       ],
       "country": null,
       "periodicity": "semestriel",
-      "publication_format": "Papier et numérique",
+      "publication_format": "Numérique",
       "publication_fees": null,
       "labels": [
         "DDH diamond journal"
@@ -6041,7 +5979,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -6113,7 +6051,8 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre",
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -6124,6 +6063,185 @@
         ],
         "discipline_normalized": "Sciences politiques",
         "editorial_structure_normalized": "Coédition privé/association",
+        "licence_normalized": "Licence Creative Commons"
+      }
+    },
+    {
+      "mirabel_id": 659,
+      "title": "Cybergeo",
+      "subtitle": "european journal of geography",
+      "mirabel_title": "Cybergeo : Revue européenne de géographie",
+      "sigle": "",
+      "issn": [
+        "1278-3366"
+      ],
+      "issn_details": [
+        {
+          "issn": "1278-3366",
+          "support": "electronique"
+        }
+      ],
+      "languages": [
+        "fre",
+        "eng",
+        "ita",
+        "spa",
+        "ger",
+        "por",
+        "gre"
+      ],
+      "publishers": [
+        "Géographie-cités"
+      ],
+      "country": null,
+      "periodicity": "parution continue",
+      "publication_format": "Numérique",
+      "publication_fees": null,
+      "labels": [
+        "DDH diamond journal"
+      ],
+      "is_diamond": true,
+      "references": {
+        "ROAD": {
+          "label": "ROAD",
+          "url": "http://road.issn.org/issn/1278-3366"
+        },
+        "DOAJ": {
+          "label": "DOAJ",
+          "url": "https://doaj.org/toc/1278-3366"
+        },
+        "DDH": {
+          "label": "DDH",
+          "url": "https://ddh.diamas.org/en/journals/2997"
+        },
+        "Wikidata": {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3008153"
+        },
+        "Wikipédia": {
+          "label": "Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Cybergeo"
+        }
+      },
+      "ddh": {
+        "url": "https://ddh.diamas.org/en/journals/2997",
+        "label": "DDH"
+      },
+      "themes": [
+        "Cultures et sociétés",
+        "Géographie, cartographie"
+      ],
+      "journal_url": "https://journals.openedition.org/cybergeo",
+      "mirabel_url": "https://reseau-mirabel.info/revue/659",
+      "mosar": {
+        "proximity_level": "3",
+        "open_access": "Accès ouvert",
+        "discipline": "Géographie",
+        "editorial_structure": "organisme de recherche public",
+        "licence": "CC BY",
+        "licence_mentioned": "oui",
+        "issn_print_present": false,
+        "issn_electronic_present": true,
+        "perimetre": [
+          "Université Paris 1 Panthéon-Sorbonne"
+        ],
+        "laboratoires": [
+          "Géographie-cités (UMR 8504)"
+        ],
+        "associations": [],
+        "diffuseurs_numeriques": [
+          "OpenEdition Journals"
+        ],
+        "discipline_normalized": "Géographie",
+        "editorial_structure_normalized": "Organisme de recherche public",
+        "licence_normalized": "Licence Creative Commons"
+      }
+    },
+    {
+      "mirabel_id": 1588,
+      "title": "Droit et Cultures",
+      "subtitle": "Revue internationale interdisciplinaire",
+      "mirabel_title": "Droit et Cultures",
+      "sigle": "",
+      "issn": [
+        "0247-9788",
+        "2109-9421"
+      ],
+      "issn_details": [
+        {
+          "issn": "0247-9788",
+          "support": "papier"
+        },
+        {
+          "issn": "2109-9421",
+          "support": "electronique"
+        }
+      ],
+      "languages": [
+        "fre"
+      ],
+      "publishers": [
+        "Association Les amis de la revue Droit et Cultures"
+      ],
+      "country": null,
+      "periodicity": "semestriel",
+      "publication_format": "Numérique",
+      "publication_fees": null,
+      "labels": [
+        "DDH diamond journal"
+      ],
+      "is_diamond": true,
+      "references": {
+        "ROAD": {
+          "label": "ROAD",
+          "url": "http://road.issn.org/issn/2109-9421"
+        },
+        "DOAJ": {
+          "label": "DOAJ",
+          "url": "https://doaj.org/toc/2109-9421"
+        },
+        "DDH": {
+          "label": "DDH",
+          "url": "https://ddh.diamas.org/en/journals/10741"
+        },
+        "Wikidata": {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q50434897"
+        }
+      },
+      "ddh": {
+        "url": "https://ddh.diamas.org/en/journals/10741",
+        "label": "DDH"
+      },
+      "themes": [
+        "Histoire",
+        "Droit, justice, criminologie"
+      ],
+      "journal_url": "https://journals.openedition.org/droitcultures",
+      "mirabel_url": "https://reseau-mirabel.info/revue/1588",
+      "mosar": {
+        "proximity_level": "3",
+        "open_access": "Accès ouvert",
+        "discipline": "Anthropologie et histoire du droit",
+        "editorial_structure": "association",
+        "licence": "CC BY-NC-ND",
+        "licence_mentioned": "oui",
+        "issn_print_present": true,
+        "issn_electronic_present": true,
+        "perimetre": [
+          "Université Paris Nanterre"
+        ],
+        "laboratoires": [
+          "Centre d'études sur les conflits, liberté et sécurité (CECLS)"
+        ],
+        "associations": [
+          "Les amis de la revue Droit et Cultures"
+        ],
+        "diffuseurs_numeriques": [
+          "OpenEdition Journals"
+        ],
+        "discipline_normalized": "Droit",
+        "editorial_structure_normalized": "Association",
         "licence_normalized": "Licence Creative Commons"
       }
     },
@@ -6187,7 +6305,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -6336,11 +6454,11 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [
-          "Association des professeurs d'archéologie et d'histoire de l'art des universités (Apahau)"
+          "Association française de finance (AFFI)"
         ],
         "diffuseurs_numeriques": [
           "Cairn.info"
@@ -6408,7 +6526,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -6475,7 +6593,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -6638,7 +6756,7 @@
         "issn_print_present": false,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [
@@ -6649,6 +6767,91 @@
         ],
         "discipline_normalized": "Études des aires culturelles",
         "editorial_structure_normalized": "Association",
+        "licence_normalized": "Licence Creative Commons"
+      }
+    },
+    {
+      "mirabel_id": 1600,
+      "title": "Images re-vues",
+      "subtitle": "Histoire, anthropologie et théorie de l'art",
+      "mirabel_title": "Images re-vues",
+      "sigle": "",
+      "issn": [
+        "1778-3801"
+      ],
+      "issn_details": [
+        {
+          "issn": "1778-3801",
+          "support": "electronique"
+        }
+      ],
+      "languages": [
+        "fre"
+      ],
+      "publishers": [
+        "Centre d'histoire et théorie des arts (CEHTA) · EHESS"
+      ],
+      "country": null,
+      "periodicity": "annuel",
+      "publication_format": "Numérique",
+      "publication_fees": null,
+      "labels": [
+        "DDH diamond journal"
+      ],
+      "is_diamond": true,
+      "references": {
+        "ROAD": {
+          "label": "ROAD",
+          "url": "http://road.issn.org/issn/1778-3801"
+        },
+        "DOAJ": {
+          "label": "DOAJ",
+          "url": "https://doaj.org/toc/1778-3801"
+        },
+        "DDH": {
+          "label": "DDH",
+          "url": "https://ddh.diamas.org/en/journals/9698"
+        },
+        "Wikidata": {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q15761261"
+        }
+      },
+      "ddh": {
+        "url": "https://ddh.diamas.org/en/journals/9698",
+        "label": "DDH"
+      },
+      "themes": [
+        "Histoire et archéologie",
+        "Anthropologie, ethnologie",
+        "Archéologie",
+        "Histoire",
+        "Arts visuels"
+      ],
+      "journal_url": "https://journals.openedition.org/imagesrevues",
+      "mirabel_url": "https://reseau-mirabel.info/revue/1600",
+      "mosar": {
+        "proximity_level": "3",
+        "open_access": "Accès ouvert",
+        "discipline": "Pluridisciplinaire",
+        "editorial_structure": "organisme de recherche public",
+        "licence": "CC BY-NC",
+        "licence_mentioned": "oui",
+        "issn_print_present": false,
+        "issn_electronic_present": true,
+        "perimetre": [
+          "Université Paris Nanterre",
+          "Université Paris 1 Panthéon-Sorbonne"
+        ],
+        "laboratoires": [
+          "Anthropologie et histoire des mondes antiques (ANHIMA, UMR 8210); Anthropologie historique du Long Moyen Age (GAHOM-ALHOMA/CRH, UMR EHESS CNRS n°8558); Centre d'histoire et théorie des arts (CEHTA/CRAL; UMR 8566); Laboratoire d'anthropologie sociale (LAS, UMR 7130)"
+        ],
+        "associations": [],
+        "diffuseurs_numeriques": [
+          "OpenEdition Journals"
+        ],
+        "discipline_normalized": "Pluridisciplinaire",
+        "editorial_structure_normalized": "Organisme de recherche public",
         "licence_normalized": "Licence Creative Commons"
       }
     },
@@ -6714,7 +6917,7 @@
         "issn_print_present": false,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -6784,7 +6987,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -6799,7 +7002,7 @@
     {
       "mirabel_id": 1536,
       "title": "International Review of Social Psychology",
-      "subtitle": "",
+      "subtitle": "Revue internationale de psychologie sociale",
       "mirabel_title": "International Review of Social Psychology",
       "sigle": "IRPS",
       "issn": [
@@ -6854,7 +7057,7 @@
         "issn_print_present": false,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -6863,148 +7066,6 @@
         ],
         "discipline_normalized": "Psychologie",
         "editorial_structure_normalized": "Éditeur privé",
-        "licence_normalized": "Licence Creative Commons"
-      }
-    },
-    {
-      "mirabel_id": 14830,
-      "title": "Journal d'Archéologie expérimentale",
-      "subtitle": "",
-      "mirabel_title": "Bulletin de l'APERA",
-      "sigle": "APERA",
-      "issn": [
-        "2804-6919",
-        "2804-9276"
-      ],
-      "issn_details": [
-        {
-          "issn": "2804-6919",
-          "support": "papier"
-        },
-        {
-          "issn": "2804-9276",
-          "support": "electronique"
-        }
-      ],
-      "languages": [
-        "fre"
-      ],
-      "publishers": [
-        "Association pour l'expérimentation de la recherche archéologique (APERA)"
-      ],
-      "country": null,
-      "periodicity": "annuel",
-      "publication_format": "Numérique",
-      "publication_fees": null,
-      "labels": [],
-      "is_diamond": false,
-      "references": {},
-      "ddh": null,
-      "themes": [
-        "Archéologie",
-        "Antiquité",
-        "Préhistoire et Protohistoire",
-        "Europe"
-      ],
-      "journal_url": "https://apera.hypotheses.org/les-numeros-du-bulletin",
-      "mirabel_url": "https://reseau-mirabel.info/revue/14830",
-      "mosar": {
-        "proximity_level": "3",
-        "open_access": "Accès ouvert",
-        "discipline": "Archéologie",
-        "editorial_structure": "association",
-        "licence": "pas de mention",
-        "licence_mentioned": "non",
-        "issn_print_present": true,
-        "issn_electronic_present": true,
-        "perimetre": [
-          "Université Paris 1 Panthéon-Sorbonne"
-        ],
-        "laboratoires": [],
-        "associations": [
-          "Association pour l'expérimentation de la recherche archéologique (APERA)"
-        ],
-        "diffuseurs_numeriques": [
-          "Prairial"
-        ],
-        "discipline_normalized": "Archéologie",
-        "editorial_structure_normalized": "Association",
-        "licence_normalized": "Tous droits réservés"
-      }
-    },
-    {
-      "mirabel_id": 680,
-      "title": "Journal des africanistes",
-      "subtitle": "",
-      "mirabel_title": "Journal des africanistes",
-      "sigle": "",
-      "issn": [
-        "0399-0346",
-        "1957-7850"
-      ],
-      "issn_details": [
-        {
-          "issn": "0399-0346",
-          "support": "papier"
-        },
-        {
-          "issn": "1957-7850",
-          "support": "electronique"
-        }
-      ],
-      "languages": [
-        "fre"
-      ],
-      "publishers": [
-        "Société des africanistes"
-      ],
-      "country": null,
-      "periodicity": "semestriel",
-      "publication_format": "Papier et numérique",
-      "publication_fees": null,
-      "labels": [],
-      "is_diamond": false,
-      "references": {
-        "ROAD": {
-          "label": "ROAD",
-          "url": "http://road.issn.org/issn/1957-7850"
-        },
-        "Wikipédia": {
-          "label": "Wikipédia",
-          "url": "https://fr.wikipedia.org/wiki/Journal_des_africanistes"
-        }
-      },
-      "ddh": null,
-      "themes": [
-        "Cultures et sociétés",
-        "Espaces, environnement",
-        "Histoire et archéologie",
-        "Littérature, linguistique et arts",
-        "Afrique"
-      ],
-      "journal_url": "https://journals.openedition.org/africanistes",
-      "mirabel_url": "https://reseau-mirabel.info/revue/680",
-      "mosar": {
-        "proximity_level": "3",
-        "open_access": "Accès ouvert",
-        "discipline": "Études des aires culturelles",
-        "editorial_structure": "association",
-        "licence": "CC BY-SA 4.0",
-        "licence_mentioned": "oui",
-        "issn_print_present": true,
-        "issn_electronic_present": true,
-        "perimetre": [
-          "Non renseigné"
-        ],
-        "laboratoires": [],
-        "associations": [
-          "Société des africanistes"
-        ],
-        "diffuseurs_numeriques": [
-          "OpenEdition Journals"
-        ],
-        "discipline_normalized": "Études des aires culturelles",
-        "editorial_structure_normalized": "Association",
         "licence_normalized": "Licence Creative Commons"
       }
     },
@@ -7066,7 +7127,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -7138,7 +7199,8 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre",
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -7182,7 +7244,12 @@
       "publication_fees": null,
       "labels": [],
       "is_diamond": false,
-      "references": {},
+      "references": {
+        "Wikidata": {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q96328335"
+        }
+      },
       "ddh": null,
       "themes": [
         "Histoire"
@@ -7274,7 +7341,7 @@
         "issn_print_present": false,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -7318,6 +7385,10 @@
         "ROAD": {
           "label": "ROAD",
           "url": "http://road.issn.org/issn/2781-8306"
+        },
+        "Wikidata": {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141899139"
         }
       },
       "ddh": null,
@@ -7344,7 +7415,7 @@
         "issn_print_present": false,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [
@@ -7356,73 +7427,6 @@
         "discipline_normalized": "Pluridisciplinaire",
         "editorial_structure_normalized": "Association",
         "licence_normalized": "Licence Creative Commons"
-      }
-    },
-    {
-      "mirabel_id": 1571,
-      "title": "Monde(s)",
-      "subtitle": "Histoire, Espaces, Relations",
-      "mirabel_title": "Monde(s) : histoire, espaces, relations",
-      "sigle": "",
-      "issn": [
-        "2261-6268",
-        "2260-7927"
-      ],
-      "issn_details": [
-        {
-          "issn": "2261-6268",
-          "support": "papier"
-        },
-        {
-          "issn": "2260-7927",
-          "support": "electronique"
-        }
-      ],
-      "languages": [
-        "fre"
-      ],
-      "publishers": [
-        "Presses universitaires de Rennes"
-      ],
-      "country": null,
-      "periodicity": "semestriel",
-      "publication_format": "Papier et numérique",
-      "publication_fees": null,
-      "labels": [],
-      "is_diamond": false,
-      "references": {
-        "Wikidata": {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q96716175"
-        }
-      },
-      "ddh": null,
-      "themes": [
-        "Histoire",
-        "Sciences politiques"
-      ],
-      "journal_url": "http://www.monde-s.com",
-      "mirabel_url": "https://reseau-mirabel.info/revue/1571",
-      "mosar": {
-        "proximity_level": "3",
-        "open_access": "Accès ouvert",
-        "discipline": "Histoire",
-        "editorial_structure": "éditeur public",
-        "licence": "Tous droits réservés",
-        "licence_mentioned": "oui",
-        "issn_print_present": true,
-        "issn_electronic_present": true,
-        "perimetre": [
-          "Non renseigné"
-        ],
-        "laboratoires": [],
-        "associations": [],
-        "diffuseurs_numeriques": [
-          "Cairn.info"
-        ],
-        "discipline_normalized": "Histoire",
-        "editorial_structure_normalized": "Éditeur public",
-        "licence_normalized": "Tous droits réservés"
       }
     },
     {
@@ -7571,7 +7575,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [
@@ -7622,6 +7626,10 @@
         "DDH": {
           "label": "DDH",
           "url": "https://ddh.diamas.org/en/journals/23652"
+        },
+        "DOAJ": {
+          "label": "DOAJ",
+          "url": "https://doaj.org/toc/3095-3820"
         }
       },
       "ddh": {
@@ -7734,7 +7742,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [
@@ -7841,7 +7849,8 @@
         "eng"
       ],
       "publishers": [
-        "Mondes américains"
+        "Mondes américains",
+        "Éditions de l'EHESS"
       ],
       "country": null,
       "periodicity": "parution continue",
@@ -7888,27 +7897,30 @@
         "proximity_level": "3",
         "open_access": "Accès ouvert",
         "discipline": "Études des aires culturelles",
-        "editorial_structure": "organisme de recherche public",
+        "editorial_structure": "éditeur public",
         "licence": "CC BY-NC-ND 4.0",
         "licence_mentioned": "oui",
         "issn_print_present": false,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre",
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
-        "laboratoires": [],
+        "laboratoires": [
+          "Mondes américains (UMR 8168)"
+        ],
         "associations": [],
         "diffuseurs_numeriques": [
           "OpenEdition Journals"
         ],
         "discipline_normalized": "Études des aires culturelles",
-        "editorial_structure_normalized": "Organisme de recherche public",
+        "editorial_structure_normalized": "Éditeur public",
         "licence_normalized": "Licence Creative Commons"
       }
     },
     {
       "mirabel_id": 6823,
-      "title": "passés futurs",
+      "title": "Passés futurs",
       "subtitle": "",
       "mirabel_title": "passés futurs",
       "sigle": "PF",
@@ -7956,7 +7968,7 @@
         "issn_print_present": false,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -8039,7 +8051,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -8112,7 +8124,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -8183,7 +8195,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -8263,7 +8275,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [
@@ -8396,7 +8408,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [
@@ -8471,7 +8483,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [
@@ -8551,7 +8563,7 @@
         "issn_print_present": false,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [
           "Littératures, Savoirs et Arts (LISAA, EA 3347)"
@@ -8634,7 +8646,7 @@
         "issn_print_present": false,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [
@@ -8705,7 +8717,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -8762,7 +8774,7 @@
         "issn_print_present": true,
         "issn_electronic_present": false,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -8843,33 +8855,37 @@
       }
     },
     {
-      "mirabel_id": 1607,
-      "title": "Revue des études grecques",
+      "mirabel_id": 1162,
+      "title": "Revue des études byzantines",
       "subtitle": "",
-      "mirabel_title": "Revue des Études Grecques",
-      "sigle": "REG",
+      "mirabel_title": "Revue des études byzantines",
+      "sigle": "",
       "issn": [
-        "0035-2039",
-        "2260-8079"
+        "0766-5598",
+        "0771-3444"
       ],
       "issn_details": [
         {
-          "issn": "0035-2039",
+          "issn": "0766-5598",
           "support": "papier"
         },
         {
-          "issn": "2260-8079",
+          "issn": "0771-3444",
           "support": "electronique"
         }
       ],
       "languages": [
-        "fre"
+        "fre",
+        "eng",
+        "ger",
+        "ita",
+        "spa"
       ],
       "publishers": [
-        "Les Belles Lettres"
+        "Peeters Publishers"
       ],
       "country": null,
-      "periodicity": "semestriel",
+      "periodicity": "annuel",
       "publication_format": "Papier et numérique",
       "publication_fees": null,
       "labels": [],
@@ -8877,42 +8893,125 @@
       "references": {
         "Wikidata": {
           "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q3428697"
+          "url": "https://www.wikidata.org/wiki/Q15766077"
         },
         "Wikipédia": {
           "label": "Wikipédia",
-          "url": "https://fr.wikipedia.org/wiki/Revue_des_%C3%A9tudes_grecques"
+          "url": "https://fr.wikipedia.org/wiki/Revue_des_%C3%A9tudes_byzantines"
         }
       },
       "ddh": null,
       "themes": [
-        "Études classiques",
-        "Littérature",
-        "Philologie",
-        "Antiquité"
+        "Antiquité tardive",
+        "Moyen Âge",
+        "Proche et Moyen-Orient"
       ],
-      "journal_url": "https://www.jstor.org/journal/revuetudgrec",
-      "mirabel_url": "https://reseau-mirabel.info/revue/1607",
+      "journal_url": "https://poj.peeters-leuven.be/content.php?url=journal&journal_code=REB",
+      "mirabel_url": "https://reseau-mirabel.info/revue/1162",
       "mosar": {
         "proximity_level": "3",
         "open_access": "Accès restreint",
-        "discipline": "Pluridisciplinaire",
+        "discipline": "Histoire",
         "editorial_structure": "éditeur privé",
         "licence": "Tous droits réservés",
         "licence_mentioned": "oui",
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
         "diffuseurs_numeriques": [
-          "JSTOR"
+          "Peeters Online Journals, Persée"
         ],
-        "discipline_normalized": "Pluridisciplinaire",
+        "discipline_normalized": "Histoire",
         "editorial_structure_normalized": "Éditeur privé",
         "licence_normalized": "Tous droits réservés"
+      }
+    },
+    {
+      "mirabel_id": 5491,
+      "title": "Revue internationale d'histoire militaire ancienne",
+      "subtitle": "",
+      "mirabel_title": "HiMA : revue internationale d'Histoire Militaire Ancienne",
+      "sigle": "HiMA",
+      "issn": [
+        "2491-6943",
+        "2981-2984"
+      ],
+      "issn_details": [
+        {
+          "issn": "2491-6943",
+          "support": "papier"
+        },
+        {
+          "issn": "2981-2984",
+          "support": "electronique"
+        }
+      ],
+      "languages": [
+        "fre",
+        "eng",
+        "ger",
+        "ita",
+        "spa"
+      ],
+      "publishers": [
+        "Presses universitaires de Franche-Comté"
+      ],
+      "country": null,
+      "periodicity": "annuel",
+      "publication_format": "Papier et numérique",
+      "publication_fees": null,
+      "labels": [],
+      "is_diamond": false,
+      "references": {
+        "Wikidata": {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q124672530"
+        },
+        "ROAD": {
+          "label": "ROAD",
+          "url": "http://road.issn.org/issn/2981-2984"
+        },
+        "DOAJ": {
+          "label": "DOAJ",
+          "url": "https://doaj.org/toc/2981-2984"
+        }
+      },
+      "ddh": null,
+      "themes": [
+        "Histoire et archéologie",
+        "Égyptologie",
+        "Études classiques",
+        "Proche et Moyen-Orient ancien",
+        "Stratégie, défense",
+        "Antiquité",
+        "Antiquité tardive"
+      ],
+      "journal_url": "https://preo.ube.fr/hima",
+      "mirabel_url": "https://reseau-mirabel.info/revue/5491",
+      "mosar": {
+        "proximity_level": "3",
+        "open_access": "Accès ouvert",
+        "discipline": "Histoire et archéologie",
+        "editorial_structure": "éditeur public",
+        "licence": "CC BY 4.0",
+        "licence_mentioned": "oui",
+        "issn_print_present": true,
+        "issn_electronic_present": true,
+        "perimetre": [
+          "Université Paris 1 Panthéon-Sorbonne"
+        ],
+        "laboratoires": [],
+        "associations": [],
+        "diffuseurs_numeriques": [
+          "Preo"
+        ],
+        "discipline_normalized": "Archéologie",
+        "editorial_structure_normalized": "Éditeur public",
+        "licence_normalized": "Licence Creative Commons"
       }
     },
     {
@@ -8977,7 +9076,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -9047,7 +9146,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -9184,6 +9283,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
+          "Université Paris Nanterre",
           "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
@@ -9193,6 +9293,71 @@
         ],
         "discipline_normalized": "Histoire",
         "editorial_structure_normalized": "Éditeur privé",
+        "licence_normalized": "Tous droits réservés"
+      }
+    },
+    {
+      "mirabel_id": 2127,
+      "title": "Études littéraires africaines",
+      "subtitle": "",
+      "mirabel_title": "Études littéraires africaines",
+      "sigle": "",
+      "issn": [
+        "1288-7145",
+        "2270-0374"
+      ],
+      "issn_details": [
+        {
+          "issn": "1288-7145",
+          "support": "papier"
+        },
+        {
+          "issn": "2270-0374",
+          "support": "electronique"
+        }
+      ],
+      "languages": [
+        "fre",
+        "eng"
+      ],
+      "publishers": [
+        "Association pour l'étude des littératures africaines (Apela)"
+      ],
+      "country": null,
+      "periodicity": "semestriel",
+      "publication_format": "Papier et numérique",
+      "publication_fees": null,
+      "labels": [],
+      "is_diamond": false,
+      "references": {},
+      "ddh": null,
+      "themes": [
+        "Histoire",
+        "Langues, linguistique"
+      ],
+      "journal_url": "https://www.erudit.org/fr/revues/ela/#back-issues",
+      "mirabel_url": "https://reseau-mirabel.info/revue/2127",
+      "mosar": {
+        "proximity_level": "3",
+        "open_access": "Accès restreint",
+        "discipline": "Littérature",
+        "editorial_structure": "association",
+        "licence": "Tous droits réservés",
+        "licence_mentioned": "oui",
+        "issn_print_present": true,
+        "issn_electronic_present": true,
+        "perimetre": [
+          "Université Paris Nanterre"
+        ],
+        "laboratoires": [],
+        "associations": [
+          "Association pour l'étude des littératures africaines (Apela)"
+        ],
+        "diffuseurs_numeriques": [
+          "Erudit"
+        ],
+        "discipline_normalized": "Littérature",
+        "editorial_structure_normalized": "Association",
         "licence_normalized": "Tous droits réservés"
       }
     },
@@ -9262,7 +9427,7 @@
         "issn_print_present": false,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [
@@ -9330,7 +9495,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -9400,7 +9565,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -9472,7 +9637,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -9543,7 +9708,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -9614,7 +9779,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -9650,7 +9815,8 @@
         "fre"
       ],
       "publishers": [
-        "Institut français d'archéologie orientale (IFAO)"
+        "Institut français d'archéologie orientale (IFAO)",
+        "Orient & Méditerranée (UMR 8167)"
       ],
       "country": null,
       "periodicity": "annuel",
@@ -9692,9 +9858,11 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
-        "laboratoires": [],
+        "laboratoires": [
+          "Orient & Méditerranée (UMR 8167)"
+        ],
         "associations": [],
         "diffuseurs_numeriques": [
           "OpenEdition Journals"
@@ -9776,7 +9944,8 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre",
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [
@@ -10043,7 +10212,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -10129,7 +10298,8 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre",
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -10196,7 +10366,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -10288,7 +10458,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -10371,7 +10541,8 @@
         "issn_print_present": false,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre",
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [
@@ -10439,7 +10610,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -10502,7 +10673,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -10546,7 +10717,12 @@
       "publication_fees": null,
       "labels": [],
       "is_diamond": false,
-      "references": {},
+      "references": {
+        "Wikidata": {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q96706130"
+        }
+      },
       "ddh": null,
       "themes": [
         "Sciences politiques"
@@ -10575,94 +10751,6 @@
         "discipline_normalized": "Sciences politiques",
         "editorial_structure_normalized": "Éditeur privé",
         "licence_normalized": "Licence CC ou DR variable pour une même publication"
-      }
-    },
-    {
-      "mirabel_id": 1588,
-      "title": "Droit et Cultures",
-      "subtitle": "Revue internationale interdisciplinaire",
-      "mirabel_title": "Droit et Cultures",
-      "sigle": "",
-      "issn": [
-        "0247-9788",
-        "2109-9421"
-      ],
-      "issn_details": [
-        {
-          "issn": "0247-9788",
-          "support": "papier"
-        },
-        {
-          "issn": "2109-9421",
-          "support": "electronique"
-        }
-      ],
-      "languages": [
-        "fre"
-      ],
-      "publishers": [
-        "Association Les amis de la revue Droit et Cultures"
-      ],
-      "country": null,
-      "periodicity": "semestriel",
-      "publication_format": "Numérique",
-      "publication_fees": null,
-      "labels": [
-        "DDH diamond journal"
-      ],
-      "is_diamond": true,
-      "references": {
-        "ROAD": {
-          "label": "ROAD",
-          "url": "http://road.issn.org/issn/2109-9421"
-        },
-        "DOAJ": {
-          "label": "DOAJ",
-          "url": "https://doaj.org/toc/2109-9421"
-        },
-        "DDH": {
-          "label": "DDH",
-          "url": "https://ddh.diamas.org/en/journals/10741"
-        },
-        "Wikidata": {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q50434897"
-        }
-      },
-      "ddh": {
-        "url": "https://ddh.diamas.org/en/journals/10741",
-        "label": "DDH"
-      },
-      "themes": [
-        "Histoire",
-        "Droit, justice, criminologie"
-      ],
-      "journal_url": "https://journals.openedition.org/droitcultures",
-      "mirabel_url": "https://reseau-mirabel.info/revue/1588",
-      "mosar": {
-        "proximity_level": "4",
-        "open_access": "Accès ouvert",
-        "discipline": "Anthropologie et histoire du droit",
-        "editorial_structure": "association",
-        "licence": "CC BY-NC-ND",
-        "licence_mentioned": "oui",
-        "issn_print_present": true,
-        "issn_electronic_present": true,
-        "perimetre": [
-          "Non renseigné"
-        ],
-        "laboratoires": [
-          "Centre d'études sur les conflits, liberté et sécurité (CECLS)"
-        ],
-        "associations": [
-          "Les amis de la revue Droit et Cultures"
-        ],
-        "diffuseurs_numeriques": [
-          "OpenEdition Journals"
-        ],
-        "discipline_normalized": "Droit",
-        "editorial_structure_normalized": "Association",
-        "licence_normalized": "Licence Creative Commons"
       }
     },
     {
@@ -10723,7 +10811,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -10786,7 +10874,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -10867,7 +10955,7 @@
         "issn_print_present": false,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [
           "Centre international de recherches sur les esclavages et post-esclavages (CIRESC)"
@@ -10913,7 +11001,12 @@
       "publication_fees": null,
       "labels": [],
       "is_diamond": false,
-      "references": {},
+      "references": {
+        "Wikidata": {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5412722"
+        }
+      },
       "ddh": null,
       "themes": [
         "Littérature"
@@ -11002,7 +11095,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -11081,7 +11174,7 @@
         "issn_print_present": false,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [
@@ -11152,7 +11245,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -11226,7 +11319,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -11270,7 +11363,12 @@
       "publication_fees": null,
       "labels": [],
       "is_diamond": false,
-      "references": {},
+      "references": {
+        "Wikidata": {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q15814343"
+        }
+      },
       "ddh": null,
       "themes": [
         "Histoire",
@@ -11361,7 +11459,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -11431,7 +11529,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -11483,6 +11581,10 @@
         "DOAJ": {
           "label": "DOAJ",
           "url": "https://doaj.org/toc/2059-4372"
+        },
+        "Wikidata": {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q58239243"
         }
       },
       "ddh": null,
@@ -11572,7 +11674,8 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre",
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [
@@ -11583,90 +11686,6 @@
         ],
         "discipline_normalized": "Arts",
         "editorial_structure_normalized": "Association",
-        "licence_normalized": "Licence Creative Commons"
-      }
-    },
-    {
-      "mirabel_id": 1600,
-      "title": "Images re-vues",
-      "subtitle": "Histoire, anthropologie et théorie de l'art",
-      "mirabel_title": "Images re-vues",
-      "sigle": "",
-      "issn": [
-        "1778-3801"
-      ],
-      "issn_details": [
-        {
-          "issn": "1778-3801",
-          "support": "electronique"
-        }
-      ],
-      "languages": [
-        "fre"
-      ],
-      "publishers": [
-        "Centre d'histoire et théorie des arts (CEHTA) · EHESS"
-      ],
-      "country": null,
-      "periodicity": "annuel",
-      "publication_format": "Numérique",
-      "publication_fees": null,
-      "labels": [
-        "DDH diamond journal"
-      ],
-      "is_diamond": true,
-      "references": {
-        "ROAD": {
-          "label": "ROAD",
-          "url": "http://road.issn.org/issn/1778-3801"
-        },
-        "DOAJ": {
-          "label": "DOAJ",
-          "url": "https://doaj.org/toc/1778-3801"
-        },
-        "DDH": {
-          "label": "DDH",
-          "url": "https://ddh.diamas.org/en/journals/9698"
-        },
-        "Wikidata": {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q15761261"
-        }
-      },
-      "ddh": {
-        "url": "https://ddh.diamas.org/en/journals/9698",
-        "label": "DDH"
-      },
-      "themes": [
-        "Histoire et archéologie",
-        "Anthropologie, ethnologie",
-        "Archéologie",
-        "Histoire",
-        "Arts visuels"
-      ],
-      "journal_url": "https://journals.openedition.org/imagesrevues",
-      "mirabel_url": "https://reseau-mirabel.info/revue/1600",
-      "mosar": {
-        "proximity_level": "4",
-        "open_access": "Accès ouvert",
-        "discipline": "Pluridisciplinaire",
-        "editorial_structure": "organisme de recherche public",
-        "licence": "CC BY-NC",
-        "licence_mentioned": "oui",
-        "issn_print_present": false,
-        "issn_electronic_present": true,
-        "perimetre": [
-          "Non renseigné"
-        ],
-        "laboratoires": [
-          "Centre de recherches sur les arts et le langage (CRAL, UMR 8566)"
-        ],
-        "associations": [],
-        "diffuseurs_numeriques": [
-          "OpenEdition Journals"
-        ],
-        "discipline_normalized": "Pluridisciplinaire",
-        "editorial_structure_normalized": "Organisme de recherche public",
         "licence_normalized": "Licence Creative Commons"
       }
     },
@@ -11732,7 +11751,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -11776,7 +11795,12 @@
       "publication_fees": null,
       "labels": [],
       "is_diamond": false,
-      "references": {},
+      "references": {
+        "Wikidata": {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q15753154"
+        }
+      },
       "ddh": null,
       "themes": [
         "Économie, gestion"
@@ -11898,7 +11922,12 @@
       "publication_fees": null,
       "labels": [],
       "is_diamond": false,
-      "references": {},
+      "references": {
+        "Wikidata": {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q15760897"
+        }
+      },
       "ddh": null,
       "themes": [],
       "journal_url": "https://www.inderscience.com/jhome.php?jcode=ijsmm",
@@ -11981,7 +12010,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -12055,7 +12084,7 @@
       "mosar": {
         "proximity_level": "4",
         "open_access": "Accès ouvert",
-        "discipline": "",
+        "discipline": "Anthropologie",
         "editorial_structure": "association",
         "licence": "CC BY-NC-ND 4.0",
         "licence_mentioned": "oui",
@@ -12064,16 +12093,91 @@
         "perimetre": [
           "Université Paris Nanterre"
         ],
-        "laboratoires": [
-          "Laboratoire d'ethnologie et de sociologie comparative (Lesc, UMR 7186)"
-        ],
+        "laboratoires": [],
         "associations": [
           "Société des océanistes"
         ],
         "diffuseurs_numeriques": [
           "OpenEdition Journals"
         ],
-        "discipline_normalized": null,
+        "discipline_normalized": "Anthropologie",
+        "editorial_structure_normalized": "Association",
+        "licence_normalized": "Licence Creative Commons"
+      }
+    },
+    {
+      "mirabel_id": 680,
+      "title": "Journal des africanistes",
+      "subtitle": "",
+      "mirabel_title": "Journal des africanistes",
+      "sigle": "",
+      "issn": [
+        "0399-0346",
+        "1957-7850"
+      ],
+      "issn_details": [
+        {
+          "issn": "0399-0346",
+          "support": "papier"
+        },
+        {
+          "issn": "1957-7850",
+          "support": "electronique"
+        }
+      ],
+      "languages": [
+        "fre"
+      ],
+      "publishers": [
+        "Société des africanistes"
+      ],
+      "country": null,
+      "periodicity": "semestriel",
+      "publication_format": "Papier et numérique",
+      "publication_fees": null,
+      "labels": [],
+      "is_diamond": false,
+      "references": {
+        "ROAD": {
+          "label": "ROAD",
+          "url": "http://road.issn.org/issn/1957-7850"
+        },
+        "Wikipédia": {
+          "label": "Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Journal_des_africanistes"
+        }
+      },
+      "ddh": null,
+      "themes": [
+        "Cultures et sociétés",
+        "Espaces, environnement",
+        "Histoire et archéologie",
+        "Littérature, linguistique et arts",
+        "Afrique"
+      ],
+      "journal_url": "https://journals.openedition.org/africanistes",
+      "mirabel_url": "https://reseau-mirabel.info/revue/680",
+      "mosar": {
+        "proximity_level": "4",
+        "open_access": "Accès ouvert",
+        "discipline": "Études des aires culturelles",
+        "editorial_structure": "association",
+        "licence": "CC BY-SA 4.0",
+        "licence_mentioned": "oui",
+        "issn_print_present": true,
+        "issn_electronic_present": true,
+        "perimetre": [
+          "Université Paris Nanterre",
+          "Université Paris 1 Panthéon-Sorbonne"
+        ],
+        "laboratoires": [],
+        "associations": [
+          "Société des africanistes"
+        ],
+        "diffuseurs_numeriques": [
+          "OpenEdition Journals"
+        ],
+        "discipline_normalized": "Études des aires culturelles",
         "editorial_structure_normalized": "Association",
         "licence_normalized": "Licence Creative Commons"
       }
@@ -12128,7 +12232,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -12195,7 +12299,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -12257,7 +12361,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -12323,7 +12427,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -12395,7 +12499,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -12462,7 +12566,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -12509,6 +12613,10 @@
         "DOAJ": {
           "label": "DOAJ",
           "url": "https://doaj.org/toc/2667-0917"
+        },
+        "Wikidata": {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q126913963"
         }
       },
       "ddh": null,
@@ -12596,7 +12704,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -12667,7 +12775,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -12741,7 +12849,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -12808,7 +12916,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -12852,7 +12960,12 @@
       "publication_fees": null,
       "labels": [],
       "is_diamond": false,
-      "references": {},
+      "references": {
+        "Wikidata": {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q15745459"
+        }
+      },
       "ddh": null,
       "themes": [
         "Ingénierie, technologies"
@@ -12936,7 +13049,7 @@
         "issn_print_present": false,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [
           "Dipartimento delle Arti – Alma Mater Studiorum"
@@ -13052,6 +13165,10 @@
       "labels": [],
       "is_diamond": false,
       "references": {
+        "Wikidata": {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5693708"
+        },
         "Wikipédia": {
           "label": "Wikipédia",
           "url": "https://fr.wikipedia.org/wiki/Order"
@@ -13144,7 +13261,7 @@
         "issn_print_present": false,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -13273,7 +13390,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -13339,7 +13456,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [
@@ -13412,7 +13529,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -13501,7 +13618,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -13511,82 +13628,6 @@
         "discipline_normalized": "Études des aires culturelles",
         "editorial_structure_normalized": "Éditeur public",
         "licence_normalized": "Licence Creative Commons"
-      }
-    },
-    {
-      "mirabel_id": 1162,
-      "title": "Revue des études byzantines",
-      "subtitle": "",
-      "mirabel_title": "Revue des études byzantines",
-      "sigle": "",
-      "issn": [
-        "0766-5598",
-        "0771-3444"
-      ],
-      "issn_details": [
-        {
-          "issn": "0766-5598",
-          "support": "papier"
-        },
-        {
-          "issn": "0771-3444",
-          "support": "electronique"
-        }
-      ],
-      "languages": [
-        "fre",
-        "eng",
-        "ger",
-        "ita",
-        "spa"
-      ],
-      "publishers": [
-        "Peeters Publishers"
-      ],
-      "country": null,
-      "periodicity": "annuel",
-      "publication_format": "Papier et numérique",
-      "publication_fees": null,
-      "labels": [],
-      "is_diamond": false,
-      "references": {
-        "Wikidata": {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q15766077"
-        },
-        "Wikipédia": {
-          "label": "Wikipédia",
-          "url": "https://fr.wikipedia.org/wiki/Revue_des_%C3%A9tudes_byzantines"
-        }
-      },
-      "ddh": null,
-      "themes": [
-        "Antiquité tardive",
-        "Moyen Âge",
-        "Proche et Moyen-Orient"
-      ],
-      "journal_url": "https://poj.peeters-leuven.be/content.php?url=journal&journal_code=REB",
-      "mirabel_url": "https://reseau-mirabel.info/revue/1162",
-      "mosar": {
-        "proximity_level": "4",
-        "open_access": "Accès restreint",
-        "discipline": "Histoire",
-        "editorial_structure": "éditeur privé",
-        "licence": "Tous droits réservés",
-        "licence_mentioned": "oui",
-        "issn_print_present": true,
-        "issn_electronic_present": true,
-        "perimetre": [
-          "Non renseigné"
-        ],
-        "laboratoires": [],
-        "associations": [],
-        "diffuseurs_numeriques": [
-          "Peeters Online Journals"
-        ],
-        "discipline_normalized": "Histoire",
-        "editorial_structure_normalized": "Éditeur privé",
-        "licence_normalized": "Tous droits réservés"
       }
     },
     {
@@ -13643,7 +13684,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -13653,90 +13694,6 @@
         "discipline_normalized": "Droit",
         "editorial_structure_normalized": "Éditeur public",
         "licence_normalized": "Tous droits réservés"
-      }
-    },
-    {
-      "mirabel_id": 5491,
-      "title": "Revue internationale d'histoire militaire ancienne",
-      "subtitle": "",
-      "mirabel_title": "HiMA : revue internationale d'Histoire Militaire Ancienne",
-      "sigle": "HiMA",
-      "issn": [
-        "2491-6943",
-        "2981-2984"
-      ],
-      "issn_details": [
-        {
-          "issn": "2491-6943",
-          "support": "papier"
-        },
-        {
-          "issn": "2981-2984",
-          "support": "electronique"
-        }
-      ],
-      "languages": [
-        "fre",
-        "eng",
-        "ger",
-        "ita",
-        "spa"
-      ],
-      "publishers": [
-        "Presses universitaires de Franche-Comté"
-      ],
-      "country": null,
-      "periodicity": "annuel",
-      "publication_format": "Papier et numérique",
-      "publication_fees": null,
-      "labels": [],
-      "is_diamond": false,
-      "references": {
-        "Wikidata": {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q124672530"
-        },
-        "ROAD": {
-          "label": "ROAD",
-          "url": "http://road.issn.org/issn/2981-2984"
-        },
-        "DOAJ": {
-          "label": "DOAJ",
-          "url": "https://doaj.org/toc/2981-2984"
-        }
-      },
-      "ddh": null,
-      "themes": [
-        "Histoire et archéologie",
-        "Égyptologie",
-        "Études classiques",
-        "Proche et Moyen-Orient ancien",
-        "Stratégie, défense",
-        "Antiquité",
-        "Antiquité tardive"
-      ],
-      "journal_url": "https://preo.ube.fr/hima",
-      "mirabel_url": "https://reseau-mirabel.info/revue/5491",
-      "mosar": {
-        "proximity_level": "4",
-        "open_access": "Accès ouvert",
-        "discipline": "Histoire et archéologie",
-        "editorial_structure": "éditeur public",
-        "licence": "CC BY 4.0",
-        "licence_mentioned": "oui",
-        "issn_print_present": true,
-        "issn_electronic_present": true,
-        "perimetre": [
-          "Non renseigné"
-        ],
-        "laboratoires": [],
-        "associations": [],
-        "diffuseurs_numeriques": [
-          "Preo"
-        ],
-        "discipline_normalized": "Archéologie",
-        "editorial_structure_normalized": "Éditeur public",
-        "licence_normalized": "Licence Creative Commons"
       }
     },
     {
@@ -13772,7 +13729,12 @@
       "publication_fees": null,
       "labels": [],
       "is_diamond": false,
-      "references": {},
+      "references": {
+        "Wikidata": {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q96332384"
+        }
+      },
       "ddh": null,
       "themes": [],
       "journal_url": "https://journals.sagepub.com/home/rda",
@@ -13846,7 +13808,7 @@
         "issn_print_present": true,
         "issn_electronic_present": false,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [
@@ -13892,7 +13854,12 @@
       "publication_fees": null,
       "labels": [],
       "is_diamond": false,
-      "references": {},
+      "references": {
+        "Wikidata": {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q24911632"
+        }
+      },
       "ddh": null,
       "themes": [
         "Croissance, développement"
@@ -13979,7 +13946,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -14049,7 +14016,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -14118,7 +14085,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -14188,7 +14155,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -14251,7 +14218,7 @@
         "issn_print_present": true,
         "issn_electronic_present": false,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -14322,7 +14289,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -14384,7 +14351,7 @@
         "issn_print_present": true,
         "issn_electronic_present": false,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [
@@ -14431,7 +14398,12 @@
       "publication_fees": null,
       "labels": [],
       "is_diamond": false,
-      "references": {},
+      "references": {
+        "Wikidata": {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q96732733"
+        }
+      },
       "ddh": null,
       "themes": [
         "Science politique, droit et vie publique"
@@ -14516,7 +14488,8 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Non renseigné"
+          "Université Paris Nanterre",
+          "Université Paris 1 Panthéon-Sorbonne"
         ],
         "laboratoires": [],
         "associations": [],
@@ -14529,68 +14502,127 @@
       }
     },
     {
-      "mirabel_id": 2127,
-      "title": "Études littéraires africaines",
+      "mirabel_id": 14830,
+      "title": "Bulletin de l'APERA",
       "subtitle": "",
-      "mirabel_title": "Études littéraires africaines",
-      "sigle": "",
+      "mirabel_title": "Bulletin de l'APERA",
+      "sigle": "APERA",
       "issn": [
-        "1288-7145",
-        "2270-0374"
+        "2804-6919",
+        "2804-9276"
       ],
       "issn_details": [
         {
-          "issn": "1288-7145",
+          "issn": "2804-6919",
           "support": "papier"
         },
         {
-          "issn": "2270-0374",
+          "issn": "2804-9276",
           "support": "electronique"
         }
       ],
       "languages": [
         "fre"
       ],
-      "publishers": [
-        "Association pour l'étude des littératures africaines (Apela)"
-      ],
+      "publishers": [],
       "country": null,
-      "periodicity": "semestriel",
-      "publication_format": "Papier et numérique",
+      "periodicity": null,
+      "publication_format": null,
       "publication_fees": null,
       "labels": [],
       "is_diamond": false,
       "references": {},
       "ddh": null,
       "themes": [
-        "Histoire",
-        "Langues, linguistique"
+        "Archéologie",
+        "Antiquité",
+        "Préhistoire et Protohistoire",
+        "Europe"
       ],
-      "journal_url": "https://www.erudit.org/fr/revues/ela/#back-issues",
-      "mirabel_url": "https://reseau-mirabel.info/revue/2127",
-      "mosar": {
-        "proximity_level": "4",
-        "open_access": "Accès restreint",
-        "discipline": "",
-        "editorial_structure": "association",
-        "licence": "?",
-        "licence_mentioned": "non",
-        "issn_print_present": true,
-        "issn_electronic_present": true,
-        "perimetre": [
-          "Université Paris Nanterre"
-        ],
-        "laboratoires": [],
-        "associations": [
-          "Association pour l'étude des littératures africaines (Apela)"
-        ],
-        "diffuseurs_numeriques": [
-          "Erudit"
-        ],
-        "discipline_normalized": null,
-        "editorial_structure_normalized": "Association",
-        "licence_normalized": null
-      }
+      "journal_url": "",
+      "mirabel_url": "https://reseau-mirabel.info/revue/14830",
+      "mosar": null
+    },
+    {
+      "mirabel_id": 27765,
+      "title": "Pratiques picturales",
+      "subtitle": "",
+      "mirabel_title": "Pratiques picturales",
+      "sigle": "",
+      "issn": [
+        "2677-2752"
+      ],
+      "issn_details": [
+        {
+          "issn": "2677-2752",
+          "support": "papier"
+        }
+      ],
+      "languages": [
+        "fre"
+      ],
+      "publishers": [],
+      "country": null,
+      "periodicity": null,
+      "publication_format": null,
+      "publication_fees": null,
+      "labels": [],
+      "is_diamond": false,
+      "references": {},
+      "ddh": null,
+      "themes": [
+        "Arts visuels"
+      ],
+      "journal_url": "",
+      "mirabel_url": "https://reseau-mirabel.info/revue/27765",
+      "mosar": null
+    },
+    {
+      "mirabel_id": 1607,
+      "title": "Revue des Études Grecques",
+      "subtitle": "",
+      "mirabel_title": "Revue des Études Grecques",
+      "sigle": "REG",
+      "issn": [
+        "0035-2039",
+        "2260-8079"
+      ],
+      "issn_details": [
+        {
+          "issn": "0035-2039",
+          "support": "papier"
+        },
+        {
+          "issn": "2260-8079",
+          "support": "electronique"
+        }
+      ],
+      "languages": [
+        "fre"
+      ],
+      "publishers": [],
+      "country": null,
+      "periodicity": null,
+      "publication_format": null,
+      "publication_fees": null,
+      "labels": [],
+      "is_diamond": false,
+      "references": {
+        "Wikidata": {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3428697"
+        }
+      },
+      "ddh": null,
+      "themes": [
+        "Études classiques",
+        "Littérature",
+        "Philologie",
+        "Antiquité"
+      ],
+      "journal_url": "",
+      "mirabel_url": "https://reseau-mirabel.info/revue/1607",
+      "mosar": null
     }
   ]
 }
