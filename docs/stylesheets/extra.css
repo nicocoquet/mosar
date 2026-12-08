@@ -619,3 +619,13 @@
   margin-top: .25rem;
   padding-top: .55rem;
 }
+
+
+/* Attribution éditoriale sous chaque graphique, y compris les sous-graphiques. */
+.statistics-card .statistics-credit {
+  margin: .25rem 0 0;
+  color: var(--mosar-ink);
+  font-size: .65rem;
+  line-height: 1.35;
+  text-align: right;
+}
