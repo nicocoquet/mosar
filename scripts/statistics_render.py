@@ -683,15 +683,27 @@ def creation_decades(year_counts, first=1860, last=2026):
     return decades
 
 
+def creation_axis_years(first, last):
+    return sorted({first, last, *range((first + 9) // 10 * 10, last + 1, 10)})
+
+
 def creation_years_svg(year_counts, lang, first=1860, last=2026):
-    width, height, left, right, top, bottom = 960, 350, 35, 25, 16, 45
+    width, height, left, right, top, bottom = 960, 350, 50, 25, 30, 45
     plot_width, plot_height = width - left - right, height - top - bottom
     decades = creation_decades(year_counts, first, last)
     maximum = max([year_counts.get(y, 0) for y in range(first, last + 1)] +
                   [mean for _, _, _, mean in decades] + [1])
+    ticks = absolute_stack_ticks(maximum)
+    maximum = ticks[-1]
     step = plot_width / (last - first + 1)
     baseline = top + plot_height
     parts = [f'<line x1="{left}" y1="{baseline}" x2="{width-right}" y2="{baseline}" stroke="#dce7f2"/>']
+    axis_label = "Nombre de revues" if lang == "fr" else "Number of journals"
+    parts.append(f'<text x="{left}" y="15" style="font:13px Arial;fill:#08264a">{axis_label}</text>')
+    for tick in ticks:
+        y = baseline - plot_height * tick / maximum
+        parts.append(f'<line x1="{left}" y1="{y:.2f}" x2="{width-right}" y2="{y:.2f}" stroke="#dce7f2"/>')
+        parts.append(f'<text x="{left-8}" y="{y+4:.2f}" text-anchor="end" style="font:12px Arial;fill:#08264a">{tick}</text>')
     for lo, hi, count, mean in decades:
         x = left + (lo - first) * step
         h = plot_height * mean / maximum
@@ -705,9 +717,9 @@ def creation_years_svg(year_counts, lang, first=1860, last=2026):
         h = plot_height * count / maximum
         label = f"{year} : {count} revues" if lang == "fr" else f"{year}: {count} journals"
         parts.append(f'<g class="chart-tooltip-target" tabindex="0" role="button" aria-label="{esc(label)}" data-tooltip-label="{year}" data-tooltip-count="{count}"><rect x="{x:.2f}" y="{baseline-h:.2f}" width="{step:.2f}" height="{h:.2f}" fill="#0c598f"/></g>')
-    for year in (1860, 1900, 1950, 2000, 2026):
+    for year in creation_axis_years(first, last):
         x = left + (year - first + .5) * step
-        parts.append(f'<text x="{x:.2f}" y="{baseline+25}" text-anchor="middle" style="font:13px Arial;fill:#08264a">{year}</text>')
+        parts.append(f'<text x="{x:.2f}" y="{baseline+25}" text-anchor="middle" style="font:11px Arial;fill:#08264a">{year}</text>')
     description = "Année/décennie de création des revues" if lang == "fr" else "Journal founding year/decade"
     return f'<svg aria-label="{esc(description)}" style="display:block;width:100%;max-width:960px;height:auto" viewBox="0 0 {width} {height}">' + "".join(parts) + '</svg>'
 
@@ -722,8 +734,15 @@ def export_jpg_creation_years(chart_id, year_counts, lang="fr", first=1860, last
         ax.bar((lo + hi) / 2, mean, width=hi-lo+1, color="#a9d4f1", linewidth=0)
     ax.bar(years, counts, width=1.0, color="#0c598f", linewidth=0)
     ax.set_xlim(first - .5, last + .5)
-    ax.set_xticks([1860, 1900, 1950, 2000, 2026])
-    ax.set_ylim(bottom=0)
+    ax.set_xticks(creation_axis_years(first, last))
+    ax.tick_params(axis="x", labelsize=8)
+    maximum = max(counts + [mean for _, _, _, mean in creation_decades(year_counts, first, last)] + [1])
+    ticks = absolute_stack_ticks(maximum)
+    ax.set_ylim(0, ticks[-1])
+    ax.set_yticks(ticks)
+    ax.set_ylabel("Nombre de revues" if lang == "fr" else "Number of journals")
+    ax.set_axisbelow(True)
+    ax.grid(axis="y", color="#dce7f2", linewidth=0.7)
     fig.tight_layout()
     fig.savefig(destination / f"{chart_id}.jpg", bbox_inches="tight", facecolor="white")
     plt.close(fig)
