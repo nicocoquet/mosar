@@ -1,0 +1,36 @@
+name: Recette pilote exports graphiques
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'scripts/statistics_export_pilot.py'
+      - '.github/workflows/statistics-export-pilot.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Installer les dépendances
+        run: python -m pip install -r requirements.txt 'playwright>=1.50,<2'
+      - name: Installer Chromium
+        run: python -m playwright install --with-deps chromium
+      - name: Générer les graphiques actuels
+        run: python scripts/generate_statistics.py
+      - name: Produire et contrôler les compositions pilotes
+        run: python scripts/statistics_export_pilot.py
+      - name: Déposer les comparaisons avant-après
+        uses: actions/upload-artifact@v4
+        with:
+          name: Mosar-exports-pilotes
+          path: generated/export-pilot/
+          if-no-files-found: error
