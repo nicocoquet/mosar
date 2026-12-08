@@ -36,29 +36,39 @@ def credit(lang):
 
 
 def extract_card(page, content, chart_id):
-    start = f"<!-- CHART:{chart_id}:START -->"
-    end = f"<!-- CHART:{chart_id}:END -->"
+    # Le sous-graphique des secteurs est la première représentation de
+    # la carte Disciplines ; le treemap disciplinaire est la seconde.
+    card_id = "disciplines-revues" if chart_id == "secteurs-revues" else chart_id
+    start = f"<!-- CHART:{card_id}:START -->"
+    end = f"<!-- CHART:{card_id}:END -->"
     if content.count(start) != 1 or content.count(end) != 1:
-        raise ValueError(f"Carte graphique non unique : {chart_id}")
+        raise ValueError(f"Carte graphique non unique : {card_id}")
     fragment = content.split(start, 1)[1].split(end, 1)[0]
-    # Les boutons de téléchargement contiennent eux aussi des SVG.
-    match = re.search(r'<div class="chart-shell">\s*(<svg\b[^>]*>.*?</svg>)', fragment, re.S)
-    if not match:
-        raise ValueError(f"SVG intégré introuvable : {chart_id}")
-    raw = match.group(1)
-    # Après la capture du SVG précédent, revenir à un document HTML.
+    matches = re.findall(r'<div class="chart-shell">\s*(<svg\b[^>]*>.*?</svg>)', fragment, re.S)
+    expected = 2 if card_id == "disciplines-revues" else 1
+    if len(matches) != expected:
+        raise ValueError(f"Nombre de dessins inattendu : {card_id}, {len(matches)}")
+    raw = matches[-1] if chart_id == "disciplines-revues" else matches[0]
     page.goto("about:blank")
     page.set_content(fragment)
-    metadata = page.evaluate("""() => ({
-        legends: Array.from(document.querySelectorAll('.chart-legend-item')).map(el => {
-            const swatch = el.querySelector('.chart-legend-swatch');
-            const dash = el.querySelector('.chart-legend-dash');
-            if (!swatch && !dash) throw new Error('Symbole de légende inconnu');
-            return {text: el.textContent.trim(), color: swatch ? swatch.style.backgroundColor : '#b74f17', dash: !!dash};
-        }),
-        notes: Array.from(document.querySelectorAll('.statistics-method-note'), el => el.textContent.trim()),
-        definitions: Array.from(document.querySelectorAll('.level-legend .legend-item p'), el => el.textContent.trim())
-    })""")
+    metadata = page.evaluate("""chartId => {
+        const card = document.querySelector('.statistics-card');
+        const root = chartId === 'secteurs-revues' ? card.querySelector('.statistics-subchart') : card;
+        if (!root) throw new Error('Carte graphique absente');
+        const owned = selector => Array.from(root.querySelectorAll(selector)).filter(el =>
+            chartId !== 'disciplines-revues' || !el.closest('.statistics-subchart'));
+        return {
+            legends: owned('.chart-legend-item').map(el => {
+                const swatch = el.querySelector('.chart-legend-swatch');
+                const dash = el.querySelector('.chart-legend-dash');
+                if (!swatch && !dash) throw new Error('Symbole de légende inconnu');
+                return {text: el.textContent.trim(), color: swatch ? swatch.style.backgroundColor : '#b74f17', dash: !!dash};
+            }),
+            notes: owned('.statistics-method-note').map(el => el.textContent.trim()),
+            definitions: owned('.level-legend .legend-item p').map(el => el.textContent.trim()),
+            credits: owned('.statistics-credit').map(el => el.textContent.trim())
+        };
+    }""", chart_id)
     return raw, metadata
 
 
