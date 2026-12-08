@@ -9,6 +9,7 @@ TITLES = {
     "acces-ouvert-rattachement": {"fr": "Ouverture selon le degré de proximité", "en": "Open access by degree of proximity"},
     "format-publication": {"fr": "Ventilation des revues selon leur format de publication", "en": "Breakdown of journals by publication format"},
     "acces-format-publication": {"fr": "Ouverture selon le format de publication", "en": "Open access by publication format"},
+    "diffuseur-numerique": {"fr": "Diffuseur numérique", "en": "Digital distributor"},
     "annee-creation": {"fr": "Année/décennie de création des revues", "en": "Journal founding year/decade"},
     "acces-date-creation": {"fr": "Ouverture selon l’ancienneté des revues", "en": "Open access by journal age"},
     "periodicite-revues": {"fr": "Périodicité de publication", "en": "Publication frequency"},
