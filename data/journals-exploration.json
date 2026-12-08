@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-01T13:48:31+00:00",
+    "generated_at": "2026-12-08T10:07:20+00:00",
     "cluster_id": 146,
     "mirabel_active_titles": 196,
     "mirabel_unique_reviews": 196,
@@ -1200,9 +1200,16 @@
         "ROAD": {
           "label": "ROAD",
           "url": "http://road.issn.org/issn/2109-9103"
+        },
+        "DDH": {
+          "label": "DDH",
+          "url": "https://ddh.diamas.org/en/journals/24248"
         }
       },
-      "ddh": null,
+      "ddh": {
+        "url": "https://ddh.diamas.org/en/journals/24248",
+        "label": "DDH"
+      },
       "themes": [
         "Arts visuels"
       ],
@@ -7949,9 +7956,16 @@
         "ROAD": {
           "label": "ROAD",
           "url": "http://road.issn.org/issn/2558-7935"
+        },
+        "DDH": {
+          "label": "DDH",
+          "url": "https://ddh.diamas.org/en/journals/24251"
         }
       },
-      "ddh": null,
+      "ddh": {
+        "url": "https://ddh.diamas.org/en/journals/24251",
+        "label": "DDH"
+      },
       "themes": [
         "Cultures et sociétés",
         "Science politique, droit et vie publique"
