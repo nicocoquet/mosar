@@ -11,6 +11,7 @@ CHART_IDS = [
     "format-publication",
     "acces-format-publication",
     "diffuseur-numerique",
+    "acces-diffuseur-numerique",
     "annee-creation",
     "acces-date-creation",
     "periodicite-revues",
