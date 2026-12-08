@@ -155,6 +155,33 @@
     a.href = url; a.download = 'mosar-rapport-erreur.txt'; a.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
+  async function statisticsDownload(job) {
+    const link = $('admin-statistics-download');
+    const status = $('admin-statistics-status');
+    link.hidden = true;
+    link.removeAttribute('href');
+    status.hidden = true;
+    if (job.status !== 'completed') return true;
+    const run = /^https:\/\/github\.com\/[^/]+\/[^/]+\/actions\/runs\/(\d+)(?:\/.*)?$/.exec(job.workflow_url || '');
+    if (!run) {
+      status.textContent = t('Archive non identifiable pour ce workflow.', 'Archive could not be identified for this workflow.');
+      status.hidden = false;
+      return true;
+    }
+    const url = new URL('downloads/Mosar-statistiques-' + run[1] + '.zip', root.dataset.siteUrl);
+    try {
+      const response = await fetch(url.href, {method:'HEAD', cache:'no-store'});
+      if (response.ok && /zip|octet-stream/i.test(response.headers.get('content-type') || '')) {
+        link.href = url.href;
+        link.download = 'Mosar-statistiques.zip';
+        link.hidden = false;
+        return true;
+      }
+    } catch { /* Publication may still be propagating. */ }
+    status.textContent = t('Archive en attente de mise en ligne…', 'Waiting for the archive to become available…');
+    status.hidden = false;
+    return false;
+  }
   async function refresh() {
     if (!state.jobToken) return;
     busy(true); error('');
@@ -183,7 +210,8 @@
         const a = safeLink(job.site_url, t('Voir le site Mosar', 'Visit Mosar site'));
         if (a) { if (links.childNodes.length) links.append(' · '); links.append(a); }
       }
-      if (job.status === 'queued' || job.status === 'processing') schedulePolling();
+      const archiveReady = await statisticsDownload(job);
+      if (job.status === 'queued' || job.status === 'processing' || !archiveReady) schedulePolling();
       else stopPolling();
     } catch (e) {
       if (!state.session) {

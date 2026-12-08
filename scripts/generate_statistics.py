@@ -1,7 +1,8 @@
 from statistics_build import build
 from statistics_data import derive, read_rows
 from statistics_project import DEFAULT_SOURCE
-from statistics_publication import DOWNLOADS, OUTPUTS
+import os
+from statistics_publication import DOWNLOADS, OUTPUTS, archive_downloads
 
 
 def main():
@@ -12,6 +13,9 @@ def main():
 
     for lang, path in OUTPUTS.items():
         path.write_text(build(data, lang), encoding="utf-8")
+
+    if os.environ.get("GITHUB_RUN_ID"):
+        archive_downloads(os.environ["GITHUB_RUN_ID"])
 
     opened = sum(v["open"] for v in data["level_access"].values())
     print(
