@@ -10,7 +10,7 @@ from mosar_dashboard import (
 )
 from mosar_model import PROX_DEFS, PROXIMITY_LEVELS
 from statistics_data import rpct
-from mosar_distributors import DISTRIBUTOR_CATEGORIES, integer_percentages
+from mosar_distributors import DISTRIBUTOR_CATEGORIES, NO_DIGITAL_DISTRIBUTION, distributor_access_groups, integer_percentages
 from statistics_render import distributor_horizontal_svg, export_jpg_distributor_horizontal
 from statistics_publication import INTRO_FILES
 from statistics_translations import translate_categories, translate_headers
@@ -28,6 +28,7 @@ STATISTICS_SECTIONS = (
         ("format-publication", "Répartition par format", "Distribution by format"),
         ("acces-format-publication", "Ouverture par format", "Open access by format"),
         ("diffuseur-numerique", "Diffuseur numérique", "Digital distributor"),
+        ("acces-diffuseur-numerique", "Ouverture selon le diffuseur numérique", "Open access by digital distributor"),
     )),
     ("anciennete", {"fr": "Ancienneté des revues", "en": "Journal age"}, (
         ("annee-creation", "Année/décennie de création", "Founding year/decade"),
@@ -191,6 +192,34 @@ def build(data, lang):
     if missing:
         note += f" {missing} revue(s) sans diffuseur renseigné, exclue(s)." if lang == "fr" else f" {missing} journal(s) with missing distributor values excluded."
     out.append(block("diffuseur-numerique", svg, lang, legend_html=f'<p class="statistics-method-note">{note}</p>'))
+
+    # Même référentiel et même ordre que le graphique précédent, hors absence de diffusion.
+    digital_groups = distributor_access_groups(data["distributor_access"])
+    labels, grouped = display_grouped(list(digital_groups), digital_groups, lang)
+    chart_id = "acces-diffuseur-numerique"
+    svg = structure_access_horizontal_svg(labels, series, grouped, lang, description=TITLES[chart_id][lang], wide_labels=True)
+    table_rows = []
+    for label in labels:
+        opened = grouped[label].get("open", 0)
+        restricted = grouped[label].get("restricted", 0)
+        n = opened + restricted
+        pct = round(100 * opened / n) if n else None
+        table_rows.append((label, opened, restricted, n, pct, 100 - pct if n else None))
+    export_table(chart_id, ["Diffuseur numérique", "Accès ouvert", "Accès restreint", "Nombre", "Accès ouvert (%)", "Accès restreint (%)"], table_rows, lang=lang)
+    export_svg(chart_id, svg, lang=lang)
+    export_jpg_structure_horizontal(chart_id, labels, series, grouped, lang=lang, consistent_percent=True, wide_labels=True)
+    no_digital = data["distributors"][NO_DIGITAL_DISTRIBUTION]
+    included = sum(row[3] for row in table_rows)
+    if included + no_digital + missing != total:
+        raise ValueError("Périmètre du croisement diffuseur/accès incohérent")
+    note = (
+        f"Périmètre : {included} revue(s). Les revues sans diffusion numérique ({no_digital}) sont exclues de cette comparaison. Les pourcentages sont calculés au sein de chaque catégorie ; une catégorie vide n'a pas de taux."
+        if lang == "fr" else
+        f"Scope: {included} journal(s). Journals with no digital distribution ({no_digital}) are excluded from this comparison. Percentages are calculated within each category; empty categories have no rate."
+    )
+    if missing:
+        note += f" {missing} revue(s) sans diffuseur renseigné également exclue(s)." if lang == "fr" else f" {missing} journal(s) with missing distributor values also excluded."
+    out.append(block(chart_id, svg, lang, legend_html=stacked_legend(series, lang) + f'<p class="statistics-method-note">{note}</p>'))
 
     years = sorted(data["years"])
     values = [data["years"][y] for y in years]
