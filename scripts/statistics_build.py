@@ -52,6 +52,15 @@ SHORT_TITLES = {
 }
 
 
+def chart_credit(lang):
+    text = (
+        "Données et DAO : Ibtissam Qaddi (MSH Mondes)."
+        if lang == "fr" else
+        "Data and computer-aided drawing: Ibtissam Qaddi (MSH Mondes)."
+    )
+    return f'<p class="statistics-credit">{text}</p>'
+
+
 def block(chart_id, svg, lang, extra="", legend_html="", pre_chart_html=""):
     # Markdown dans HTML (md_in_html) permet au titre h3 d'être repris par la ToC.
     short = SHORT_TITLES[chart_id][lang]
@@ -65,7 +74,7 @@ def block(chart_id, svg, lang, extra="", legend_html="", pre_chart_html=""):
         f'<!-- CHART:{chart_id}:START -->\n'
         '<section class="statistics-card" markdown="1">\n\n'
         f'### {TITLES[chart_id][lang]} {{#{chart_id} .statistics-title data-toc-label="{short}"}}\n\n'
-        f'{pre_chart_html}{legend_html}<div class="chart-block"><div class="chart-layout"{layout_style}><div class="chart-shell">{svg}</div>{extra}</div>{downloads}</div>\n\n'
+        f'{pre_chart_html}{legend_html}<div class="chart-block"><div class="chart-layout"{layout_style}><div class="chart-shell">{svg}{chart_credit(lang)}</div>{extra}</div>{downloads}</div>\n\n'
         '</section>\n'
         f'<!-- CHART:{chart_id}:END -->'
     )
@@ -302,7 +311,7 @@ def build(data, lang):
         )
     sector_html = (
         f'<div class="statistics-subchart">{sector_legend}'
-        f'{sector_note}<div class="chart-shell">{sector_svg}</div></div>'
+        f'{sector_note}<div class="chart-shell">{sector_svg}{chart_credit(lang)}</div></div>'
     )
     out.append(block("disciplines-revues", svg, lang, pre_chart_html=sector_html))
     access_block("acces-discipline", "Discipline", categories, data["discipline_access"])
