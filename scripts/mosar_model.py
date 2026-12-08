@@ -95,6 +95,7 @@ DATE_ACCESS_GROUPS = (
 
 PERIODICITY_LABELS = {
     0.5: "Un numéro tous les deux ans",
+    1.5: "Un à deux numéros par an",
     1: "Annuel (1 nᵒ/an)",
     2: "Semestriel (2 nᵒˢ/an)",
     3: "Quadrimestriel (3 nᵒˢ/an)",
