@@ -892,3 +892,45 @@ def export_jpg_stacked(chart_id, categories, series, values, percent=False, aver
     fig.tight_layout()
     fig.savefig(destination / f"{chart_id}.jpg", facecolor="white")
     plt.close(fig)
+
+
+def distributor_horizontal_svg(labels, values, percentages, lang):
+    """Horizontal counts, with the same integer shares as the tabular exports."""
+    import textwrap
+    width, left, right, top, row_height, bottom = 960, 340, 112, 16, 86, 20
+    height = top + row_height * len(labels) + bottom
+    plot_width = width - left - right
+    maximum = max(values, default=0) or 1
+    parts = []
+    for i, (label, count, pct) in enumerate(zip(labels, values, percentages)):
+        y = top + i * row_height
+        lines = textwrap.wrap(label, width=38, break_long_words=False)
+        first_y = y + 34 - (len(lines) - 1) * 17 / 2
+        for j, line in enumerate(lines):
+            parts.append(f'<text x="12" y="{first_y+j*17:.1f}" style="font:14px Arial;fill:#08264a">{esc(line)}</text>')
+        w = plot_width * count / maximum
+        detail = f"{label} : {count} ({pct} %)"
+        parts.append(f'<g class="chart-tooltip-target" tabindex="0" role="button" aria-label="{esc(detail)}" data-tooltip-label="{esc(label)}" data-tooltip-count="{count}" data-tooltip-percent="{pct}"><rect x="{left}" y="{y+9}" width="{w:.2f}" height="40" fill="#0c598f"/><text x="{left+w+8:.2f}" y="{y+34}" style="font:700 14px Arial;fill:#08264a">{count} ({pct} %)</text></g>')
+    title = "Diffuseur numérique" if lang == "fr" else "Digital distributor"
+    return f'<svg aria-label="{esc(title)}" style="display:block;width:100%;max-width:960px;height:auto" viewBox="0 0 {width} {height}">' + "".join(parts) + "</svg>"
+
+
+def export_jpg_distributor_horizontal(chart_id, labels, values, percentages, lang="fr"):
+    import textwrap
+    destination = downloads_for(lang)
+    destination.mkdir(parents=True, exist_ok=True)
+    fig, ax = plt.subplots(figsize=(11, max(4, len(labels) * 1.0)), dpi=150)
+    bars = ax.barh(range(len(labels)), values, color="#0c598f", height=.55)
+    ax.set_yticks(range(len(labels)), ["\n".join(textwrap.wrap(label, width=38, break_long_words=False)) for label in labels])
+    maximum = max(values, default=0) or 1
+    ax.set_xlim(0, maximum * 1.23)
+    ax.invert_yaxis()
+    ax.set_xticks([])
+    for bar, count, pct in zip(bars, values, percentages):
+        ax.text(count + maximum * .015, bar.get_y() + bar.get_height()/2, f"{count} ({pct} %)", va="center", fontsize=10, color="#08264a", fontweight="bold")
+    for spine in ax.spines.values():
+        spine.set_visible(False)
+    ax.tick_params(axis="y", length=0)
+    fig.tight_layout()
+    fig.savefig(destination / f"{chart_id}.jpg", facecolor="white", bbox_inches="tight")
+    plt.close(fig)
