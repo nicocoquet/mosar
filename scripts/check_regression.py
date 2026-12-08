@@ -6,6 +6,7 @@ Les tests sur valeurs attendues restent dans tests/check_fixture.py.
 """
 from statistics_data import derive, read_rows
 from statistics_project import DEFAULT_SOURCE
+from mosar_distributors import DISTRIBUTOR_CATEGORIES, NO_DIGITAL_DISTRIBUTION, distributor_access_groups, integer_percentages
 
 
 def check(condition, message):
@@ -80,6 +81,19 @@ def main():
         sum(sum(values.values()) for _, _, values in data["creation_quantiles"]) == years,
         "quantiles chronologiques incohérents",
     )
+
+    distributors = data["distributors"]
+    groups = distributor_access_groups(data["distributor_access"])
+    check(set(distributors) <= set(DISTRIBUTOR_CATEGORIES), "diffuseur hors référentiel")
+    for category in DISTRIBUTOR_CATEGORIES:
+        counts = data["distributor_access"].get(category, {})
+        check(set(counts) <= {"open", "restricted"}, f"diffuseur/{category} : statut inconnu")
+        check(sum(counts.values()) == distributors[category], f"diffuseur/{category} : effectifs incohérents")
+    recorded = sum(distributors.values())
+    check(recorded <= total, "ventilation diffuseurs supérieure au corpus")
+    check(sum(integer_percentages([distributors[c] for c in DISTRIBUTOR_CATEGORIES])) == (100 if recorded else 0), "somme des pourcentages diffuseurs")
+    check(NO_DIGITAL_DISTRIBUTION not in groups, "absence de diffusion incluse dans le croisement")
+    check(sum(sum(v.values()) for v in groups.values()) == recorded - distributors[NO_DIGITAL_DISTRIBUTION], "périmètre numérique incohérent")
 
     print(
         f"Non-régression statistiques : OK "
