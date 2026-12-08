@@ -46,6 +46,8 @@ def extract_card(page, content, chart_id):
     if not match:
         raise ValueError(f"SVG intégré introuvable : {chart_id}")
     raw = match.group(1)
+    # Après la capture du SVG précédent, revenir à un document HTML.
+    page.goto("about:blank")
     page.set_content(fragment)
     metadata = page.evaluate("""() => ({
         legends: Array.from(document.querySelectorAll('.chart-legend-item')).map(el => {
