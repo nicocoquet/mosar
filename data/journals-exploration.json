@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T10:07:20+00:00",
+    "generated_at": "2026-12-08T10:13:10+00:00",
     "cluster_id": 146,
     "mirabel_active_titles": 196,
     "mirabel_unique_reviews": 196,
@@ -652,7 +652,7 @@
       "mosar": {
         "proximity_level": "1",
         "open_access": "Accès ouvert",
-        "discipline": "Pluridisciplinaire",
+        "discipline": "Interdisciplinaire",
         "editorial_structure": "éditeur privé",
         "licence": "Tous droits réservés",
         "licence_mentioned": "oui",
@@ -1887,7 +1887,7 @@
       "mosar": {
         "proximity_level": "1",
         "open_access": "Accès ouvert",
-        "discipline": "Pluridisciplinaire",
+        "discipline": "Économie, géographie, science politique, ethnologie, sociologie",
         "editorial_structure": "éditeur public",
         "licence": "CC BY-NC-ND 4.0",
         "licence_mentioned": "oui",
@@ -7266,7 +7266,7 @@
       "mosar": {
         "proximity_level": "3",
         "open_access": "Accès restreint",
-        "discipline": "Histoire",
+        "discipline": "Codicologie",
         "editorial_structure": "éditeur privé",
         "licence": "Tous droits réservés, CC-BY",
         "licence_mentioned": "oui",
