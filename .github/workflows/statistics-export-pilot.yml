@@ -25,7 +25,7 @@ jobs:
       - name: Installer Chromium
         run: python -m playwright install --with-deps chromium
       - name: Générer les graphiques actuels
-        run: python scripts/generate_statistics.py
+        run: python scripts/generate_statistics.py --legacy-exports
       - name: Produire et contrôler les compositions pilotes
         run: python scripts/statistics_export_pilot.py
       - name: Déposer les comparaisons avant-après
