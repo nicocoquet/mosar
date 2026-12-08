@@ -13,8 +13,18 @@ from mosar_dashboard import (
     STRUCTURE_ACCESS_ORDER,
 )
 from mosar_model import DISCIPLINE_MAP
+from mosar_distributors import DISTRIBUTOR_CATEGORIES
 
 CATEGORY_EN = {
+    # Diffuseurs numériques
+    "OpenEdition Journals": "OpenEdition Journals",
+    "Cairn.info": "Cairn.info",
+    "Grands éditeurs internationaux (Elsevier, Springer, Taylor & Francis, Sage, Wiley, Cambridge)": "Major international publishers (Elsevier, Springer, Taylor & Francis, Sage, Wiley, Cambridge)",
+    "Site propre de la revue + solution OJS/PKP": "Journal website + OJS/PKP solution",
+    "Site de l'éditeur (ou du laboratoire)": "Publisher (or laboratory) website",
+    "Autres (HAL, pépinières)": "Other (HAL, journal incubators)",
+    "JSTOR": "JSTOR",
+    "Pas de diffusion numérique": "No digital distribution",
     # Formats
     "Numérique": "Digital",
     "Papier": "Print",
@@ -80,6 +90,7 @@ CATEGORY_EN = {
 }
 
 HEADERS_EN = {
+    "Diffuseur numérique": "Digital distributor",
     "Niveau": "Level",
     "Nombre": "Count",
     "Pourcentage": "Percentage",
@@ -128,7 +139,8 @@ def translate_headers(headers, lang):
 def check_reference_categories():
     """Vérifie la couverture des catégories définies par les référentiels."""
     reference = (
-        set(FORMAT_CATEGORIES)
+        set(DISTRIBUTOR_CATEGORIES)
+        | set(FORMAT_CATEGORIES)
         | set(PERIOD_ORDER)
         | set(DATE_ACCESS_CATEGORIES)
         | set(PERIODICITY_CATEGORIES)
