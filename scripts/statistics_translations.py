@@ -96,6 +96,8 @@ HEADERS_EN = {
     "Pourcentage": "Percentage",
     "Accès ouvert": "Open access",
     "Accès restreint": "Restricted access",
+    "Accès ouvert (%)": "Open access (%)",
+    "Accès restreint (%)": "Restricted access (%)",
     "Format": "Format",
     "Année": "Year",
     "Début": "Start",
