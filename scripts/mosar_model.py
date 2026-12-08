@@ -47,6 +47,9 @@ DISCIPLINE_MAP = {
     "Architecture": "Pluridisciplinaire", "Logistique": "Économie, gestion, finance, marketing", "Mécanique": "STM (sciences, technologie, médecine)", "Droit (histoire et anthropologie)": "Droit",
     "Mathématiques": "STM (sciences, technologie, médecine)", "Informatique": "STM (sciences, technologie, médecine)", "Histoire de l'art": "Arts", "Étude de genre": "Sociologie",
     "Histoire et sociologie des sciences": "Pluridisciplinaire", "Ethnologie": "Anthropologie", "Philosophie, pluridisciplinaire": "Philosophie",
+    "Interdisciplinaire": "Pluridisciplinaire",
+    "Codicologie": "Histoire",
+    "Économie, géographie, science politique, ethnologie, sociologie": "Pluridisciplinaire",
 }
 
 LICENCE_MAP = {
