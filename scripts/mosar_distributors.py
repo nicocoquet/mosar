@@ -75,6 +75,14 @@ GROUPS = (
 )
 
 DISTRIBUTOR_CATEGORIES = tuple(label for label, _ in GROUPS)
+NO_DIGITAL_DISTRIBUTION = "Pas de diffusion numérique"
+DISTRIBUTOR_ACCESS_CATEGORIES = tuple(c for c in DISTRIBUTOR_CATEGORIES if c != NO_DIGITAL_DISTRIBUTION)
+
+
+def distributor_access_groups(source):
+    """Périmètre du graphique d'ouverture : sept catégories, ordre inchangé."""
+    return {category: source.get(category, {}) for category in DISTRIBUTOR_ACCESS_CATEGORIES}
+
 
 def normalize(value):
     return "" if value is None else re.sub(r"\s+", " ", str(value).strip()).casefold()
