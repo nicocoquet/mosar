@@ -155,10 +155,10 @@ def build(data, lang):
     out.append(block("format-publication", svg, lang, legend_html=simple_category_legend(labels, lang)))
 
     labels, grouped = display_grouped(categories, data["format_access"], lang)
-    svg = structure_access_horizontal_svg(labels, series, grouped, lang)
+    svg = stacked_svg(labels, series, grouped, lang, percent=False)
     export_table("acces-format-publication", ["Format", "Accès ouvert", "Accès restreint"], [(label, grouped[label]["open"], grouped[label]["restricted"]) for label in labels], lang=lang)
     export_svg("acces-format-publication", svg, lang=lang)
-    export_jpg_structure_horizontal("acces-format-publication", labels, series, grouped, lang=lang)
+    export_jpg_stacked("acces-format-publication", labels, series, grouped, percent=False, lang=lang)
     out.append(block("acces-format-publication", svg, lang, legend_html=stacked_legend(series, lang)))
 
     years = sorted(data["years"])
