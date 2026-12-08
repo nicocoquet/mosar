@@ -222,6 +222,29 @@ def main():
         "Histoire": {"open": 1, "restricted": 1},
     }, "Croisement accès et discipline")
 
+    from mosar_distributors import DISTRIBUTOR_CATEGORIES, distributor_category, integer_percentages
+    assert_equal(integer_percentages([64, 42, 40, 15, 23, 7, 1, 3]), [33, 22, 20, 8, 12, 4, 0, 1], "Arrondi sur 195 revues")
+    assert_equal(integer_percentages([1, 1, 1]), [34, 33, 33], "Départage stable")
+    assert_equal(integer_percentages([0, 0]), [0, 0], "Corpus sans valeurs")
+    assert_equal(distributor_category("Cairn.info|OpenEdition Journals", 1), DISTRIBUTOR_CATEGORIES[1], "Valeur composite exclusive")
+    assert_equal(distributor_category("OpenEdition Books", 1), DISTRIBUTOR_CATEGORIES[0], "OpenEdition Books")
+    assert_equal(distributor_category("aucun", 1), DISTRIBUTOR_CATEGORIES[7], "Absence explicite")
+    assert_equal(distributor_category(None, 1), None, "Valeur manquante")
+    try:
+        distributor_category("Diffuseur inconnu", 1)
+    except SystemExit:
+        pass
+    else:
+        raise AssertionError("Une valeur inconnue doit être rejetée")
+    sample_source = StatisticsSource(FIXTURE, "recensement", dict(FIXTURE_COLUMNS, digital_distributor="Diffuseur numérique"))
+    sample = [dict(rows[0]), dict(rows[0]), dict(rows[0])]
+    for row, raw, state in zip(sample, ("OpenEdition Books", "OpenEdition Journals", None), ("oui", "non", "oui")):
+        row["Diffuseur numérique"] = raw
+        row[FIXTURE_COLUMNS["open_access"]] = state
+    result = derive(sample, sample_source)
+    assert_equal(dict(result["distributors"]), {DISTRIBUTOR_CATEGORIES[0]: 2}, "Effectifs diffuseurs exclusifs")
+    assert_equal(nested_dict(result["distributor_access"]), {DISTRIBUTOR_CATEGORIES[0]: {"open": 1, "restricted": 1}}, "Croisement accès/diffuseur")
+
     print("Fixture statistique : OK")
     print("12 revues fictives contrôlées.")
     print("Toutes les dimensions du tableau de bord sont conformes.")
