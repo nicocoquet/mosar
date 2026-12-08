@@ -58,6 +58,8 @@ hide:
     <h2 id="admin-result-title">État de la publication</h2>
     <div id="admin-result-icon" class="admin-outcome-icon" aria-hidden="true"></div>
     <p id="admin-result-status" role="status" aria-live="polite">En attente du traitement…</p>
+    <a class="md-button md-button--primary" id="admin-statistics-download" hidden download>Télécharger l’ensemble des statistiques et graphiques (.zip)</a>
+    <p id="admin-statistics-status" role="status" aria-live="polite" hidden></p>
     <button type="button" class="md-button" id="admin-error-download" hidden>Télécharger le rapport d’erreur</button>
   </section>
   </div>
