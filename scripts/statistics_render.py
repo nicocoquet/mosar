@@ -135,6 +135,17 @@ def pie_svg(labels, values, lang):
     return f'<svg style="display:block;width:100%;max-width:540px;height:auto" viewBox="0 0 360 360">' + "".join(parts) + "</svg>"
 
 
+def absolute_stack_ticks(maximum):
+    """Integer ticks, approximately six intervals, including zero."""
+    import math
+    target = max(1, maximum / 6)
+    magnitude = 10 ** math.floor(math.log10(target))
+    step = int(next(magnitude * n for n in (1, 2, 2.5, 5, 10) if magnitude * n >= target))
+    step = max(1, step)
+    ceiling = max(step, math.ceil(maximum / step) * step)
+    return list(range(0, ceiling + 1, step))
+
+
 def stacked_svg(categories, series, values, lang, percent=False, average=None):
     width, height, left, right, top, bottom = 900, 420, 70, 30, 30, 55
     plot_width = width - left - right
@@ -143,6 +154,15 @@ def stacked_svg(categories, series, values, lang, percent=False, average=None):
     bar_width = min(115, gap * .62)
     max_total = max(sum(values[c].values()) for c in categories) if categories else 1
     parts = []
+    if not percent:
+        ticks = absolute_stack_ticks(max_total)
+        max_total = ticks[-1]
+        axis_label = 'Nombre de revues' if lang == 'fr' else 'Number of journals'
+        parts.append(f'<text x="{left}" y="18" style="font:13px Arial;fill:#08264a">{axis_label}</text>')
+        for tick in ticks:
+            y = top + plot_height * (1 - tick / max_total)
+            parts.append(f'<line x1="{left}" y1="{y:.1f}" x2="{width-right}" y2="{y:.1f}" stroke="#dce7f2"/>')
+            parts.append(f'<text x="{left-9}" y="{y+4:.1f}" text-anchor="end" style="font:12px Arial;fill:#08264a">{tick}</text>')
 
     for i, category in enumerate(categories):
         x = left + i * gap + (gap - bar_width) / 2
@@ -833,6 +853,13 @@ def export_jpg_stacked(chart_id, categories, series, values, percent=False, aver
         bottom = [a + b for a, b in zip(bottom, ys)]
     if average is not None and percent:
         ax.axhline(average * 100, linestyle="--")
+    if not percent:
+        ticks = absolute_stack_ticks(max(bottom, default=0))
+        ax.set_ylim(0, ticks[-1])
+        ax.set_yticks(ticks)
+        ax.set_ylabel('Nombre de revues' if lang == 'fr' else 'Number of journals')
+        ax.set_axisbelow(True)
+        ax.grid(axis='y', color='#dce7f2', linewidth=0.7)
     ax.legend()
     ax.tick_params(axis="x", rotation=30)
     fig.tight_layout()
