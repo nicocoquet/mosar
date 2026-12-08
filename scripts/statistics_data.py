@@ -5,6 +5,7 @@ import math
 import re
 
 from openpyxl import load_workbook
+from mosar_distributors import distributor_category
 
 from mosar_model import (
     ALLOWED_STRUCTURES,
@@ -51,6 +52,7 @@ def read_rows(source):
         source.columns["creation_year"],
         source.columns["discipline"],
         *([source.columns["sector"]] if "sector" in source.columns else []),
+        *([source.columns["digital_distributor"]] if "digital_distributor" in source.columns else []),
         source.columns["publisher_type"],
         source.columns["licence"],
     ]
@@ -150,6 +152,8 @@ def derive(rows, source):
     levels, formats, years, periods = Counter(), Counter(), Counter(), Counter()
     periodicities, disciplines, structures, rights = Counter(), Counter(), Counter(), Counter()
     sectors = Counter()
+    distributors = Counter()
+    distributor_access = defaultdict(Counter)
     level_access, format_access, date_access, structure_access = defaultdict(Counter), defaultdict(Counter), defaultdict(Counter), defaultdict(Counter)
     periodicity_access, discipline_access = defaultdict(Counter), defaultdict(Counter)
     year_access = defaultdict(Counter)
@@ -157,6 +161,11 @@ def derive(rows, source):
     for row in rows:
         rn = row["_row"]
         a = access(row[columns["open_access"]], rn)
+        if "digital_distributor" in columns:
+            distributor = distributor_category(row[columns["digital_distributor"]], rn)
+            if distributor is not None:
+                distributors[distributor] += 1
+                distributor_access[distributor][a] += 1
         try:
             level = int(row[columns["proximity"]])
         except (TypeError, ValueError):
@@ -241,6 +250,7 @@ def derive(rows, source):
         ("périodicités", periodicities),
         ("droits", rights),
         ("secteurs", sectors),
+        ("diffuseurs", distributors),
     ]
 
     for name, counter in partial_counters:
@@ -250,11 +260,13 @@ def derive(rows, source):
                 f"{sum(counter.values())}/{total}"
             )
 
-    for marginal, crossed in ((periodicities, periodicity_access), (disciplines, discipline_access)):
+    for marginal, crossed in ((periodicities, periodicity_access), (disciplines, discipline_access), (distributors, distributor_access)):
         if dict(marginal) != {key: sum(counts.values()) for key, counts in crossed.items()}:
             raise ValueError("Inconsistent access cross-tabulation")
 
     return {
+        "distributors": distributors,
+        "distributor_access": distributor_access,
         "periodicity_access": periodicity_access,
         "discipline_access": discipline_access,
         "total": total,
