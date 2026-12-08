@@ -81,6 +81,9 @@ jobs:
       - name: Vérifier la construction du site
         run: mkdocs build --strict
 
+      - name: Tester le téléchargement des statistiques depuis Admin
+        run: python tests/check_admin_download_browser.py
+
       - name: Configurer Git
         if: github.event_name != 'pull_request'
         run: |
