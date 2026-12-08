@@ -245,6 +245,22 @@ def main():
     assert_equal(dict(result["distributors"]), {DISTRIBUTOR_CATEGORIES[0]: 2}, "Effectifs diffuseurs exclusifs")
     assert_equal(nested_dict(result["distributor_access"]), {DISTRIBUTOR_CATEGORIES[0]: {"open": 1, "restricted": 1}}, "Croisement accès/diffuseur")
 
+    # Le périmètre du croisement exclut l'absence explicite et les valeurs manquantes.
+    from mosar_distributors import distributor_access_groups, NO_DIGITAL_DISTRIBUTION
+    sample = [dict(rows[0]) for _ in range(5)]
+    for row, raw, state in zip(sample, ("OpenEdition Books", "OpenEdition Journals", "aucun", None, "Cairn.info"), ("oui", "non", "non", "oui", "non")):
+        row["Diffuseur numérique"] = raw
+        row[FIXTURE_COLUMNS["open_access"]] = state
+    result = derive(sample, sample_source)
+    groups = distributor_access_groups(result["distributor_access"])
+    assert_equal(tuple(groups), tuple(c for c in DISTRIBUTOR_CATEGORIES if c != NO_DIGITAL_DISTRIBUTION), "Ordre des sept catégories numériques")
+    assert_equal(result["distributors"][NO_DIGITAL_DISTRIBUTION], 1, "Absence de diffusion conservée dans la ventilation")
+    assert_equal(sum(sum(counts.values()) for counts in groups.values()), 3, "Périmètre numérique exclusif")
+    assert_equal(dict(groups["OpenEdition Journals"]), {"open": 1, "restricted": 1}, "Accès OpenEdition")
+    assert_equal(dict(groups["Cairn.info"]), {"restricted": 1}, "Accès Cairn")
+    assert_equal(dict(groups["JSTOR"]), {}, "Catégorie vide sans taux")
+    assert_equal(NO_DIGITAL_DISTRIBUTION in groups, False, "Absence de diffusion exclue du croisement")
+
     print("Fixture statistique : OK")
     print("12 revues fictives contrôlées.")
     print("Toutes les dimensions du tableau de bord sont conformes.")
