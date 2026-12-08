@@ -266,13 +266,13 @@ def periodicity_display_labels(lang):
         return (
             "Plus de 4 nᵒˢ/an", "Trimestriel (4 nᵒˢ/an)",
             "Quadrimestriel (3 nᵒˢ/an)", "Semestriel (2 nᵒˢ/an)",
-            "Annuel (1 nᵒ/an)", "Biennal (0,5 nᵒ/an)",
+            "Annuel (1 nᵒ/an)", "Autre (un numéro tous les deux ans ou un à deux nᵒˢ/an)",
             "Parution continue", "Parution irrégulière",
         )
     return (
         "More than 4 issues/year", "Quarterly (4 issues/year)",
         "Three issues/year", "Semiannual (2 issues/year)",
-        "Annual (1 issue/year)", "Biennial (0.5 issue/year)",
+        "Annual (1 issue/year)", "Other (one issue every two years or one to two issues/year)",
         "Continuous publication", "Irregular publication",
     )
 
@@ -611,9 +611,11 @@ def structure_access_display_lines(category, lang):
     return (category,)
 
 
-def structure_access_horizontal_svg(categories, series, values, lang):
+def structure_access_horizontal_svg(categories, series, values, lang, description=None, wide_labels=False):
     """100% horizontal stacked bars, ordered by exact open-access rate."""
     width, left, right, top, row_height, bottom = 960, 205, 25, 20, 70, 20
+    if wide_labels:
+        left = 300
     height = top + row_height * len(categories) + bottom
     plot_width = width - left - right
     parts = []
@@ -622,8 +624,11 @@ def structure_access_horizontal_svg(categories, series, values, lang):
         total = sum(values[category].values())
         open_count = values[category].get("open", 0)
         open_pct = round(100 * open_count / total) if total else 0
-        percentages = {"open": open_pct, "restricted": 100 - open_pct}
+        percentages = {"open": open_pct, "restricted": 100 - open_pct if total else 0}
         lines = structure_access_display_lines(category, lang)
+        if wide_labels:
+            import textwrap
+            lines = textwrap.wrap(category, width=34)
         line_height = 17
         first_y = y + 30 - (len(lines) - 1) * line_height / 2
         tspans = "".join(f'<tspan x="20" y="{first_y+j*line_height:.1f}">{esc(line)}</tspan>' for j, line in enumerate(lines))
@@ -638,14 +643,17 @@ def structure_access_horizontal_svg(categories, series, values, lang):
                 parts.append(f'<text x="{x+segment_width/2:.2f}" y="{y+30}" text-anchor="middle" pointer-events="none" style="font:700 14px Arial;fill:{color_text}">{percentages[key]} %</text>')
             parts.append('</g>')
             x += segment_width
-    return f'<svg aria-label="{esc("Accès ouvert et restreint par structure éditoriale" if lang == "fr" else "Open and restricted access by editorial structure")}" style="display:block;width:100%;max-width:960px;height:auto" viewBox="0 0 {width} {height}">' + "".join(parts) + "</svg>"
+    return f'<svg aria-label="{esc(description or ("Accès ouvert et restreint par structure éditoriale" if lang == "fr" else "Open and restricted access by editorial structure"))}" style="display:block;width:100%;max-width:960px;height:auto" viewBox="0 0 {width} {height}">' + "".join(parts) + "</svg>"
 
 
-def export_jpg_structure_horizontal(chart_id, categories, series, values, lang="fr", consistent_percent=False):
+def export_jpg_structure_horizontal(chart_id, categories, series, values, lang="fr", consistent_percent=False, wide_labels=False):
     destination = downloads_for(lang)
     destination.mkdir(parents=True, exist_ok=True)
     fig, ax = plt.subplots(figsize=(11, max(3.5, len(categories) * .8)), dpi=150)
     display_labels = ["\\n".join(structure_access_display_lines(category, lang)) for category in categories]
+    if wide_labels:
+        import textwrap
+        display_labels = ["\n".join(textwrap.wrap(category, width=34)) for category in categories]
     lefts = [0.0] * len(categories)
     for label, key, color in series:
         widths = []

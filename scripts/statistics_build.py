@@ -32,7 +32,9 @@ STATISTICS_SECTIONS = (
     )),
     ("edition", {"fr": "Caractéristiques éditoriales", "en": "Editorial characteristics"}, (
         ("periodicite-revues", "Périodicité", "Publication frequency"),
+        ("acces-periodicite", "Ouverture selon la périodicité", "Open access by frequency"),
         ("disciplines-revues", "Disciplines", "Disciplines"),
+        ("acces-discipline", "Ouverture selon la discipline", "Open access by discipline"),
         ("structures-editoriales", "Structures éditoriales", "Publishing organisations"),
         ("acces-structure-editoriale", "Ouverture par structure", "Open access by publishing organisation"),
         ("droits-reutilisation", "Droits de réutilisation", "Reuse rights"),
@@ -111,6 +113,18 @@ def build(data, lang):
         ("Accès ouvert" if lang == "fr" else "Open access", "open", OPEN["open"]),
         ("Accès restreint" if lang == "fr" else "Restricted access", "restricted", OPEN["restricted"]),
     ]
+
+    def access_block(chart_id, header, categories, source):
+        labels, grouped = display_grouped(categories, source, lang)
+        svg = structure_access_horizontal_svg(labels, series, grouped, lang, description=TITLES[chart_id][lang], wide_labels=True)
+        export_table(chart_id, [header, "Accès ouvert", "Accès restreint"], [(label, grouped[label]["open"], grouped[label]["restricted"]) for label in labels], lang=lang)
+        export_svg(chart_id, svg, lang=lang)
+        export_jpg_structure_horizontal(chart_id, labels, series, grouped, lang=lang, consistent_percent=True, wide_labels=True)
+        missing = total - sum(sum(counts.values()) for counts in grouped.values())
+        note = ""
+        if missing:
+            note = f'<p class="statistics-method-note">{missing} revue(s) sans valeur renseignée, exclue(s) du graphique.</p>' if lang == "fr" else f'<p class="statistics-method-note">{missing} journal(s) with missing values excluded from the chart.</p>'
+        out.append(block(chart_id, svg, lang, legend_html=stacked_legend(series, lang) + note))
 
     labels = [f"Niveau {n}" if lang == "fr" else f"Level {n}" for n in PROXIMITY_LEVELS]
     values = [data["levels"][n] for n in PROXIMITY_LEVELS]
@@ -195,7 +209,7 @@ def build(data, lang):
         "Quadrimestriel (3 nᵒˢ/an)",
         "Semestriel (2 nᵒˢ/an)",
         "Annuel (1 nᵒ/an)",
-        "Un numéro tous les deux ans",
+        "Autre (un numéro tous les deux ans ou un à deux nᵒˢ/an)",
         "Parution continue",
         "Parution irrégulière",
     ]
@@ -207,6 +221,7 @@ def build(data, lang):
     export_svg("periodicite-revues", svg, lang=lang)
     export_jpg_periodicity_treemap("periodicite-revues", values, lang=lang)
     out.append(block("periodicite-revues", svg, lang))
+    access_block("acces-periodicite", "Périodicité", [categories[i] for i in (4, 3, 2, 1, 0, 6, 7, 5)], data["periodicity_access"])
 
     categories = [c for c, _ in data["disciplines"].most_common()]
     values = [data["disciplines"][c] for c in categories]
@@ -244,6 +259,7 @@ def build(data, lang):
         f'{sector_note}<div class="chart-shell">{sector_svg}</div></div>'
     )
     out.append(block("disciplines-revues", svg, lang, pre_chart_html=sector_html))
+    access_block("acces-discipline", "Discipline", categories, data["discipline_access"])
 
     categories = [c for c, _ in data["structures"].most_common()]
     values = [data["structures"][c] for c in categories]

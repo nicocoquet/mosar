@@ -151,6 +151,7 @@ def derive(rows, source):
     periodicities, disciplines, structures, rights = Counter(), Counter(), Counter(), Counter()
     sectors = Counter()
     level_access, format_access, date_access, structure_access = defaultdict(Counter), defaultdict(Counter), defaultdict(Counter), defaultdict(Counter)
+    periodicity_access, discipline_access = defaultdict(Counter), defaultdict(Counter)
     year_access = defaultdict(Counter)
 
     for row in rows:
@@ -183,13 +184,18 @@ def derive(rows, source):
         periodicity_column = columns["periodicity"] if columns["periodicity"] in row else "Nombre de n°s par an"
         periodicity_value = row[periodicity_column]
         if periodicity_value is not None and norm(periodicity_value) not in ("", "?"):
-            periodicities[periodicity(periodicity_value, rn)] += 1
+            p = periodicity(periodicity_value, rn)
+            if p in ("Un numéro tous les deux ans", "Un à deux numéros par an"):
+                p = "Autre (un numéro tous les deux ans ou un à deux nᵒˢ/an)"
+            periodicities[p] += 1
+            periodicity_access[p][a] += 1
 
         discipline = norm(row[columns["discipline"]])
         if discipline and discipline != "?":
             if discipline not in DISCIPLINE_MAP:
                 raise SystemExit(f"Discipline non référencée ligne {rn}: {discipline!r}")
             disciplines[DISCIPLINE_MAP[discipline]] += 1
+            discipline_access[DISCIPLINE_MAP[discipline]][a] += 1
 
         raw_sector = norm(row[columns["sector"]]) if "sector" in columns else ""
         sector_values = {part.strip().upper() for part in raw_sector.split("|") if part.strip()}
@@ -244,7 +250,13 @@ def derive(rows, source):
                 f"{sum(counter.values())}/{total}"
             )
 
+    for marginal, crossed in ((periodicities, periodicity_access), (disciplines, discipline_access)):
+        if dict(marginal) != {key: sum(counts.values()) for key, counts in crossed.items()}:
+            raise ValueError("Inconsistent access cross-tabulation")
+
     return {
+        "periodicity_access": periodicity_access,
+        "discipline_access": discipline_access,
         "total": total,
         "levels": levels,
         "level_access": level_access,

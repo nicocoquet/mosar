@@ -132,7 +132,7 @@ def main():
     assert_equal(
         dict(data["periodicities"]),
         {
-            "Un numéro tous les deux ans": 1,
+            "Autre (un numéro tous les deux ans ou un à deux nᵒˢ/an)": 1,
             "Annuel (1 nᵒ/an)": 2,
             "Semestriel (2 nᵒˢ/an)": 2,
             "Quadrimestriel (3 nᵒˢ/an)": 1,
@@ -204,6 +204,23 @@ def main():
         },
         "Droits normalisés",
     )
+
+    # Exercise both decimal spellings and the regrouping with independent expected counts.
+    from mosar_model import periodicity_label
+    assert_equal(periodicity_label("1,5"), "Un à deux numéros par an", "Périodicité 1,5")
+    assert_equal(periodicity_label("1.5"), "Un à deux numéros par an", "Périodicité 1.5")
+    sample = [dict(rows[0]), dict(rows[0])]
+    for row, frequency, access_value in zip(sample, (0.5, "1,5"), ("oui", "non")):
+        row[FIXTURE_COLUMNS["periodicity"]] = frequency
+        row[FIXTURE_COLUMNS["open_access"]] = access_value
+        row[FIXTURE_COLUMNS["discipline"]] = "Histoire"
+    crossed = derive(sample, FIXTURE_SOURCE)
+    assert_equal(nested_dict(crossed["periodicity_access"]), {
+        "Autre (un numéro tous les deux ans ou un à deux nᵒˢ/an)": {"open": 1, "restricted": 1},
+    }, "Croisement accès et périodicité")
+    assert_equal(nested_dict(crossed["discipline_access"]), {
+        "Histoire": {"open": 1, "restricted": 1},
+    }, "Croisement accès et discipline")
 
     print("Fixture statistique : OK")
     print("12 revues fictives contrôlées.")
