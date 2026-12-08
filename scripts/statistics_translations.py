@@ -35,6 +35,8 @@ CATEGORY_EN = {
     "1960–1999": "1960–1999",
     "À partir de 2000": "2000 onwards",
     # Périodicités
+    "Autre (un numéro tous les deux ans ou un à deux nᵒˢ/an)": "Other (one issue every two years or one to two issues/year)",
+    "Un à deux numéros par an": "One to two issues per year",
     "Un numéro tous les deux ans": "One issue every two years",
     "Annuel (1 nᵒ/an)": "Annual (1 issue/year)",
     "Semestriel (2 nᵒˢ/an)": "Semiannual (2 issues/year)",
