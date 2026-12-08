@@ -10,6 +10,8 @@ from mosar_dashboard import (
 )
 from mosar_model import PROX_DEFS, PROXIMITY_LEVELS
 from statistics_data import rpct
+from mosar_distributors import DISTRIBUTOR_CATEGORIES, integer_percentages
+from statistics_render import distributor_horizontal_svg, export_jpg_distributor_horizontal
 from statistics_publication import INTRO_FILES
 from statistics_translations import translate_categories, translate_headers
 from statistics_render import OPEN, actions, bar_svg, export_csv, export_jpg_bar, export_jpg_pie, export_jpg_stacked, export_svg, pie_svg, pie_legend, stacked_svg, stacked_legend, structure_access_horizontal_svg, export_jpg_structure_horizontal, rights_horizontal_svg, export_jpg_rights_horizontal, rights_legend, periodicity_treemap_svg, export_jpg_periodicity_treemap, periodicity_legend, category_treemap_svg, export_jpg_category_treemap, format_horizontal_svg, export_jpg_format_horizontal, simple_category_legend, structure_type_horizontal_svg, export_jpg_structure_types, creation_years_svg, export_jpg_creation_years, creation_decades, quantile_access_svg, sector_horizontal_svg, export_jpg_sector_horizontal
@@ -25,6 +27,7 @@ STATISTICS_SECTIONS = (
     ("formats", {"fr": "Formats de publication", "en": "Publication formats"}, (
         ("format-publication", "Répartition par format", "Distribution by format"),
         ("acces-format-publication", "Ouverture par format", "Open access by format"),
+        ("diffuseur-numerique", "Diffuseur numérique", "Digital distributor"),
     )),
     ("anciennete", {"fr": "Ancienneté des revues", "en": "Journal age"}, (
         ("annee-creation", "Année/décennie de création", "Founding year/decade"),
@@ -174,6 +177,20 @@ def build(data, lang):
     export_svg("acces-format-publication", svg, lang=lang)
     export_jpg_stacked("acces-format-publication", labels, series, grouped, percent=False, lang=lang)
     out.append(block("acces-format-publication", svg, lang, legend_html=stacked_legend(series, lang)))
+
+    categories = list(DISTRIBUTOR_CATEGORIES)
+    labels = translate_categories(categories, lang)
+    values = [data["distributors"][c] for c in categories]
+    percentages = integer_percentages(values)
+    svg = distributor_horizontal_svg(labels, values, percentages, lang)
+    export_table("diffuseur-numerique", ["Diffuseur numérique", "Nombre", "Pourcentage"], zip(labels, values, percentages), lang=lang)
+    export_svg("diffuseur-numerique", svg, lang=lang)
+    export_jpg_distributor_horizontal("diffuseur-numerique", labels, values, percentages, lang=lang)
+    missing = total - sum(values)
+    note = ("Classification exclusive. Pourcentages entiers calculés par la méthode des plus forts restes sur les valeurs renseignées." if lang == "fr" else "Exclusive classification. Integer percentages calculated using the largest remainder method for recorded values.")
+    if missing:
+        note += f" {missing} revue(s) sans diffuseur renseigné, exclue(s)." if lang == "fr" else f" {missing} journal(s) with missing distributor values excluded."
+    out.append(block("diffuseur-numerique", svg, lang, legend_html=f'<p class="statistics-method-note">{note}</p>'))
 
     years = sorted(data["years"])
     values = [data["years"][y] for y in years]
