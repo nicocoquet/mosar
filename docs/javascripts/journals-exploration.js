@@ -116,7 +116,7 @@
 
       if (key === 'indexing') {
         const order = ['DDH', 'DOAJ', 'ROAD', 'Wikidata', 'Wikipédia'];
-        vals.sort((a, b) => order.indexOf(a[0]) - order.indexOf(b[0]));
+        vals = order.map(name => [name, records.filter(r => binaryStatus(r, name) === true).length]);
       }
 
       const section = document.createElement('details');
@@ -283,7 +283,16 @@
       )
     };
   }
-  function filtered(records){return records.filter(r=>{const hay=[r.title,r.sigle,...(r.issn||[]),...(r.publishers||[])].join(' ').toLocaleLowerCase('fr');if(state.q&&!hay.includes(state.q))return false;const v=recordValues(r);if(!Object.keys(v).every(k=>k==='issn_presence'||k==='indexing'||matchesSet(state[k],v[k])))return false;return binaryItems.every(item=>{const choice=binaryFilters[item];if(choice==='all')return true;const present=(item==='ISSN'||item==='ISSN-E'?v.issn_presence:v.indexing).includes(item);const status = r.mirabel_status === 'matched' ? present : item === 'ISSN' ? r.mosar?.issn_print_present : item === 'ISSN-E' ? r.mosar?.issn_electronic_present : r.reference_status?.[item];return choice==='yes'?status===true:status===false;});});}
+  function binaryStatus(r, item) {
+    if (r.mirabel_status === 'matched') {
+      const v = recordValues(r);
+      return (item === 'ISSN' || item === 'ISSN-E' ? v.issn_presence : v.indexing).includes(item);
+    }
+    if (item === 'ISSN') return r.mosar?.issn_print_present;
+    if (item === 'ISSN-E') return r.mosar?.issn_electronic_present;
+    return r.reference_status?.[item];
+  }
+  function filtered(records){return records.filter(r=>{const hay=[r.title,r.sigle,...(r.issn||[]),...(r.publishers||[])].join(' ').toLocaleLowerCase('fr');if(state.q&&!hay.includes(state.q))return false;const v=recordValues(r);if(!Object.keys(v).every(k=>k==='issn_presence'||k==='indexing'||matchesSet(state[k],v[k])))return false;return binaryItems.every(item=>{const choice=binaryFilters[item];if(choice==='all')return true;const status=binaryStatus(r,item);return choice==='yes'?status===true:status===false;});});}
   function sortRecords(rows, proximityLevels){return [...rows].sort((a,b)=>{const parse=r=>{const n=parseInt(r.mosar?.proximity_level,10);return [Number.isInteger(n)&&proximityLevels.includes(n)?n:99,(r.title||'').toLocaleLowerCase('fr')];};const ka=parse(a),kb=parse(b);return ka[0]-kb[0]||ka[1].localeCompare(kb[1],'fr');});}
   function activeFilters(){return state.q||Object.entries(state).some(([k,v])=>k!=='q'&&v.size)||binaryItems.some(item=>binaryFilters[item]!=='all');}
   function renderActiveFilters(){const box=root.querySelector('.rx-active-filters');if(!box)return;const tags=[];Object.entries(state).forEach(([key,selected])=>{if(key==='q'||!selected.size)return;selected.forEach(value=>tags.push(`<span class="rx-active-filter"><span class="rx-active-filter-label">${esc(FACET_LABELS[key])} :</span> ${esc(key === 'licence_mentioned' ? config.licenceMentionedLabels[value] : displayValue(value))}</span>`));});binaryItems.forEach(item=>{const choice=binaryFilters[item];if(choice==='all')return;const facet=item.startsWith('ISSN')?'issn_presence':'indexing';tags.push(`<span class="rx-active-filter"><span class="rx-active-filter-label">${esc(FACET_LABELS[facet])} :</span> ${esc(item)} — ${esc(config.binaryLabels[choice])}</span>`);});box.innerHTML=tags.length?`<div class="rx-active-filters-title">${esc(config.selectedFiltersLabel)}</div><div class="rx-active-filters-list">${tags.join('')}</div>`:'';}

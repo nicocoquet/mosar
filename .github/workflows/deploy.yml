@@ -95,6 +95,19 @@ jobs:
       - name: Vérifier la construction du site
         run: mkdocs build --strict
 
+      - name: Tester les fiches et facettes Revues dans Chromium
+        run: python tests/check_journals_browser.py
+
+      - name: Déposer les données Revues de recette
+        if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: Mosar-revues-recette
+          path: |
+            docs/data/journals-exploration.json
+            data/journals/join-report.json
+          if-no-files-found: error
+
       - name: Tester le téléchargement des statistiques depuis Admin
         run: python tests/check_admin_download_browser.py
 

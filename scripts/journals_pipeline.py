@@ -58,6 +58,10 @@ def build_journals_dataset(
         "published_count": len(records),
         "mosar_with_mirabel_id_count": sum(external_ids.values()),
         "mosar_without_mirabel_ids": sorted(missing_ids),
+        "unmatched_mosar": [
+            {key: record[key] for key in ("mosar_id", "title", "mirabel_id", "mirabel_status")}
+            for record in records if record["mirabel_status"] != "matched"
+        ],
         "matched_ids": matched_ids,
         "matched_count": sum(external_ids[rid] for rid in matched_ids),
         "mirabel_without_mosar_count": len(cluster_ids - aligned_ids),

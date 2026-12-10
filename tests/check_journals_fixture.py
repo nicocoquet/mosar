@@ -471,6 +471,10 @@ def main():
         "cluster_id": 15, "mirabel_active_titles": 5, "mirabel_unique_reviews": 4,
         "mosar_source": "Fixture Mosar", "mosar_ids": 5, "published_count": 5,
         "mosar_with_mirabel_id_count": 4, "mosar_without_mirabel_ids": ["M005"],
+        "unmatched_mosar": [
+            {"mosar_id": "M999", "title": "Revue hors grappe", "mirabel_id": 999, "mirabel_status": "outside_cluster"},
+            {"mosar_id": "M005", "title": "Revue sans Mir@bel", "mirabel_id": None, "mirabel_status": "missing_id"},
+        ],
         "matched_ids": [101, 102, 103], "matched_count": 3,
         "mirabel_without_mosar_count": 1, "mirabel_without_mosar_ids": [104],
         "mosar_outside_cluster_ids": [999], "duplicate_mosar_mirabel_ids": [],
