@@ -365,11 +365,22 @@ def build(data, lang):
                 f"also affiliated with another institution."
             )
 
+    intro_html = (
+        f'<div class="statistics-intro" markdown="1">\n\n'
+        f'{intro}\n\n</div>\n\n'
+    )
+    if scope:
+        # HTML brut : chemin relatif à la page compilée, comme les exports.
+        logo = "../" * (2 + (lang == "en")) + f"assets/logos/logo_{scope}.png"
+        intro_html = (
+            f'<div class="statistics-intro statistics-intro-institution" markdown="1">\n\n'
+            f'<div class="statistics-institution-logo"><img src="{logo}" alt="{institution}"></div>\n\n'
+            f'{intro}\n\n</div>\n\n'
+        )
+
     return (
         f'# {title} {{.statistics-page-title}}\n\n'
-        f'<div class="statistics-intro" markdown="1">\n\n'
-        f'{intro}\n\n'
-        f'</div>\n\n'
+        + intro_html
         + grouped_blocks(out, lang)
         + "\n"
     )

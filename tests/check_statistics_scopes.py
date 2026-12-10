@@ -74,9 +74,28 @@ def main():
                     expect(page.locator(".statistics-card")).to_have_count(len(CHART_ORDER))
                     assert page.locator(".statistics-card h3").evaluate_all("(nodes) => nodes.map(n => n.id)") == list(CHART_ORDER)
                     expect(page.locator(".statistics-credit")).to_have_count(len(CHARTS))
+                    logo = page.locator(".statistics-intro .statistics-institution-logo img")
                     if scope:
                         expect(page.locator("h1.statistics-page-title")).to_contain_text(INSTITUTIONS[scope])
                         expect(page.locator(".statistics-intro")).to_contain_text(str(len(ids)))
+                        expect(logo).to_have_count(1)
+                        expect(logo).to_have_attribute("alt", INSTITUTIONS[scope])
+                        assert logo.evaluate("(img) => img.src") == origin + f"/assets/logos/logo_{scope}.png"
+                        page.wait_for_function("() => { const img = document.querySelector('.statistics-institution-logo img'); return img && img.complete && img.naturalWidth > 0; }")
+                        intro_text = page.locator(".statistics-intro-institution > p")
+                        expect(intro_text).to_have_count(1)
+                        page.set_viewport_size({"width": 1280, "height": 900})
+                        image_box, text_box = logo.bounding_box(), intro_text.bounding_box()
+                        assert image_box["x"] + image_box["width"] <= text_box["x"], (scope, lang, "logo à gauche")
+                        assert abs(image_box["y"] + image_box["height"] / 2 - text_box["y"] - text_box["height"] / 2) <= 2, (scope, lang, "centrage vertical")
+                        page.set_viewport_size({"width": 390, "height": 844})
+                        image_box, text_box = logo.bounding_box(), intro_text.bounding_box()
+                        assert image_box["y"] + image_box["height"] <= text_box["y"], (scope, lang, "logo au-dessus")
+                        assert image_box["x"] >= 0 and image_box["x"] + image_box["width"] <= 390
+                        page.set_viewport_size({"width": 1280, "height": 900})
+                    else:
+                        expect(logo).to_have_count(0)
+                        expect(page.locator(".statistics-intro-institution")).to_have_count(0)
                     expected_folder = "/downloads/" + (scope + "/" if scope else "") + ("en/" if lang == "en" else "")
                     links = page.locator(".chart-download").evaluate_all("(nodes) => nodes.map(n => n.href)")
                     assert len(links) == len(set(links)) == 66
