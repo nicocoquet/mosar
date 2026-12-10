@@ -2,8 +2,8 @@
   function updateStatisticsToc() {
     const path = window.location.pathname.replace(/\/+$/, "/");
 
-    const isFrench = /\/statistiques\/$/.test(path);
-    const isEnglish = /\/en\/statistiques\/$/.test(path);
+    const isFrench = /\/statistiques\/(?:upn\/|up1\/)?$/.test(path);
+    const isEnglish = /\/en\/statistiques\/(?:upn\/|up1\/)?$/.test(path);
 
     if (!isFrench && !isEnglish) return;
 

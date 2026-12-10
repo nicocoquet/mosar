@@ -43,6 +43,20 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://nicocoquet.github.io/mosar/en/statistiques/"/>
     </url>
     <url>
+        <loc>https://nicocoquet.github.io/mosar/statistiques/up1/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nicocoquet.github.io/mosar/statistiques/up1/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nicocoquet.github.io/mosar/en/statistiques/up1/"/>
+    </url>
+    <url>
+        <loc>https://nicocoquet.github.io/mosar/statistiques/upn/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nicocoquet.github.io/mosar/statistiques/upn/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nicocoquet.github.io/mosar/en/statistiques/upn/"/>
+    </url>
+    <url>
         <loc>https://nicocoquet.github.io/mosar/en/</loc>
         <lastmod>2026-12-10</lastmod>
         <changefreq>daily</changefreq>
@@ -83,5 +97,19 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://nicocoquet.github.io/mosar/en/statistiques/"/>
         <xhtml:link rel="alternate" hreflang="fr" href="https://nicocoquet.github.io/mosar/statistiques/"/>
+    </url>
+    <url>
+        <loc>https://nicocoquet.github.io/mosar/en/statistiques/up1/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nicocoquet.github.io/mosar/en/statistiques/up1/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nicocoquet.github.io/mosar/statistiques/up1/"/>
+    </url>
+    <url>
+        <loc>https://nicocoquet.github.io/mosar/en/statistiques/upn/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nicocoquet.github.io/mosar/en/statistiques/upn/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nicocoquet.github.io/mosar/statistiques/upn/"/>
     </url>
 </urlset>
