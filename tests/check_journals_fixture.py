@@ -100,7 +100,9 @@ THEMES_BY_JOURNAL = {
 
 
 MOSAR = {
-    101: {
+    "M101": {
+        "mirabel_id": 101,
+        "nom_revue": "La Revue Alpha",
         "niveau_rattachement": "1",
         "acces_ouvert": "Oui",
         "discipline": "Archéologie",
@@ -118,7 +120,9 @@ MOSAR = {
         "wikipedia": 1,
         "wikipedia_url": "https://fr.wikipedia.org/wiki/Alpha",
     },
-    102: {
+    "M102": {
+        "mirabel_id": 102,
+        "nom_revue": "Revue Bêta",
         "niveau_rattachement": "3",
         "acces_ouvert": "Non",
         "discipline": "Linguistique",
@@ -133,7 +137,9 @@ MOSAR = {
         "site_web": "",
         "wikipedia": 0,
     },
-    103: {
+    "M103": {
+        "mirabel_id": 103,
+        "nom_revue": "Revue Gamma",
         "niveau_rattachement": "2",
         "acces_ouvert": "Oui",
         "discipline": "Anthropologie",
@@ -142,12 +148,27 @@ MOSAR = {
         "licence": "CC BY-NC",
     },
     # Identifiant Mosar volontairement absent de la grappe Mir@bel.
-    999: {
+    "M999": {
+        "mirabel_id": 999,
+        "nom_revue": "Revue hors grappe",
         "niveau_rattachement": "4",
         "acces_ouvert": "Non",
         "discipline": "Histoire",
         "type_editeur": "Éditeur privé",
         "licence": "Tous droits réservés",
+    },
+    "M005": {
+        "mirabel_id": None,
+        "nom_revue": "Revue sans Mir@bel",
+        "niveau_rattachement": "4",
+        "acces_ouvert": "Oui",
+        "format": "numérique",
+        "discipline": "Histoire",
+        "up1": 1,
+        "issn_electronic": "1234-567X",
+        "doaj": "non",
+        "wikipedia": "oui",
+        "site_web": "https://example.org/local",
     },
 }
 
@@ -191,6 +212,7 @@ def check_msh_column():
             workbook.active.append(headers)
             workbook.active.append(["M1", 101, "Revue Alpha", 1, 0, *msh_values, "privé"])
             workbook.active.append(["M2", 102, "Revue Bêta", 0, 1, *([0] * len(msh_headers)), "privé"])
+            workbook.active.append(["M3", None, "Revue locale", 0, 1, *([0] * len(msh_headers)), "privé"])
             stream = BytesIO()
             workbook.save(stream)
             workbook.close()
@@ -217,7 +239,9 @@ def check_msh_column():
                 TITLES[:2], THEMES_BY_JOURNAL, data, cluster_id=15,
                 mosar_source=label, generated_at=GENERATED_AT,
             )
+            assert_equal(set(data), {"M1", "M2", "M3"}, "Corpus XLSX intégral")
             by_id = {record["mirabel_id"]: record for record in records}
+            assert_equal(by_id[None]["mosar_id"], "M3", "Identité sans Mir@bel")
             assert_equal(by_id[101]["mosar"]["perimetre"], expected, f"Périmètre {msh_headers}")
             assert_equal(by_id[102]["mosar"]["perimetre"], ["Université Paris 1 Panthéon-Sorbonne"], "Autre périmètre inchangé")
     print("Colonnes MSH / MSH Mondes : 5 scénarios XLSX validés.")
@@ -236,13 +260,13 @@ def main():
 
     assert_equal(
         len(records),
-        4,
+        5,
         "Nombre de revues uniques",
     )
 
     assert_equal(
         [record["mirabel_id"] for record in records],
-        [101, 103, 102, 104],
+        [101, 103, 102, 999, None],
         "Tri des revues par niveau de rattachement Mosar",
     )
 
@@ -417,46 +441,43 @@ def main():
         "URL Mir@bel par défaut",
     )
 
-    delta = by_id[104]
-
-    assert_equal(
-        delta["country"],
-        "France, Suisse",
-        "Pays multiples",
-    )
-
-    assert_equal(
-        delta["publication_format"],
-        None,
-        "Format inconnu",
-    )
-
-    assert_equal(
-        delta["mosar"],
-        None,
-        "Revue Mir@bel sans enrichissement Mosar",
-    )
-
-    assert_equal(
-        report,
-        {
-            "generated_at": "2026-10-07T12:00:00+00:00",
-            "cluster_id": 15,
-            "mirabel_active_titles": 5,
-            "mirabel_unique_reviews": 4,
-            "mosar_source": "Fixture Mosar",
-            "mosar_ids": 4,
-            "matched_ids": [101, 102, 103],
-            "matched_count": 3,
-            "mirabel_without_mosar_count": 1,
-            "mosar_outside_cluster_ids": [999],
-            "duplicate_active_title_review_ids": [102],
-        },
-        "Rapport de jointure",
-    )
-
+    assert_equal(104 in by_id, False, "Revue uniquement Mir@bel exclue")
+    outside = by_id[999]
+    assert_equal(outside["mirabel_status"], "outside_cluster", "Alignement hors grappe")
+    assert_equal(outside["country"], None, "Pas de pays inventé")
+    local = by_id[None]
+    assert_equal(local["mosar_id"], "M005", "Identité locale")
+    assert_equal(local["mirabel_status"], "missing_id", "Alignement absent")
+    assert_equal(local["mirabel_url"], None, "Pas de lien inventé")
+    assert_equal(local["issn_details"], [{"issn": "1234-567X", "support": "électronique"}], "ISSN XLSX")
+    assert_equal(local["mosar"]["perimetre"], ["Université Paris 1 Panthéon-Sorbonne"], "Périmètre XLSX")
+    assert_equal(local["mosar"]["issn_print_present"], None, "ISSN papier inconnu")
+    assert_equal(local["mosar"]["issn_electronic_present"], True, "ISSN électronique connu")
+    assert_equal(local["reference_status"]["DOAJ"], False, "Non explicite")
+    assert_equal(local["reference_status"]["ROAD"], None, "Inconnu distinct de non")
+    assert_equal(local["reference_status"]["Wikipédia"], True, "Oui explicite")
+    assert_equal(local["is_diamond"], None, "Labellisation inconnue")
+    enriched = {key: dict(value) for key, value in MOSAR.items()}
+    enriched["M005"]["mirabel_id"] = 104
+    later, _ = build_journals_dataset(TITLES, THEMES_BY_JOURNAL, enriched,
+                                      cluster_id=15, mosar_source="Fixture Mosar")
+    updated = next(r for r in later if r["mosar_id"] == "M005")
+    assert_equal(updated["mirabel_status"], "matched", "Alignement ultérieur")
+    assert_equal(updated["country"], "France, Suisse", "Pays multiples conservés")
+    assert_equal(updated["title"], local["title"], "Titre Mosar conservé")
+    assert_equal(updated["mosar"]["perimetre"], local["mosar"]["perimetre"], "Périmètre conservé")
+    assert_equal(report, {
+        "generated_at": "2026-10-07T12:00:00+00:00",
+        "cluster_id": 15, "mirabel_active_titles": 5, "mirabel_unique_reviews": 4,
+        "mosar_source": "Fixture Mosar", "mosar_ids": 5, "published_count": 5,
+        "mosar_with_mirabel_id_count": 4, "mosar_without_mirabel_ids": ["M005"],
+        "matched_ids": [101, 102, 103], "matched_count": 3,
+        "mirabel_without_mosar_count": 1, "mirabel_without_mosar_ids": [104],
+        "mosar_outside_cluster_ids": [999], "duplicate_mosar_mirabel_ids": [],
+        "duplicate_active_title_review_ids": [102],
+    }, "Rapport de jointure")
     print("Fixture Revues : OK")
-    print("5 titres Mir@bel fictifs, 4 revues uniques contrôlées.")
+    print("5 titres Mir@bel fictifs, 5 revues Mosar contrôlées.")
     print("Jointure, dédoublonnage, normalisations et tri conformes.")
 
 

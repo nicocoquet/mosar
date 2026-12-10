@@ -1,6 +1,6 @@
 The journals surveyed as part of the **Mosar** project are presented here.
 
-This survey draws on data from **Mir@bel**, a shared reference database to which Mosar contributes by adding journals and completing or correcting metadata. This information is then retrieved and cross-referenced with the analytical data collected specifically for the Mosar project. The explorer allows users to filter journals by combining criteria relating to their scientific and editorial characteristics and modes of dissemination.
+The Mosar survey defines the corpus presented here. Its analytical data are enriched, where an alignment is available, with metadata from **Mir@bel**, a shared reference database to which Mosar contributes by adding journals and completing or correcting metadata. Journals not yet aligned remain accessible using the survey data. The explorer allows users to filter journals by combining criteria relating to their scientific and editorial characteristics and modes of dissemination.
 
 ### Levels of proximity
 

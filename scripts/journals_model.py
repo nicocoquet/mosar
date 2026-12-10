@@ -4,6 +4,7 @@ Ce module ne connaît ni l'API Mir@bel ni le XLSX : il transforme les
 métadonnées déjà chargées en enregistrements publiables par l'explorateur.
 """
 from __future__ import annotations
+import re
 from mosar_model import (
     ALLOWED_STRUCTURES,
     DISCIPLINE_MAP,
@@ -40,7 +41,7 @@ def normalize_mosar_category(value, mapping, field, journal_id):
 
     if text not in mapping:
         raise ValueError(
-            f"Revue Mir@bel {journal_id} : "
+            f"Revue {journal_id} : "
             f"valeur inconnue pour {field} : {text!r}"
         )
 
@@ -51,14 +52,14 @@ def normalize_editorial_structure(value, journal_id):
     """Normaliser la structure éditoriale selon le référentiel Mosar."""
     text = str(value).strip() if value is not None else ""
 
-    if not text:
+    if not text or text == "?":
         return None
 
     canonical = text.lower()
 
     if canonical not in ALLOWED_STRUCTURES:
         raise ValueError(
-            f"Revue Mir@bel {journal_id} : "
+            f"Revue {journal_id} : "
             f"structure éditoriale inconnue : {text!r}"
         )
 
@@ -174,10 +175,39 @@ def normalize_laboratoires(mosar_data):
     return laboratoires
 
 
-def build_record(title, themes, mosar_data):
-    """Fusionner les métadonnées Mir@bel et les champs analytiques Mosar."""
-    rid = int(title["revueid"])
+def explicit_flag(value):
+    text = str(value).strip().casefold() if value is not None else ""
+    if text in ("oui", "1", "true"):
+        return True
+    if text in ("non", "0", "false"):
+        return False
+    return None
+
+
+def local_issns(value):
+    # Ne pas publier des marqueurs de non-renseignement comme des ISSN.
+    return list(dict.fromkeys(re.findall(r"(?<![0-9])\d{4}-\d{3}[0-9Xx](?![0-9])", str(value or ""))))
+
+
+def local_issn_presence(value):
+    if local_issns(value):
+        return True
+    return False if explicit_flag(value) is False else None
+
+
+def build_record(title, themes, mosar_data, *, mosar_id, mirabel_id):
+    """Fusionner les sources sans faire dépendre l'identité de Mir@bel."""
+    matched = title is not None
+    title = title or {}
+    rid = mirabel_id
+    status = "matched" if matched else "missing_id" if rid is None else "outside_cluster"
     issn_objects = title.get("issns") or []
+    if not matched:
+        issn_objects = [
+            {"issn": issn, "support": support}
+            for field, support in (("issn_print", "papier"), ("issn_electronic", "électronique"))
+            for issn in local_issns(mosar_data.get(field))
+        ]
     issns = [
         item["issn"]
         for item in issn_objects
@@ -201,6 +231,20 @@ def build_record(title, themes, mosar_data):
         None,
     )
 
+    reference_status = {}
+    if not matched:
+        for name, field in (("DDH", "ddh"), ("DOAJ", "doaj"), ("Wikidata", "wikidata"), ("Wikipédia", "wikipedia")):
+            flag = explicit_flag(mosar_data.get(field))
+            url = str(mosar_data.get(field + "_url") or "").strip()
+            if flag is not False and url.startswith(("https://", "http://")):
+                references[name] = {"label": name, "url": url}
+                flag = True
+            elif flag is True:
+                references[name] = {"label": name, "url": None}
+            reference_status[name] = flag
+        reference_status["ROAD"] = None
+        ddh = references.get("DDH") if references.get("DDH", {}).get("url") else None
+
     labels = [
         str(item).strip()
         for item in (title.get("labellisation") or [])
@@ -212,7 +256,7 @@ def build_record(title, themes, mosar_data):
         for label in labels
     )
 
-    mirabel_title = title_label(title)
+    mirabel_title = title_label(title) if matched else None
 
     mosar_title = (
         str(mosar_data.get("nom_revue") or "").strip()
@@ -227,11 +271,14 @@ def build_record(title, themes, mosar_data):
     )
 
     return {
+        "mosar_id": mosar_id,
         "mirabel_id": rid,
+        "mirabel_status": status,
+        "reference_status": reference_status,
         "title": mosar_title or mirabel_title,
         "subtitle": mosar_subtitle,
         "mirabel_title": mirabel_title,
-        "sigle": title.get("sigle") or "",
+        "sigle": (title.get("sigle") or "") if matched else str(mosar_data.get("acronyme") or "").strip(),
         "issn": list(dict.fromkeys(issns)),
         "issn_details": list({(str(item["issn"]), str(item.get("support") or "").strip().casefold()): {"issn": str(item["issn"]), "support": str(item.get("support") or "").strip().casefold()} for item in issn_objects if isinstance(item, dict) and item.get("issn")}.values()),
         "languages": title.get("langues") or [],
@@ -243,13 +290,13 @@ def build_record(title, themes, mosar_data):
         or title.get("frais_publication")
         or None,
         "labels": labels,
-        "is_diamond": is_diamond,
+        "is_diamond": is_diamond if matched else None,
         "references": references,
         "ddh": ddh,
         "themes": themes,
         "journal_url": str(mosar_data.get("site_web") or "").strip() if mosar_data else "",
-        "mirabel_url": title.get("url_revue_mirabel")
-        or f"https://reseau-mirabel.info/revue/{rid}",
+        "mirabel_url": (title.get("url_revue_mirabel")
+        or f"https://reseau-mirabel.info/revue/{rid}") if rid is not None else None,
         "mosar": None
         if not mosar_data
         else {
@@ -263,8 +310,8 @@ def build_record(title, themes, mosar_data):
             ).strip(),
             "licence": str(mosar_data.get("licence") or "").strip(),
             "licence_mentioned": normalize_licence_mentioned(mosar_data.get("licence_mentioned")),
-            "issn_print_present": bool(str(mosar_data.get("issn_print") or "").strip()),
-            "issn_electronic_present": bool(str(mosar_data.get("issn_electronic") or "").strip()),
+            "issn_print_present": bool(str(mosar_data.get("issn_print") or "").strip()) if matched else local_issn_presence(mosar_data.get("issn_print")),
+            "issn_electronic_present": bool(str(mosar_data.get("issn_electronic") or "").strip()) if matched else local_issn_presence(mosar_data.get("issn_electronic")),
             "perimetre": normalize_perimetre(mosar_data),
             "laboratoires": normalize_laboratoires(mosar_data),
             "associations": normalize_pipe_list(mosar_data.get("association")),
@@ -273,17 +320,17 @@ def build_record(title, themes, mosar_data):
                 mosar_data.get("discipline"),
                 DISCIPLINE_MAP,
                 "discipline",
-                rid,
+                mosar_id,
             ),
             "editorial_structure_normalized": normalize_editorial_structure(
                 mosar_data.get("type_editeur"),
-                rid,
+                mosar_id,
             ),
             "licence_normalized": normalize_mosar_category(
                 mosar_data.get("licence"),
                 LICENCE_MAP,
                 "licence",
-                rid,
+                mosar_id,
             ),
         },
     }

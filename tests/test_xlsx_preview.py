@@ -66,6 +66,10 @@ class PreviewTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'dupliqués'):
             prepare(source(['ID_Mosar', 'Nom', 'Nom'], [['M1', 'a', 'b']]))
 
+    def test_duplicate_mosar_ids_rejected(self):
+        with self.assertRaisesRegex(ValueError, 'ID_Mosar dupliqué'):
+            prepare(source(['ID_Mosar', 'Nom'], [[1, 'A'], [' 1 ', 'B']]))
+
     def test_no_retained_rows_rejected(self):
         with self.assertRaisesRegex(ValueError, 'Aucune revue'):
             prepare(source(['ID_Mosar', 'Nom'], [['', 'a']]))

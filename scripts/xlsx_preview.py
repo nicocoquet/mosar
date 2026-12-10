@@ -54,6 +54,7 @@ def prepare_xlsx(source: bytes, *, sheet: str, allowed_columns: set[str],
         output_sheet.title = sheet
         output_sheet.append([headers[i] for i in indexes])
         retained = excluded = 0
+        seen_ids = set()
         for row_number, row in enumerate(ws.iter_rows(min_row=2), start=2):
             identifier = row[id_index].value
             if identifier is None or not str(identifier).strip():
@@ -69,6 +70,10 @@ def prepare_xlsx(source: bytes, *, sheet: str, allowed_columns: set[str],
                         f"colonne '{headers[index]}'."
                     )
                 values.append(value)
+            key = str(identifier).strip()
+            if key in seen_ids:
+                raise ValueError(f"ID_Mosar dupliqué ligne {row_number}.")
+            seen_ids.add(key)
             output_sheet.append(values)
             retained += 1
         if not retained:
