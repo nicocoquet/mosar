@@ -126,6 +126,13 @@ def load_mosar_journals(
                 for index, header in enumerate(headers)
             }
 
+            # Le recensement utilise désormais « MSH Mondes ».
+            # Les anciens classeurs restent lisibles ; le nouvel en-tête
+            # est prioritaire s’il coexiste avec l’ancien.
+            msh_column = source.columns["msh"]
+            if msh_column == "MSH Mondes" and msh_column not in positions and "MSH" in positions:
+                msh_column = "MSH"
+
             fields = {
                 "nom_revue": source.columns["journal_name"],
                 "sous_titre": source.columns["journal_subtitle"],
@@ -139,7 +146,7 @@ def load_mosar_journals(
                 "licence_mentioned": source.columns["licence_mentioned"],
                 "issn_print": source.columns["issn_print"],
                 "issn_electronic": source.columns["issn_electronic"],
-                "msh": source.columns["msh"],
+                "msh": msh_column,
                 "upn": source.columns["upn"],
                 "up1": source.columns["up1"],
                 "laboratoire": source.columns["laboratory"],
