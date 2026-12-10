@@ -1,11 +1,31 @@
 {
   "meta": {
-    "generated_at": "2026-12-10T13:13:04+00:00",
+    "generated_at": "2026-12-10T13:23:24+00:00",
     "cluster_id": 146,
     "mirabel_active_titles": 194,
     "mirabel_unique_reviews": 194,
     "mosar_source": "XLSX Mosar",
-    "mosar_ids": 193,
+    "mosar_ids": 195,
+    "published_count": 195,
+    "mosar_with_mirabel_id_count": 193,
+    "mosar_without_mirabel_ids": [
+      "55",
+      "91"
+    ],
+    "unmatched_mosar": [
+      {
+        "mosar_id": "55",
+        "title": "Pratiques picturales",
+        "mirabel_id": null,
+        "mirabel_status": "missing_id"
+      },
+      {
+        "mosar_id": "91",
+        "title": "Journal d'Archéologie expérimentale",
+        "mirabel_id": null,
+        "mirabel_status": "missing_id"
+      }
+    ],
     "matched_ids": [
       22,
       28,
@@ -203,7 +223,11 @@
     ],
     "matched_count": 193,
     "mirabel_without_mosar_count": 1,
+    "mirabel_without_mosar_ids": [
+      27765
+    ],
     "mosar_outside_cluster_ids": [],
+    "duplicate_mosar_mirabel_ids": [],
     "duplicate_active_title_review_ids": []
   },
   "model": {
@@ -216,7 +240,10 @@
   },
   "records": [
     {
+      "mosar_id": "1",
       "mirabel_id": 2359,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "AdlFI",
       "subtitle": "Archéologie de la France – Informations",
       "mirabel_title": "Archéologie de la France – Informations",
@@ -287,7 +314,10 @@
       }
     },
     {
+      "mosar_id": "2",
       "mirabel_id": 6197,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Americae",
       "subtitle": "European Journal of Americanist Archaeology",
       "mirabel_title": "Americae",
@@ -360,7 +390,10 @@
       }
     },
     {
+      "mosar_id": "3",
       "mirabel_id": 5797,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Biens symboliques / Symbolic Goods",
       "subtitle": "Revue de sciences sociales sur les arts, la culture et les idées",
       "mirabel_title": "Biens symboliques / Symbolic Goods",
@@ -440,7 +473,10 @@
       }
     },
     {
+      "mosar_id": "4",
       "mirabel_id": 731,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Bulletin de la Société préhistorique française",
       "subtitle": "",
       "mirabel_title": "Bulletin de la Société préhistorique française",
@@ -514,7 +550,10 @@
       }
     },
     {
+      "mosar_id": "5",
       "mirabel_id": 3231,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Diasporas",
       "subtitle": "Circulations, migrations, histoire",
       "mirabel_title": "Diasporas : circulations, migrations, histoire",
@@ -600,7 +639,10 @@
       }
     },
     {
+      "mosar_id": "7",
       "mirabel_id": 189,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Espaces et sociétés",
       "subtitle": "",
       "mirabel_title": "Espaces et sociétés",
@@ -676,7 +718,10 @@
       }
     },
     {
+      "mosar_id": "8",
       "mirabel_id": 542,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Ethnologie française",
       "subtitle": "",
       "mirabel_title": "Ethnologie française",
@@ -751,7 +796,10 @@
       }
     },
     {
+      "mosar_id": "10",
       "mirabel_id": 1456,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "European Journal of Sociology",
       "subtitle": "Archives Européennes de Sociologie",
       "mirabel_title": "Archives européennes de sociologie / European Journal of Sociology",
@@ -822,7 +870,10 @@
       }
     },
     {
+      "mosar_id": "12",
       "mirabel_id": 853,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Gallia",
       "subtitle": "Archéologie des Gaules",
       "mirabel_title": "Gallia : archéologie des Gaules",
@@ -915,7 +966,10 @@
       }
     },
     {
+      "mosar_id": "11",
       "mirabel_id": 854,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Gallia Préhistoire",
       "subtitle": "Préhistoire de la France dans son contexte européen",
       "mirabel_title": "Gallia Préhistoire",
@@ -1007,7 +1061,10 @@
       }
     },
     {
+      "mosar_id": "13",
       "mirabel_id": 679,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Journal de la Société des américanistes",
       "subtitle": "",
       "mirabel_title": "Journal de la Société des américanistes",
@@ -1108,7 +1165,10 @@
       }
     },
     {
+      "mosar_id": "14",
       "mirabel_id": 3836,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Justice spatiale/Spatial Justice",
       "subtitle": "",
       "mirabel_title": "Justice spatiale/Spatial Justice",
@@ -1175,7 +1235,10 @@
       }
     },
     {
+      "mosar_id": "15",
       "mirabel_id": 3407,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "L'Atelier",
       "subtitle": "",
       "mirabel_title": "L' Atelier",
@@ -1244,7 +1307,10 @@
       }
     },
     {
+      "mosar_id": "16",
       "mirabel_id": 1849,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Linx",
       "subtitle": "Revue des linguistes de l'Université Paris Ouest Nanterre La Défense",
       "mirabel_title": "Linx : Revue des linguistes de l'Université Paris X Nanterre",
@@ -1325,7 +1391,10 @@
       }
     },
     {
+      "mosar_id": "17",
       "mirabel_id": 21657,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Littérales",
       "subtitle": "",
       "mirabel_title": "Littérales",
@@ -1410,7 +1479,10 @@
       }
     },
     {
+      "mosar_id": "18",
       "mirabel_id": 740,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Matériaux pour l'histoire de notre temps",
       "subtitle": "",
       "mirabel_title": "Matériaux pour l'histoire de notre temps",
@@ -1485,7 +1557,10 @@
       }
     },
     {
+      "mosar_id": "19",
       "mirabel_id": 9646,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Narrativa",
       "subtitle": "nuova serie",
       "mirabel_title": "Narrativa",
@@ -1564,7 +1639,10 @@
       }
     },
     {
+      "mosar_id": "20",
       "mirabel_id": 743,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Paléorient",
       "subtitle": "Revue pluridisciplinaire de Préhistoire et de Protohistoire de l'Asie du sud-ouest et de l'Asie centrale",
       "mirabel_title": "Paléorient",
@@ -1651,7 +1729,10 @@
       }
     },
     {
+      "mosar_id": "21",
       "mirabel_id": 8757,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Photographica",
       "subtitle": "",
       "mirabel_title": "Photographica",
@@ -1737,7 +1818,10 @@
       }
     },
     {
+      "mosar_id": "22",
       "mirabel_id": 597,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Revue d'histoire des sciences humaines",
       "subtitle": "",
       "mirabel_title": "Revue d'histoire des sciences humaines",
@@ -1824,7 +1908,10 @@
       }
     },
     {
+      "mosar_id": "23",
       "mirabel_id": 95,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Revue internationale des études du développement",
       "subtitle": "",
       "mirabel_title": "Revue internationale des études du développement",
@@ -1917,7 +2004,10 @@
       }
     },
     {
+      "mosar_id": "25",
       "mirabel_id": 705,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Socio-anthropologie",
       "subtitle": "",
       "mirabel_title": "Socio-anthropologie",
@@ -2005,7 +2095,10 @@
       }
     },
     {
+      "mosar_id": "24",
       "mirabel_id": 796,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Sociétés & Représentations",
       "subtitle": "",
       "mirabel_title": "Sociétés & Représentations",
@@ -2087,7 +2180,10 @@
       }
     },
     {
+      "mosar_id": "26",
       "mirabel_id": 711,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Terrain",
       "subtitle": "Anthropologie & sciences humaines",
       "mirabel_title": "Terrain. Anthropologie & sciences humaines",
@@ -2178,7 +2274,10 @@
       }
     },
     {
+      "mosar_id": "27",
       "mirabel_id": 2509,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Terrains/Théories",
       "subtitle": "",
       "mirabel_title": "Terrains/Théories",
@@ -2257,7 +2356,10 @@
       }
     },
     {
+      "mosar_id": "28",
       "mirabel_id": 712,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Tracés",
       "subtitle": "Revue de sciences humaines",
       "mirabel_title": "Tracés : revue de sciences humaines",
@@ -2349,7 +2451,10 @@
       }
     },
     {
+      "mosar_id": "6",
       "mirabel_id": 9648,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Écritures",
       "subtitle": "Italies",
       "mirabel_title": "Écritures",
@@ -2409,7 +2514,10 @@
       }
     },
     {
+      "mosar_id": "9",
       "mirabel_id": 2237,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Études Lawrenciennes",
       "subtitle": "",
       "mirabel_title": "Études Lawrenciennes",
@@ -2493,7 +2601,10 @@
       }
     },
     {
+      "mosar_id": "29",
       "mirabel_id": 505,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Actuel Marx",
       "subtitle": "",
       "mirabel_title": "Actuel Marx",
@@ -2568,7 +2679,10 @@
       }
     },
     {
+      "mosar_id": "30",
       "mirabel_id": 3196,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Afrique",
       "subtitle": "Archéologie et Arts",
       "mirabel_title": "Afrique : Archéologie et Arts",
@@ -2657,7 +2771,10 @@
       }
     },
     {
+      "mosar_id": "31",
       "mirabel_id": 1041,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Afriques",
       "subtitle": "Débats, méthodes et terrains d'histoire",
       "mirabel_title": "Afriques. Débats, méthodes et terrains d'histoire",
@@ -2739,7 +2856,10 @@
       }
     },
     {
+      "mosar_id": "32",
       "mirabel_id": 9197,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Approches Théoriques en Information-Communication",
       "subtitle": "",
       "mirabel_title": "Approches Théoriques en Information-Communication",
@@ -2803,7 +2923,10 @@
       }
     },
     {
+      "mosar_id": "33",
       "mirabel_id": 764,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Archives de politique criminelle",
       "subtitle": "",
       "mirabel_title": "Archives de politique criminelle",
@@ -2877,7 +3000,10 @@
       }
     },
     {
+      "mosar_id": "34",
       "mirabel_id": 10190,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "ARTA",
       "subtitle": "Achaemenid Research on Texts and Archaeology",
       "mirabel_title": "ARTA : Achaemenid Research on Texts and Archaeology",
@@ -2939,7 +3065,10 @@
       }
     },
     {
+      "mosar_id": "35",
       "mirabel_id": 637,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Ateliers d'anthropologie",
       "subtitle": "",
       "mirabel_title": "Ateliers d'anthropologie",
@@ -3019,7 +3148,10 @@
       }
     },
     {
+      "mosar_id": "36",
       "mirabel_id": 774,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Cahiers d'économie politique",
       "subtitle": "Histoire de la pensée et théories",
       "mirabel_title": "Cahiers d'économie politique",
@@ -3089,7 +3221,10 @@
       }
     },
     {
+      "mosar_id": "37",
       "mirabel_id": 1476,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Cahiers du Centre Gustave-Glotz",
       "subtitle": "",
       "mirabel_title": "Cahiers du Centre Gustave-Glotz",
@@ -3162,7 +3297,10 @@
       }
     },
     {
+      "mosar_id": "38",
       "mirabel_id": 1064,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Cahiers « Mondes Anciens »",
       "subtitle": "Anthropologie et histoire des mondes antiques",
       "mirabel_title": "Cahiers \"Mondes Anciens\"",
@@ -3247,7 +3385,10 @@
       }
     },
     {
+      "mosar_id": "39",
       "mirabel_id": 1137,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Crisol",
       "subtitle": "",
       "mirabel_title": "Crisol",
@@ -3317,7 +3458,10 @@
       }
     },
     {
+      "mosar_id": "41",
       "mirabel_id": 24823,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Design, Arts, Médias",
       "subtitle": "",
       "mirabel_title": "Design, Arts, Médias",
@@ -3383,7 +3527,10 @@
       }
     },
     {
+      "mosar_id": "42",
       "mirabel_id": 12954,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Documents de travail du Centre d'économie de la Sorbonne",
       "subtitle": "",
       "mirabel_title": "Documents de travail du Centre d'économie de la Sorbonne",
@@ -3456,7 +3603,10 @@
       }
     },
     {
+      "mosar_id": "43",
       "mirabel_id": 648,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "EchoGéo",
       "subtitle": "",
       "mirabel_title": "EchoGéo",
@@ -3540,7 +3690,10 @@
       }
     },
     {
+      "mosar_id": "44",
       "mirabel_id": 13751,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Histoire, Europe et relations internationales",
       "subtitle": "Cahiers Sirice-Pierre Renouvin",
       "mirabel_title": "Histoire, Europe et relations internationales",
@@ -3605,7 +3758,10 @@
       }
     },
     {
+      "mosar_id": "45",
       "mirabel_id": 21831,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Intersections",
       "subtitle": "Revue semestrielle Genre & Droit",
       "mirabel_title": "Intersections : Revue semestrielle Genre & Droit",
@@ -3673,7 +3829,10 @@
       }
     },
     {
+      "mosar_id": "46",
       "mirabel_id": 532,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "L'Espace géographique",
       "subtitle": "",
       "mirabel_title": "Espace géographique",
@@ -3746,7 +3905,10 @@
       }
     },
     {
+      "mosar_id": "47",
       "mirabel_id": 2169,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "La Revue des Droits de l'Homme",
       "subtitle": "Revue du Centre de recherches et d'études sur les droits fondamentaux",
       "mirabel_title": "La Revue des Droits de l'Homme",
@@ -3823,7 +3985,10 @@
       }
     },
     {
+      "mosar_id": "48",
       "mirabel_id": 561,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Le Mouvement social",
       "subtitle": "",
       "mirabel_title": "Le Mouvement social",
@@ -3899,7 +4064,10 @@
       }
     },
     {
+      "mosar_id": "98",
       "mirabel_id": 1571,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Monde(s)",
       "subtitle": "Histoire, Espaces, Relations",
       "mirabel_title": "Monde(s) : histoire, espaces, relations",
@@ -3970,7 +4138,10 @@
       }
     },
     {
+      "mosar_id": "50",
       "mirabel_id": 768,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Mètis",
       "subtitle": "Anthropologie des mondes grecs et romains",
       "mirabel_title": "Mètis. Anthropologie des mondes grecs et romains",
@@ -4048,7 +4219,10 @@
       }
     },
     {
+      "mosar_id": "51",
       "mirabel_id": 24137,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Page 19",
       "subtitle": "Bulletin des doctorants et jeunes chercheurs du Centre d'Histoire du XIXe siècle",
       "mirabel_title": "Page 19 - Bulletin des doctorant-e-s",
@@ -4112,7 +4286,10 @@
       }
     },
     {
+      "mosar_id": "52",
       "mirabel_id": 2151,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Philonsorbonne",
       "subtitle": "",
       "mirabel_title": "Philonsorbonne",
@@ -4191,7 +4368,10 @@
       }
     },
     {
+      "mosar_id": "53",
       "mirabel_id": 4364,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Plastik",
       "subtitle": "La revue d'art & sciences",
       "mirabel_title": "Plastik",
@@ -4259,7 +4439,10 @@
       }
     },
     {
+      "mosar_id": "54",
       "mirabel_id": 78,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Politix",
       "subtitle": "Revue des sciences sociales du politique",
       "mirabel_title": "Politix. Revue des sciences sociales du politique",
@@ -4333,7 +4516,66 @@
       }
     },
     {
+      "mosar_id": "55",
+      "mirabel_id": null,
+      "mirabel_status": "missing_id",
+      "reference_status": {
+        "DDH": false,
+        "DOAJ": false,
+        "Wikidata": false,
+        "Wikipédia": false,
+        "ROAD": null
+      },
+      "title": "Pratiques picturales",
+      "subtitle": "peindre, regarder, énoncer",
+      "mirabel_title": null,
+      "sigle": "",
+      "issn": [],
+      "issn_details": [],
+      "languages": [],
+      "publishers": [
+        "Institut Acte"
+      ],
+      "country": null,
+      "periodicity": "irrégulier",
+      "publication_format": "Numérique",
+      "publication_fees": null,
+      "labels": [],
+      "is_diamond": null,
+      "references": {},
+      "ddh": null,
+      "themes": [],
+      "journal_url": "https://pratiques-picturales.net/",
+      "mirabel_url": null,
+      "mosar": {
+        "proximity_level": "2",
+        "open_access": "Accès ouvert",
+        "discipline": "Arts",
+        "editorial_structure": "organisme de recherche public",
+        "licence": "Tous droits réservés",
+        "licence_mentioned": "oui",
+        "issn_print_present": null,
+        "issn_electronic_present": null,
+        "perimetre": [
+          "Université Paris 1 Panthéon-Sorbonne"
+        ],
+        "laboratoires": [
+          "Arts, Créations, Théories, Esthétique (Acte, UR 7539)"
+        ],
+        "associations": [],
+        "diffuseurs_numeriques": [
+          "site web de la revue"
+        ],
+        "discipline_normalized": "Arts",
+        "editorial_structure_normalized": "Organisme de recherche public",
+        "licence_normalized": "Tous droits réservés"
+      }
+    },
+    {
+      "mosar_id": "56",
       "mirabel_id": 696,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Revue d'histoire du XIXe siècle",
       "subtitle": "",
       "mirabel_title": "Revue d'histoire du XIXe siècle",
@@ -4408,7 +4650,10 @@
       }
     },
     {
+      "mosar_id": "58",
       "mirabel_id": 1553,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Revue internationale de l'éducation familiale",
       "subtitle": "",
       "mirabel_title": "Revue internationale de l'éducation familiale",
@@ -4483,7 +4728,10 @@
       }
     },
     {
+      "mosar_id": "59",
       "mirabel_id": 17811,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Revue juridique de la Sorbonne",
       "subtitle": "Sorbonne Law Review",
       "mirabel_title": "Revue Juridique de la Sorbonne",
@@ -4544,7 +4792,10 @@
       }
     },
     {
+      "mosar_id": "57",
       "mirabel_id": 85,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Revue économique",
       "subtitle": "",
       "mirabel_title": "Revue économique",
@@ -4617,7 +4868,10 @@
       }
     },
     {
+      "mosar_id": "60",
       "mirabel_id": 14234,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Salariat",
       "subtitle": "Revue de sciences sociales",
       "mirabel_title": "Salariat",
@@ -4680,7 +4934,10 @@
       }
     },
     {
+      "mosar_id": "61",
       "mirabel_id": 852,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Savoirs",
       "subtitle": "Revue internationale de recherches en éducation et formation des adultes",
       "mirabel_title": "Savoirs",
@@ -4755,7 +5012,10 @@
       }
     },
     {
+      "mosar_id": "62",
       "mirabel_id": 5392,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Sorbonne Student Law Review",
       "subtitle": "Revue juridique des étudiants de la Sorbonne",
       "mirabel_title": "Sorbonne Student Law Review = Revue juridique des étudiants de la Sorbonne",
@@ -4817,7 +5077,10 @@
       }
     },
     {
+      "mosar_id": "63",
       "mirabel_id": 2600,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "SpécifiCITéS",
       "subtitle": "La revue des terrains sensibles",
       "mirabel_title": "SpécifiCITéS",
@@ -4887,7 +5150,10 @@
       }
     },
     {
+      "mosar_id": "64",
       "mirabel_id": 1949,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Via.Tourism Review",
       "subtitle": "Revue internationale interdisciplinaire du tourisme",
       "mirabel_title": "Via. Tourism Review",
@@ -4974,7 +5240,10 @@
       }
     },
     {
+      "mosar_id": "65",
       "mirabel_id": 28,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Actes de la recherche en sciences sociales",
       "subtitle": "",
       "mirabel_title": "Actes de la recherche en sciences sociales",
@@ -5047,7 +5316,10 @@
       }
     },
     {
+      "mosar_id": "67",
       "mirabel_id": 18436,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Analisi e diritto",
       "subtitle": "",
       "mirabel_title": "Analisi e diritto",
@@ -5109,7 +5381,10 @@
       }
     },
     {
+      "mosar_id": "68",
       "mirabel_id": 718,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Annales",
       "subtitle": "Histoire, Sciences Sociales",
       "mirabel_title": "Annales : Histoire, Sciences Sociales",
@@ -5179,7 +5454,10 @@
       }
     },
     {
+      "mosar_id": "69",
       "mirabel_id": 717,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Annales de géographie",
       "subtitle": "",
       "mirabel_title": "Annales de géographie",
@@ -5252,7 +5530,10 @@
       }
     },
     {
+      "mosar_id": "70",
       "mirabel_id": 4090,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Antiquité tardive",
       "subtitle": "Revue internationale d'Histoire et d'Archéologie (IVe-VIIIe siècles)",
       "mirabel_title": "Antiquité tardive = Antigüedad Tardia = Late Antiquity = Spätantike = Tarda Antichitá",
@@ -5329,7 +5610,10 @@
       }
     },
     {
+      "mosar_id": "71",
       "mirabel_id": 27678,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Archéologie, société et environnement",
       "subtitle": "",
       "mirabel_title": "Archéologie, société et environnement",
@@ -5393,7 +5677,10 @@
       }
     },
     {
+      "mosar_id": "72",
       "mirabel_id": 10547,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Articulation(s)",
       "subtitle": "",
       "mirabel_title": "Articulation(s)",
@@ -5461,7 +5748,10 @@
       }
     },
     {
+      "mosar_id": "73",
       "mirabel_id": 7206,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Asian Perspectives",
       "subtitle": "The Journal of Archaeology for Asia and the Pacific",
       "mirabel_title": "Asian perspectives  : the Journal of Archaeology for Asia and the Pacific",
@@ -5535,7 +5825,10 @@
       }
     },
     {
+      "mosar_id": "74",
       "mirabel_id": 2143,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Belphégor",
       "subtitle": "Littératures populaires et culture médiatique",
       "mirabel_title": "Belphégor",
@@ -5622,7 +5915,10 @@
       }
     },
     {
+      "mosar_id": "75",
       "mirabel_id": 2010,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Brésil(s)",
       "subtitle": "Sciences humaines et sociales",
       "mirabel_title": "Brésil(s). Sciences humaines et sociales",
@@ -5710,7 +6006,10 @@
       }
     },
     {
+      "mosar_id": "76",
       "mirabel_id": 646,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Cahiers d'études africaines",
       "subtitle": "",
       "mirabel_title": "Cahiers d'études africaines",
@@ -5787,7 +6086,10 @@
       }
     },
     {
+      "mosar_id": "77",
       "mirabel_id": 2097,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Cliopsy",
       "subtitle": "Revue clinique d'orientation psychanalytique dans le champ de l'éducation et de la formation",
       "mirabel_title": "Cliopsy : revue clinique d'orientation psychanalytique dans le champ de l'éducation et de la formation",
@@ -5860,7 +6162,10 @@
       }
     },
     {
+      "mosar_id": "78",
       "mirabel_id": 27679,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Critical Horizons",
       "subtitle": "A Journal of Philosophy and Social Theory",
       "mirabel_title": "Critical Horizons: A Journal of Philosophy and Social Theory",
@@ -5926,7 +6231,10 @@
       }
     },
     {
+      "mosar_id": "79",
       "mirabel_id": 1031,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Culture & Musées",
       "subtitle": "Muséologie et recherches sur la culture",
       "mirabel_title": "Culture & Musées",
@@ -6011,7 +6319,10 @@
       }
     },
     {
+      "mosar_id": "80",
       "mirabel_id": 46,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Cultures & Conflits",
       "subtitle": "",
       "mirabel_title": "Cultures & Conflits",
@@ -6086,7 +6397,10 @@
       }
     },
     {
+      "mosar_id": "40",
       "mirabel_id": 659,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Cybergeo",
       "subtitle": "european journal of geography",
       "mirabel_title": "Cybergeo : Revue européenne de géographie",
@@ -6177,7 +6491,10 @@
       }
     },
     {
+      "mosar_id": "81",
       "mirabel_id": 1588,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Droit et Cultures",
       "subtitle": "Revue internationale interdisciplinaire",
       "mirabel_title": "Droit et Cultures",
@@ -6265,7 +6582,10 @@
       }
     },
     {
+      "mosar_id": "82",
       "mirabel_id": 526,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Droit et Société",
       "subtitle": "Revue internationale de théorie du droit et de sociologie juridique",
       "mirabel_title": "Droit et Société. Revue internationale de théorie du droit et de sociologie juridique",
@@ -6337,7 +6657,10 @@
       }
     },
     {
+      "mosar_id": "83",
       "mirabel_id": 3895,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "E-Phaïstos",
       "subtitle": "Revue d'histoire des techniques",
       "mirabel_title": "e-Phaïstos : Revue d'histoire des techniques / Journal of History of Technology",
@@ -6418,7 +6741,10 @@
       }
     },
     {
+      "mosar_id": "149",
       "mirabel_id": 778,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Finance",
       "subtitle": "",
       "mirabel_title": "Finance",
@@ -6488,7 +6814,10 @@
       }
     },
     {
+      "mosar_id": "84",
       "mirabel_id": 737,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Flux",
       "subtitle": "Cahiers scientifiques internationaux Réseaux et territoires",
       "mirabel_title": "Flux",
@@ -6558,7 +6887,10 @@
       }
     },
     {
+      "mosar_id": "85",
       "mirabel_id": 481,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "French Politics",
       "subtitle": "",
       "mirabel_title": "French Politics",
@@ -6625,7 +6957,10 @@
       }
     },
     {
+      "mosar_id": "86",
       "mirabel_id": 2046,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Géographie et cultures",
       "subtitle": "",
       "mirabel_title": "Géographie et cultures",
@@ -6714,7 +7049,10 @@
       }
     },
     {
+      "mosar_id": "87",
       "mirabel_id": 11184,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "HispanismeS",
       "subtitle": "Revue de la société des hispanistes français",
       "mirabel_title": "HispanismeS: revue de la société des hispanistes français",
@@ -6790,7 +7128,10 @@
       }
     },
     {
+      "mosar_id": "150",
       "mirabel_id": 1600,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Images re-vues",
       "subtitle": "Histoire, anthropologie et théorie de l'art",
       "mirabel_title": "Images re-vues",
@@ -6875,7 +7216,10 @@
       }
     },
     {
+      "mosar_id": "88",
       "mirabel_id": 1530,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "InMedia",
       "subtitle": "The French Journal of Media Studies",
       "mirabel_title": "InMedia",
@@ -6949,7 +7293,10 @@
       }
     },
     {
+      "mosar_id": "89",
       "mirabel_id": 53,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "International Economics",
       "subtitle": "",
       "mirabel_title": "International Economics",
@@ -7019,7 +7366,10 @@
       }
     },
     {
+      "mosar_id": "90",
       "mirabel_id": 1536,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "International Review of Social Psychology",
       "subtitle": "Revue internationale de psychologie sociale",
       "mirabel_title": "International Review of Social Psychology",
@@ -7089,7 +7439,67 @@
       }
     },
     {
+      "mosar_id": "91",
+      "mirabel_id": null,
+      "mirabel_status": "missing_id",
+      "reference_status": {
+        "DDH": false,
+        "DOAJ": false,
+        "Wikidata": false,
+        "Wikipédia": false,
+        "ROAD": null
+      },
+      "title": "Journal d'Archéologie expérimentale",
+      "subtitle": "",
+      "mirabel_title": null,
+      "sigle": "JAE",
+      "issn": [],
+      "issn_details": [],
+      "languages": [],
+      "publishers": [
+        "Association Publications d'Archéologie expériementale"
+      ],
+      "country": null,
+      "periodicity": "annuel",
+      "publication_format": "Numérique",
+      "publication_fees": null,
+      "labels": [],
+      "is_diamond": null,
+      "references": {},
+      "ddh": null,
+      "themes": [],
+      "journal_url": "",
+      "mirabel_url": null,
+      "mosar": {
+        "proximity_level": "3",
+        "open_access": "Accès ouvert",
+        "discipline": "Archéologie",
+        "editorial_structure": "association",
+        "licence": "CC BY NC ND 4.0",
+        "licence_mentioned": "oui",
+        "issn_print_present": null,
+        "issn_electronic_present": null,
+        "perimetre": [
+          "Université Paris Nanterre",
+          "Université Paris 1 Panthéon-Sorbonne"
+        ],
+        "laboratoires": [],
+        "associations": [
+          "Association les Publications d'archéologie expérimentale"
+        ],
+        "diffuseurs_numeriques": [
+          "Prairial"
+        ],
+        "discipline_normalized": "Archéologie",
+        "editorial_structure_normalized": "Association",
+        "licence_normalized": "Licence Creative Commons"
+      }
+    },
+    {
+      "mosar_id": "93",
       "mirabel_id": 5519,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Journal of Archaeological Method and Theory",
       "subtitle": "",
       "mirabel_title": "Journal of Archaeological Method and Theory",
@@ -7159,7 +7569,10 @@
       }
     },
     {
+      "mosar_id": "94",
       "mirabel_id": 2863,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Journal of Eastern African Studies",
       "subtitle": "",
       "mirabel_title": "Journal of Eastern African Studies",
@@ -7232,7 +7645,10 @@
       }
     },
     {
+      "mosar_id": "95",
       "mirabel_id": 27680,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Journal of Islamic Manuscripts",
       "subtitle": "",
       "mirabel_title": "Journal of Islamic Manuscripts",
@@ -7298,7 +7714,10 @@
       }
     },
     {
+      "mosar_id": "96",
       "mirabel_id": 1090,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "La Révolution française",
       "subtitle": "Cahiers de l'IHRF",
       "mirabel_title": "La Révolution française : cahiers de l'Institut d'histoire de la Révolution française",
@@ -7373,7 +7792,10 @@
       }
     },
     {
+      "mosar_id": "97",
       "mirabel_id": 24735,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Marronnages",
       "subtitle": "Les questions raciales au crible des sciences sociales",
       "mirabel_title": "Marronnages",
@@ -7449,7 +7871,10 @@
       }
     },
     {
+      "mosar_id": "99",
       "mirabel_id": 951,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Moussons",
       "subtitle": "Recherches en sciences humaines sur l'Asie du Sud-Est",
       "mirabel_title": "Moussons : Recherches en sciences humaines sur l'Asie du Sud-Est",
@@ -7536,7 +7961,10 @@
       }
     },
     {
+      "mosar_id": "100",
       "mirabel_id": 565,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Multitudes",
       "subtitle": "",
       "mirabel_title": "Multitudes",
@@ -7609,7 +8037,10 @@
       }
     },
     {
+      "mosar_id": "49",
       "mirabel_id": 25832,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Mélété",
       "subtitle": "Cahiers d'histoire et d'anthropologie du droit",
       "mirabel_title": "Mélété. Cahiers d'histoire et d'anthropologie du droit",
@@ -7687,7 +8118,10 @@
       }
     },
     {
+      "mosar_id": "101",
       "mirabel_id": 1559,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Natures Sciences Sociétés",
       "subtitle": "Recherches et débats interdisciplinaires",
       "mirabel_title": "Natures Sciences Sociétés : recherches et débats interdisciplinaires",
@@ -7777,7 +8211,10 @@
       }
     },
     {
+      "mosar_id": "102",
       "mirabel_id": 5413,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "NeHeT",
       "subtitle": "Revue numérique d'égyptologie",
       "mirabel_title": "NeHet  : Revue numérique d'égyptologie",
@@ -7847,7 +8284,10 @@
       }
     },
     {
+      "mosar_id": "103",
       "mirabel_id": 688,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Nuevo Mundo, Mundos Nuevos",
       "subtitle": "",
       "mirabel_title": "Nuevo Mundo, Mundos Nuevos",
@@ -7938,7 +8378,10 @@
       }
     },
     {
+      "mosar_id": "104",
       "mirabel_id": 6823,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Passés futurs",
       "subtitle": "",
       "mirabel_title": "passés futurs",
@@ -8007,7 +8450,10 @@
       }
     },
     {
+      "mosar_id": "105",
       "mirabel_id": 1604,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Philosophique",
       "subtitle": "",
       "mirabel_title": "Philosophique",
@@ -8090,7 +8536,10 @@
       }
     },
     {
+      "mosar_id": "106",
       "mirabel_id": 324,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Politique africaine",
       "subtitle": "",
       "mirabel_title": "Politique africaine",
@@ -8163,7 +8612,10 @@
       }
     },
     {
+      "mosar_id": "107",
       "mirabel_id": 22,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Politique américaine",
       "subtitle": "",
       "mirabel_title": "Politique américaine",
@@ -8234,7 +8686,10 @@
       }
     },
     {
+      "mosar_id": "108",
       "mirabel_id": 3806,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Polysèmes",
       "subtitle": "Revue d'études intertextuelles et intermédiales",
       "mirabel_title": "Polysèmes",
@@ -8316,7 +8771,10 @@
       }
     },
     {
+      "mosar_id": "109",
       "mirabel_id": 27681,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Radical",
       "subtitle": "A Journal of Phonology",
       "mirabel_title": "Radical: A Journal of Phonology",
@@ -8377,7 +8835,10 @@
       }
     },
     {
+      "mosar_id": "110",
       "mirabel_id": 1155,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Recherches familiales",
       "subtitle": "",
       "mirabel_title": "Recherches familiales",
@@ -8449,7 +8910,10 @@
       }
     },
     {
+      "mosar_id": "111",
       "mirabel_id": 17917,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Regards croisés",
       "subtitle": "Revue franco-allemande d'histoire de l'art, d'esthétique et de littérature comparée",
       "mirabel_title": "Regards croisés",
@@ -8524,7 +8988,10 @@
       }
     },
     {
+      "mosar_id": "112",
       "mirabel_id": 1859,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "ReS Futurae",
       "subtitle": "Revue d'études sur la science-fiction",
       "mirabel_title": "ReS Futurae - Revue d'études sur la science-fiction",
@@ -8604,7 +9071,10 @@
       }
     },
     {
+      "mosar_id": "113",
       "mirabel_id": 11456,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Revue d'histoire culturelle : XVIIIe-XXIe siècles",
       "subtitle": "",
       "mirabel_title": "Revue d'histoire culturelle : XVIIIe-XXIe siècles",
@@ -8687,7 +9157,10 @@
       }
     },
     {
+      "mosar_id": "114",
       "mirabel_id": 1522,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Revue d'histoire de la protection sociale",
       "subtitle": "",
       "mirabel_title": "Revue d'histoire de la protection sociale",
@@ -8756,7 +9229,10 @@
       }
     },
     {
+      "mosar_id": "115",
       "mirabel_id": 19260,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Revue de l'arbitrage",
       "subtitle": "",
       "mirabel_title": "Revue de l'arbitrage",
@@ -8814,7 +9290,10 @@
       }
     },
     {
+      "mosar_id": "116",
       "mirabel_id": 3863,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Revue de science criminelle et de droit pénal comparé",
       "subtitle": "",
       "mirabel_title": "Revue de science criminelle et de droit pénal comparé",
@@ -8881,7 +9360,10 @@
       }
     },
     {
+      "mosar_id": "179",
       "mirabel_id": 1162,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Revue des études byzantines",
       "subtitle": "",
       "mirabel_title": "Revue des études byzantines",
@@ -8957,7 +9439,10 @@
       }
     },
     {
+      "mosar_id": "181",
       "mirabel_id": 5491,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Revue internationale d'histoire militaire ancienne",
       "subtitle": "",
       "mirabel_title": "HiMA : revue internationale d'Histoire Militaire Ancienne",
@@ -9041,7 +9526,10 @@
       }
     },
     {
+      "mosar_id": "118",
       "mirabel_id": 4840,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Semitica et Classica",
       "subtitle": "Revue Internationale d'études orientales et méditerranéennes",
       "mirabel_title": "Semitica et Classica. Revue internationale d'études orientales et méditerranéennes",
@@ -9115,7 +9603,10 @@
       }
     },
     {
+      "mosar_id": "119",
       "mirabel_id": 3063,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Social Choice and Welfare",
       "subtitle": "",
       "mirabel_title": "Social Choice and Welfare",
@@ -9185,7 +9676,10 @@
       }
     },
     {
+      "mosar_id": "120",
       "mirabel_id": 710,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Techniques & Culture",
       "subtitle": "Revue semestrielle d'anthropologie des techniques",
       "mirabel_title": "Techniques & Culture",
@@ -9259,7 +9753,10 @@
       }
     },
     {
+      "mosar_id": "66",
       "mirabel_id": 8094,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Ædificare",
       "subtitle": "Revue internationale d'histoire de la construction",
       "mirabel_title": "Ædificare : revue internationale d'histoire de la construction",
@@ -9323,7 +9820,10 @@
       }
     },
     {
+      "mosar_id": "197",
       "mirabel_id": 2127,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Études littéraires africaines",
       "subtitle": "",
       "mirabel_title": "Études littéraires africaines",
@@ -9388,7 +9888,10 @@
       }
     },
     {
+      "mosar_id": "121",
       "mirabel_id": 3656,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Activités",
       "subtitle": "",
       "mirabel_title": "Activités",
@@ -9468,7 +9971,10 @@
       }
     },
     {
+      "mosar_id": "122",
       "mirabel_id": 8184,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "American Journal of Industrial and Business Management",
       "subtitle": "",
       "mirabel_title": "American Journal of Industrial and Business Management",
@@ -9534,7 +10040,10 @@
       }
     },
     {
+      "mosar_id": "123",
       "mirabel_id": 506,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Archives de philosophie",
       "subtitle": "Recherches et documentation",
       "mirabel_title": "Archives de philosophie",
@@ -9605,7 +10114,10 @@
       }
     },
     {
+      "mosar_id": "124",
       "mirabel_id": 13662,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Brain and Cognition",
       "subtitle": "A Journal of Experimental and Clinical Research",
       "mirabel_title": "Brain and Cognition",
@@ -9676,7 +10188,10 @@
       }
     },
     {
+      "mosar_id": "125",
       "mirabel_id": 21155,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Brain and Language",
       "subtitle": "A Journal of the Neurobiology of Language",
       "mirabel_title": "Brain and Language",
@@ -9747,7 +10262,10 @@
       }
     },
     {
+      "mosar_id": "126",
       "mirabel_id": 12914,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "British Journal for the History of Philosophy",
       "subtitle": "",
       "mirabel_title": "British Journal for the History of Philosophy",
@@ -9818,7 +10336,10 @@
       }
     },
     {
+      "mosar_id": "127",
       "mirabel_id": 7618,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Bulletin critique des annales islamologiques",
       "subtitle": "",
       "mirabel_title": "Bulletin critique des annales islamologiques",
@@ -9899,7 +10420,10 @@
       }
     },
     {
+      "mosar_id": "128",
       "mirabel_id": 2295,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Bulletin de l'Association de géographes français",
       "subtitle": "",
       "mirabel_title": "Bulletin de l'Association de Géographes Français",
@@ -9986,7 +10510,10 @@
       }
     },
     {
+      "mosar_id": "194",
       "mirabel_id": 642,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Cahiers de civilisation espagnole contemporaine (de 1808 au temps présent)",
       "subtitle": "Histoire politique, économique, sociale et culturelle",
       "mirabel_title": "Cahiers de civilisation espagnole contemporaine : de 1808 au temps présent : histoire politique, économique, sociale et culturelle",
@@ -10076,7 +10603,10 @@
       }
     },
     {
+      "mosar_id": "195",
       "mirabel_id": 1826,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Cahiers de littérature orale",
       "subtitle": "",
       "mirabel_title": "Cahiers de littérature orale",
@@ -10163,7 +10693,10 @@
       }
     },
     {
+      "mosar_id": "129",
       "mirabel_id": 487,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Cahiers des Amériques latines",
       "subtitle": "",
       "mirabel_title": "Cahiers des amériques latines",
@@ -10251,7 +10784,10 @@
       }
     },
     {
+      "mosar_id": "130",
       "mirabel_id": 3307,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Cahiers Droit, Sciences & Technologies",
       "subtitle": "",
       "mirabel_title": "Cahiers Droit, Sciences & Technologies",
@@ -10338,7 +10874,10 @@
       }
     },
     {
+      "mosar_id": "167",
       "mirabel_id": 6726,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Cahiers Ramau",
       "subtitle": "Revue du Réseau activités et métiers de l'architecture et de l'urbanisme",
       "mirabel_title": "Cahiers RAMAU",
@@ -10405,7 +10944,10 @@
       }
     },
     {
+      "mosar_id": "131",
       "mirabel_id": 836,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Caravelle",
       "subtitle": "",
       "mirabel_title": "Caravelle",
@@ -10497,7 +11039,10 @@
       }
     },
     {
+      "mosar_id": "132",
       "mirabel_id": 10324,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Clio@Themis",
       "subtitle": "Revue électronique d'histoire du droit",
       "mirabel_title": "Clio@Themis : revue électronique d'histoire du droit",
@@ -10583,7 +11128,10 @@
       }
     },
     {
+      "mosar_id": "133",
       "mirabel_id": 5117,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Composite Structures",
       "subtitle": "",
       "mirabel_title": "Composite Structures",
@@ -10649,7 +11197,10 @@
       }
     },
     {
+      "mosar_id": "134",
       "mirabel_id": 156,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Contrats et marchés publics",
       "subtitle": "",
       "mirabel_title": "Contrats et marchés publics",
@@ -10712,7 +11263,10 @@
       }
     },
     {
+      "mosar_id": "135",
       "mirabel_id": 27682,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Diplomatica",
       "subtitle": "A Journal of Diplomacy and Society",
       "mirabel_title": "Diplomatica: A Journal of Diplomacy and Society",
@@ -10780,7 +11334,10 @@
       }
     },
     {
+      "mosar_id": "136",
       "mirabel_id": 5562,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Economic Theory",
       "subtitle": "",
       "mirabel_title": "Economic theory",
@@ -10850,7 +11407,10 @@
       }
     },
     {
+      "mosar_id": "137",
       "mirabel_id": 6572,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Encyclopédie berbère",
       "subtitle": "",
       "mirabel_title": "Encyclopédie berbère",
@@ -10913,7 +11473,10 @@
       }
     },
     {
+      "mosar_id": "138",
       "mirabel_id": 7064,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Esclavages & Post-esclavages",
       "subtitle": "Slaveries & Post-slaveries",
       "mirabel_title": "Esclavages & Post-esclavages",
@@ -10996,7 +11559,10 @@
       }
     },
     {
+      "mosar_id": "139",
       "mirabel_id": 27683,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "European Journal of English Studies",
       "subtitle": "",
       "mirabel_title": "European Journal of English Studies",
@@ -11062,7 +11628,10 @@
       }
     },
     {
+      "mosar_id": "140",
       "mirabel_id": 10693,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "European Journal of Political Economy",
       "subtitle": "",
       "mirabel_title": "Europäische Zeitschrift für politische Ökonomie = European Journal of Political Economy",
@@ -11134,7 +11703,10 @@
       }
     },
     {
+      "mosar_id": "141",
       "mirabel_id": 3977,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "European Journal of Pragmatism and American Philosophy",
       "subtitle": "",
       "mirabel_title": "European Journal of Pragmatism and American Philosophy",
@@ -11215,7 +11787,10 @@
       }
     },
     {
+      "mosar_id": "142",
       "mirabel_id": 4568,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "European Review of Applied Psychology",
       "subtitle": "",
       "mirabel_title": "European Review of Applied Psychology  = Revue européenne de psychologie appliquée",
@@ -11284,7 +11859,10 @@
       }
     },
     {
+      "mosar_id": "143",
       "mirabel_id": 1249,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Finance Contrôle Stratégie",
       "subtitle": "",
       "mirabel_title": "Finance contrôle stratégie",
@@ -11358,7 +11936,10 @@
       }
     },
     {
+      "mosar_id": "144",
       "mirabel_id": 27684,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "First World War Studies",
       "subtitle": "",
       "mirabel_title": "First World War Studies",
@@ -11426,7 +12007,10 @@
       }
     },
     {
+      "mosar_id": "145",
       "mirabel_id": 58,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Genèses",
       "subtitle": "Sciences sociales et histoire",
       "mirabel_title": "Genèses",
@@ -11498,7 +12082,10 @@
       }
     },
     {
+      "mosar_id": "146",
       "mirabel_id": 20006,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Geographical Analysis",
       "subtitle": "An International Journal of Theoretical Geopraphy",
       "mirabel_title": "Geographical Analysis",
@@ -11568,7 +12155,10 @@
       }
     },
     {
+      "mosar_id": "147",
       "mirabel_id": 27687,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Global Media and China",
       "subtitle": "",
       "mirabel_title": "Global Media and China",
@@ -11642,7 +12232,10 @@
       }
     },
     {
+      "mosar_id": "148",
       "mirabel_id": 4506,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Histoire de l'art",
       "subtitle": "",
       "mirabel_title": "Histoire de l'art",
@@ -11716,7 +12309,10 @@
       }
     },
     {
+      "mosar_id": "151",
       "mirabel_id": 14206,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "International Journal of Antennas and Propagation",
       "subtitle": "",
       "mirabel_title": "International Journal of Antennas and Propagation",
@@ -11790,7 +12386,10 @@
       }
     },
     {
+      "mosar_id": "152",
       "mirabel_id": 27697,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "International Journal of Economic Policy in Emerging Economies",
       "subtitle": "",
       "mirabel_title": "International Journal of Economic Policy in Emerging Economies",
@@ -11856,7 +12455,10 @@
       }
     },
     {
+      "mosar_id": "153",
       "mirabel_id": 27698,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "International Journal of Electronic Trade",
       "subtitle": "",
       "mirabel_title": "International Journal of Electronic Trade",
@@ -11917,7 +12519,10 @@
       }
     },
     {
+      "mosar_id": "154",
       "mirabel_id": 27696,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "International Journal of Sport Management and Marketing",
       "subtitle": "",
       "mirabel_title": "International Journal of Sport Management and Marketing",
@@ -11981,7 +12586,10 @@
       }
     },
     {
+      "mosar_id": "155",
       "mirabel_id": 12977,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Iride",
       "subtitle": "Filosofia e discussione pubblica",
       "mirabel_title": "Iride",
@@ -12049,7 +12657,10 @@
       }
     },
     {
+      "mosar_id": "196",
       "mirabel_id": 815,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Journal de la Société des Océanistes",
       "subtitle": "",
       "mirabel_title": "Journal de la Société des Océanistes",
@@ -12132,7 +12743,10 @@
       }
     },
     {
+      "mosar_id": "92",
       "mirabel_id": 680,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Journal des africanistes",
       "subtitle": "",
       "mirabel_title": "Journal des africanistes",
@@ -12209,7 +12823,10 @@
       }
     },
     {
+      "mosar_id": "156",
       "mirabel_id": 12500,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Journal for General Philosophy of Science",
       "subtitle": "",
       "mirabel_title": "Journal for General Philosophy of Science",
@@ -12271,7 +12888,10 @@
       }
     },
     {
+      "mosar_id": "158",
       "mirabel_id": 11085,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Journal of Asset Management",
       "subtitle": "",
       "mirabel_title": "Journal of Asset Management",
@@ -12338,7 +12958,10 @@
       }
     },
     {
+      "mosar_id": "159",
       "mirabel_id": 2379,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Journal of Decision Systems",
       "subtitle": "",
       "mirabel_title": "Journal of decision systems",
@@ -12400,7 +13023,10 @@
       }
     },
     {
+      "mosar_id": "160",
       "mirabel_id": 11293,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Journal of Enterprise Information Management",
       "subtitle": "",
       "mirabel_title": "Journal of Enterprise Information Management",
@@ -12466,7 +13092,10 @@
       }
     },
     {
+      "mosar_id": "161",
       "mirabel_id": 15743,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Journal of Global History",
       "subtitle": "",
       "mirabel_title": "Journal of Global History",
@@ -12538,7 +13167,10 @@
       }
     },
     {
+      "mosar_id": "162",
       "mirabel_id": 23731,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Journal of Neurolinguistics",
       "subtitle": "",
       "mirabel_title": "Journal of Neurolinguistics",
@@ -12605,7 +13237,10 @@
       }
     },
     {
+      "mosar_id": "163",
       "mirabel_id": 27688,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Journal of Urban Mobility",
       "subtitle": "",
       "mirabel_title": "Journal of Urban Mobility",
@@ -12674,7 +13309,10 @@
       }
     },
     {
+      "mosar_id": "164",
       "mirabel_id": 11043,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Karthago",
       "subtitle": "Revue d'archéologie méditerranéenne",
       "mirabel_title": "Karthago",
@@ -12743,7 +13381,10 @@
       }
     },
     {
+      "mosar_id": "165",
       "mirabel_id": 4680,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "L'Évolution psychiatrique",
       "subtitle": "Cahiers de psychologie clinique et de psychopathologie",
       "mirabel_title": "L' Évolution psychiatrique : Cahiers de psychologie clinique et de psychopathologie",
@@ -12814,7 +13455,10 @@
       }
     },
     {
+      "mosar_id": "166",
       "mirabel_id": 6218,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Latin American Antiquity",
       "subtitle": "",
       "mirabel_title": "Latin American Antiquity",
@@ -12889,7 +13533,10 @@
       }
     },
     {
+      "mosar_id": "168",
       "mirabel_id": 2567,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Logistique et management",
       "subtitle": "",
       "mirabel_title": "Logistique et management",
@@ -12955,7 +13602,10 @@
       }
     },
     {
+      "mosar_id": "169",
       "mirabel_id": 27689,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Mechanics of Advanced Materials and Structures",
       "subtitle": "",
       "mirabel_title": "Mechanics of Advanced Materials and Structures",
@@ -13021,7 +13671,10 @@
       }
     },
     {
+      "mosar_id": "170",
       "mirabel_id": 26870,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Museum, Materials and Discussions",
       "subtitle": "Journal of Museum Studies",
       "mirabel_title": "Museum, Materials and Discussions",
@@ -13090,7 +13743,10 @@
       }
     },
     {
+      "mosar_id": "171",
       "mirabel_id": 4702,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Neuropsychiatrie de l'enfance et de l'adolescence",
       "subtitle": "",
       "mirabel_title": "Neuropsychiatrie de l'enfance et de l'adolescence",
@@ -13159,7 +13815,10 @@
       }
     },
     {
+      "mosar_id": "172",
       "mirabel_id": 27695,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Order",
       "subtitle": "A Journal on the Theory of Ordered Sets and its Applications",
       "mirabel_title": "Order: A Journal on the Theory of Ordered Sets and its Applications",
@@ -13229,7 +13888,10 @@
       }
     },
     {
+      "mosar_id": "173",
       "mirabel_id": 14231,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Philosophies",
       "subtitle": "",
       "mirabel_title": "Philosophies",
@@ -13300,7 +13962,10 @@
       }
     },
     {
+      "mosar_id": "174",
       "mirabel_id": 27694,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Political Anthropological Research on International Social Sciences",
       "subtitle": "",
       "mirabel_title": "Political Anthropological Research on International Social Sciences",
@@ -13361,7 +14026,10 @@
       }
     },
     {
+      "mosar_id": "176",
       "mirabel_id": 24746,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Requirements Engineering",
       "subtitle": "",
       "mirabel_title": "Requirements Engineering",
@@ -13429,7 +14097,10 @@
       }
     },
     {
+      "mosar_id": "178",
       "mirabel_id": 13575,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Revue d'histoire du théâtre",
       "subtitle": "",
       "mirabel_title": "Revue d'histoire du théâtre",
@@ -13497,7 +14168,10 @@
       }
     },
     {
+      "mosar_id": "177",
       "mirabel_id": 349,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Revue d'économie industrielle",
       "subtitle": "",
       "mirabel_title": "Revue d'économie industrielle",
@@ -13569,7 +14243,10 @@
       }
     },
     {
+      "mosar_id": "175",
       "mirabel_id": 698,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Revue des mondes musulmans et de la Méditerranée",
       "subtitle": "",
       "mirabel_title": "Revue des mondes musulmans et de la Méditerranée",
@@ -13657,7 +14334,10 @@
       }
     },
     {
+      "mosar_id": "180",
       "mirabel_id": 1744,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Revue interdisciplinaire d'études juridiques",
       "subtitle": "Droit en contexte",
       "mirabel_title": "Revue interdisciplinaire d'études juridiques",
@@ -13723,7 +14403,10 @@
       }
     },
     {
+      "mosar_id": "182",
       "mirabel_id": 27693,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Risk and Decision Analysis",
       "subtitle": "",
       "mirabel_title": "Risk and Decision Analysis",
@@ -13788,7 +14471,10 @@
       }
     },
     {
+      "mosar_id": "183",
       "mirabel_id": 361,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Sahara et Sahel",
       "subtitle": "",
       "mirabel_title": "Sahara et Sahel",
@@ -13849,7 +14535,10 @@
       }
     },
     {
+      "mosar_id": "184",
       "mirabel_id": 27691,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Studies in Microeconomics",
       "subtitle": "",
       "mirabel_title": "Studies in Microeconomics",
@@ -13915,7 +14604,10 @@
       }
     },
     {
+      "mosar_id": "185",
       "mirabel_id": 10695,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "The European Journal of the History of Economic Thought",
       "subtitle": "",
       "mirabel_title": "The European Journal of the History of Economic Thought",
@@ -13985,7 +14677,10 @@
       }
     },
     {
+      "mosar_id": "186",
       "mirabel_id": 13098,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "The Southern Journal of Philosophy",
       "subtitle": "",
       "mirabel_title": "The Southern Journal of Philosophy",
@@ -14055,7 +14750,10 @@
       }
     },
     {
+      "mosar_id": "187",
       "mirabel_id": 25149,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "The Spanish Journal of Psychology",
       "subtitle": "",
       "mirabel_title": "The Spanish Journal of Psychology",
@@ -14124,7 +14822,10 @@
       }
     },
     {
+      "mosar_id": "189",
       "mirabel_id": 9879,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Theory and Decision",
       "subtitle": "",
       "mirabel_title": "Theory and Decision",
@@ -14194,7 +14895,10 @@
       }
     },
     {
+      "mosar_id": "188",
       "mirabel_id": 13155,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Théâtre/Public",
       "subtitle": "",
       "mirabel_title": "Théâtre/Public",
@@ -14257,7 +14961,10 @@
       }
     },
     {
+      "mosar_id": "190",
       "mirabel_id": 725,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Travail, genre et sociétés",
       "subtitle": "",
       "mirabel_title": "Travail, genre et sociétés",
@@ -14328,7 +15035,10 @@
       }
     },
     {
+      "mosar_id": "191",
       "mirabel_id": 12395,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Travaux et mémoires",
       "subtitle": "",
       "mirabel_title": "Travaux et mémoires",
@@ -14392,7 +15102,10 @@
       }
     },
     {
+      "mosar_id": "192",
       "mirabel_id": 27690,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Violence",
       "subtitle": "An International Journal",
       "mirabel_title": "Violence: An International Journal",
@@ -14459,7 +15172,10 @@
       }
     },
     {
+      "mosar_id": "193",
       "mirabel_id": 3960,
+      "mirabel_status": "matched",
+      "reference_status": {},
       "title": "Zilsel",
       "subtitle": "Science, technique, société",
       "mirabel_title": "Zilsel",
@@ -14526,40 +15242,6 @@
         "editorial_structure_normalized": "Éditeur privé",
         "licence_normalized": "Tous droits réservés"
       }
-    },
-    {
-      "mirabel_id": 27765,
-      "title": "Pratiques picturales",
-      "subtitle": "",
-      "mirabel_title": "Pratiques picturales",
-      "sigle": "",
-      "issn": [
-        "2677-2752"
-      ],
-      "issn_details": [
-        {
-          "issn": "2677-2752",
-          "support": "papier"
-        }
-      ],
-      "languages": [
-        "fre"
-      ],
-      "publishers": [],
-      "country": null,
-      "periodicity": null,
-      "publication_format": null,
-      "publication_fees": null,
-      "labels": [],
-      "is_diamond": false,
-      "references": {},
-      "ddh": null,
-      "themes": [
-        "Arts visuels"
-      ],
-      "journal_url": "",
-      "mirabel_url": "https://reseau-mirabel.info/revue/27765",
-      "mosar": null
     }
   ]
 }
