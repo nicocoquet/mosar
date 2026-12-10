@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-10T09:51:24+00:00",
+    "generated_at": "2026-12-10T12:47:59+00:00",
     "cluster_id": 146,
-    "mirabel_active_titles": 196,
-    "mirabel_unique_reviews": 196,
+    "mirabel_active_titles": 194,
+    "mirabel_unique_reviews": 194,
     "mosar_source": "XLSX Mosar",
     "mosar_ids": 193,
     "matched_ids": [
@@ -202,7 +202,7 @@
       27698
     ],
     "matched_count": 193,
-    "mirabel_without_mosar_count": 3,
+    "mirabel_without_mosar_count": 1,
     "mosar_outside_cluster_ids": [],
     "duplicate_active_title_review_ids": []
   },
@@ -14516,48 +14516,6 @@
       }
     },
     {
-      "mirabel_id": 14830,
-      "title": "Bulletin de l'APERA",
-      "subtitle": "",
-      "mirabel_title": "Bulletin de l'APERA",
-      "sigle": "APERA",
-      "issn": [
-        "2804-6919",
-        "2804-9276"
-      ],
-      "issn_details": [
-        {
-          "issn": "2804-6919",
-          "support": "papier"
-        },
-        {
-          "issn": "2804-9276",
-          "support": "electronique"
-        }
-      ],
-      "languages": [
-        "fre"
-      ],
-      "publishers": [],
-      "country": null,
-      "periodicity": null,
-      "publication_format": null,
-      "publication_fees": null,
-      "labels": [],
-      "is_diamond": false,
-      "references": {},
-      "ddh": null,
-      "themes": [
-        "Archéologie",
-        "Antiquité",
-        "Préhistoire et Protohistoire",
-        "Europe"
-      ],
-      "journal_url": "",
-      "mirabel_url": "https://reseau-mirabel.info/revue/14830",
-      "mosar": null
-    },
-    {
       "mirabel_id": 27765,
       "title": "Pratiques picturales",
       "subtitle": "",
@@ -14589,53 +14547,6 @@
       ],
       "journal_url": "",
       "mirabel_url": "https://reseau-mirabel.info/revue/27765",
-      "mosar": null
-    },
-    {
-      "mirabel_id": 1607,
-      "title": "Revue des Études Grecques",
-      "subtitle": "",
-      "mirabel_title": "Revue des Études Grecques",
-      "sigle": "REG",
-      "issn": [
-        "0035-2039",
-        "2260-8079"
-      ],
-      "issn_details": [
-        {
-          "issn": "0035-2039",
-          "support": "papier"
-        },
-        {
-          "issn": "2260-8079",
-          "support": "electronique"
-        }
-      ],
-      "languages": [
-        "fre"
-      ],
-      "publishers": [],
-      "country": null,
-      "periodicity": null,
-      "publication_format": null,
-      "publication_fees": null,
-      "labels": [],
-      "is_diamond": false,
-      "references": {
-        "Wikidata": {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q3428697"
-        }
-      },
-      "ddh": null,
-      "themes": [
-        "Études classiques",
-        "Littérature",
-        "Philologie",
-        "Antiquité"
-      ],
-      "journal_url": "",
-      "mirabel_url": "https://reseau-mirabel.info/revue/1607",
       "mosar": null
     }
   ]
