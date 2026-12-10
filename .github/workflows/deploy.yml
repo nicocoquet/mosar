@@ -70,7 +70,10 @@ jobs:
         with:
           name: Mosar-exports-complets
           path: |
-            generated/statistics-exports-report.json
+            generated/statistics-exports-report*.json
+            docs/statistiques/
+            docs/downloads/upn/
+            docs/downloads/up1/
             docs/downloads/Mosar-statistiques-*.zip
           if-no-files-found: error
 
@@ -94,6 +97,9 @@ jobs:
 
       - name: Vérifier la construction du site
         run: mkdocs build --strict
+
+      - name: Contrôler les statistiques institutionnelles FR/EN
+        run: python tests/check_statistics_scopes.py
 
       - name: Tester les fiches et facettes Revues dans Chromium
         run: python tests/check_journals_browser.py

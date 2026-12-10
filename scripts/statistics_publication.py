@@ -1,4 +1,5 @@
 from config import load_config, project_path
+from statistics_scopes import current_scope
 
 
 CONFIG = load_config()
@@ -17,13 +18,31 @@ INTRO_FILES = {
 
 DOWNLOADS = project_path(STATISTICS_PUBLICATION["downloads"])
 
+def outputs_for_scope():
+    scope = current_scope()
+    if scope is None:
+        return OUTPUTS
+    return {lang: path.parent / "statistiques" / (f"{scope}.md" if lang == "fr" else f"{scope}.en.md")
+            for lang, path in OUTPUTS.items()}
+
+
 def downloads_for(lang):
-    """Répertoire des exports statistiques selon la langue."""
+    """Répertoire isolé par périmètre et langue ; chemins généraux inchangés."""
+    scope = current_scope()
+    root = DOWNLOADS / scope if scope else DOWNLOADS
     if lang == "fr":
-        return DOWNLOADS
+        return root
     if lang == "en":
-        return DOWNLOADS / "en"
+        return root / "en"
     raise ValueError(f"Langue non prise en charge : {lang}")
+
+
+def download_prefix(lang):
+    scope = current_scope()
+    if lang not in ("fr", "en"):
+        raise ValueError(f"Langue non prise en charge : {lang}")
+    depth = 1 + (lang == "en") + (scope is not None)
+    return "../" * depth + "downloads/" + (scope + "/" if scope else "") + ("en/" if lang == "en" else "")
 
 def archive_downloads(run_id):
     """Archive exactly the exports linked from the freshly generated pages."""

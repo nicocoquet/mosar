@@ -6,6 +6,7 @@ Les tests sur valeurs attendues restent dans tests/check_fixture.py.
 """
 from statistics_data import derive, read_rows
 from statistics_project import DEFAULT_SOURCE
+from statistics_scopes import INSTITUTIONS, select_rows
 from mosar_distributors import DISTRIBUTOR_CATEGORIES, NO_DIGITAL_DISTRIBUTION, distributor_access_groups, integer_percentages
 
 
@@ -14,9 +15,8 @@ def check(condition, message):
         raise SystemExit(f"Non-régression statistiques : {message}")
 
 
-def main():
-    rows = read_rows(DEFAULT_SOURCE)
-    data = derive(rows, DEFAULT_SOURCE)
+def check_scope(rows, scope=None):
+    data = derive(select_rows(rows, DEFAULT_SOURCE, scope), DEFAULT_SOURCE)
     total = data["total"]
     check(total > 0, "corpus vide")
 
@@ -96,9 +96,15 @@ def main():
     check(sum(sum(v.values()) for v in groups.values()) == recorded - distributors[NO_DIGITAL_DISTRIBUTION], "périmètre numérique incohérent")
 
     print(
-        f"Non-régression statistiques : OK "
+        f"Non-régression statistiques{(' ' + scope) if scope else ''} : OK "
         f"({total} revues, {open_access} en accès ouvert)"
     )
+
+
+def main():
+    rows = read_rows(DEFAULT_SOURCE)
+    for scope in (None, *INSTITUTIONS):
+        check_scope(rows, scope)
 
 
 if __name__ == "__main__":
