@@ -10,7 +10,8 @@ from openpyxl.styles import Font, PatternFill
 from openpyxl.utils import get_column_letter
 
 from statistics_data import rpct
-from statistics_publication import downloads_for
+from statistics_publication import downloads_for, download_prefix
+from statistics_scopes import current_scope
 
 BLUES = ["#07558c", "#367fb8", "#67a9df", "#a7d5f5", "#8fc1e8", "#bdddf4", "#4d91c7", "#245f92"]
 OPEN = {"open": "#07558c", "restricted": "#a7d5f5"}
@@ -43,7 +44,8 @@ def icon(ext):
 
 def actions(chart_id, lang):
     """Group downloads by dataset or chart, including composite cards."""
-    base = "../downloads/" if lang == "fr" else "../../downloads/en/"
+    base = download_prefix(lang)
+    scope = current_scope()
 
     if chart_id == "annee-creation":
         groups = [
@@ -72,8 +74,9 @@ def actions(chart_id, lang):
                 "Télécharger " + label.lower() if lang == "fr"
                 else "Download " + label.lower()
             )
+            download = f'download="{scope}-{file_id}.{ext}"' if scope else "download"
             links.append(
-                f'<a class="chart-download" href="{base}{file_id}.{ext}" download '
+                f'<a class="chart-download" href="{base}{file_id}.{ext}" {download} '
                 f'aria-label="{esc(description)} ({ext.upper()})" '
                 f'title="{esc(description)} ({ext.upper()})">'
                 f'{icon(ext)}<span class="chart-download-format">{ext.upper()}</span></a>'

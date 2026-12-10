@@ -457,3 +457,7 @@ Les sessions sont conservées en mémoire : un redémarrage du service entraîne
 ## Licence et réutilisation
 
 Les conditions de licence du code, des contenus et des ressources graphiques doivent encore être précisées explicitement avant de présenter le dépôt comme un paquet réutilisable autonome. Les métadonnées provenant de services externes restent soumises aux conditions de leurs sources respectives.
+
+### Statistiques institutionnelles
+
+Le moteur génère également `statistiques/upn/` et `statistiques/up1/` (et leurs équivalents sous `en/`). La sélection se fait avant les calculs, sur les indicateurs XLSX UPN et UP1 égaux à 1, comme dans la facette Périmètre des Revues. Les appartenances ne sont pas exclusives. Les pages sont accessibles directement, sans entrée dans le menu. Les exports sont isolés dans `downloads/upn/` et `downloads/up1/`, avec leurs variantes anglaises. Le ZIP Admin conserve le corpus général. Les pages institutionnelles sont générées et non versionnées ; ne pas les éditer manuellement. Un périmètre vide ou une colonne absente provoque un échec explicite de la génération.

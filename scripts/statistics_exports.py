@@ -17,7 +17,8 @@ from playwright.sync_api import sync_playwright
 
 from mosar_dashboard import CHART_ORDER, TITLES
 from statistics_export_pilot import WIDTH, NS, compose, credit, extract_card
-from statistics_publication import OUTPUTS, downloads_for
+from statistics_publication import outputs_for_scope, downloads_for, download_prefix
+from statistics_scopes import current_scope, INSTITUTIONS
 
 CHARTS = tuple(
     item
@@ -38,7 +39,7 @@ def digest(data):
 
 
 def expected_downloads(content, lang):
-    prefix = "../downloads/" if lang == "fr" else "../../downloads/en/"
+    prefix = download_prefix(lang)
     return set(re.findall(r'href="' + re.escape(prefix) + r'([a-z0-9-]+\.(?:csv|xlsx|jpg|svg))"', content))
 
 
@@ -71,7 +72,8 @@ def static_treemap_legend(raw, lang):
 def publish_exports(report_path=None):
     if len(CHARTS) != len(set(CHARTS)):
         raise ValueError("Identifiants graphiques non uniques")
-    originals = {lang: path.read_bytes() for lang, path in OUTPUTS.items()}
+    outputs = outputs_for_scope()
+    originals = {lang: path.read_bytes() for lang, path in outputs.items()}
     tabular = {}
     report = []
     staged = []
@@ -112,6 +114,8 @@ def publish_exports(report_path=None):
                             raise ValueError("Légende HTML de treemap inattendue")
                         metadata["legends"] = static_treemap_legend(raw, lang)
                     title = original.attrib["aria-label"] if chart_id == "secteurs-revues" else TITLES[chart_id][lang]
+                    if current_scope():
+                        title += " — " + INSTITUTIONS[current_scope()]
                     svg, height = compose(page, raw, metadata, title, lang, chart_id)
                     target = folder / f"{chart_id}.svg"
                     target.write_text('<?xml version="1.0" encoding="UTF-8"?>\n' + svg, encoding="utf-8")
@@ -135,10 +139,10 @@ def publish_exports(report_path=None):
                     })
                 print(f"Exports {lang} : {len(CHARTS)} dessins contrôlés")
             browser.close()
-        if len(report) != len(CHARTS)*len(OUTPUTS):
+        if len(report) != len(CHARTS)*len(outputs):
             raise AssertionError("Export incomplet")
         for lang, initial in originals.items():
-            if OUTPUTS[lang].read_bytes() != initial:
+            if outputs[lang].read_bytes() != initial:
                 raise AssertionError(f"Page modifiée : {lang}")
         for path, checksum in tabular.items():
             if digest(path.read_bytes()) != checksum:
@@ -147,7 +151,7 @@ def publish_exports(report_path=None):
         for source, target in staged:
             target.write_bytes(source.read_bytes())
         for lang, initial in originals.items():
-            if OUTPUTS[lang].read_bytes() != initial:
+            if outputs[lang].read_bytes() != initial:
                 raise AssertionError(f"Page modifiée : {lang}")
         for path, checksum in tabular.items():
             if digest(path.read_bytes()) != checksum:

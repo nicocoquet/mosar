@@ -13,6 +13,7 @@ from statistics_data import rpct
 from mosar_distributors import DISTRIBUTOR_CATEGORIES, NO_DIGITAL_DISTRIBUTION, distributor_access_groups, integer_percentages
 from statistics_render import distributor_horizontal_svg, export_jpg_distributor_horizontal
 from statistics_publication import INTRO_FILES
+from statistics_scopes import current_scope, INSTITUTIONS
 from statistics_translations import translate_categories, translate_headers
 from statistics_render import OPEN, actions, bar_svg, export_csv, export_jpg_bar, export_jpg_pie, export_jpg_stacked, export_svg, pie_svg, pie_legend, stacked_svg, stacked_legend, structure_access_horizontal_svg, export_jpg_structure_horizontal, rights_horizontal_svg, export_jpg_rights_horizontal, rights_legend, periodicity_treemap_svg, export_jpg_periodicity_treemap, periodicity_legend, category_treemap_svg, export_jpg_category_treemap, format_horizontal_svg, export_jpg_format_horizontal, simple_category_legend, structure_type_horizontal_svg, export_jpg_structure_types, creation_years_svg, export_jpg_creation_years, creation_decades, quantile_access_svg, sector_horizontal_svg, export_jpg_sector_horizontal
 
@@ -345,6 +346,24 @@ def build(data, lang):
 
     title = PAGE_TITLES[lang]
     intro = load_intro(lang)
+    scope = current_scope()
+    if scope:
+        institution = INSTITUTIONS[scope]
+        title += f" — {institution}"
+        if lang == "fr":
+            intro = (
+                f"Cette page présente les indicateurs du recensement Mosar pour le périmètre "
+                f"**{institution}** ({total} revues). Les calculs portent uniquement sur les revues "
+                f"rattachées à cet établissement dans le recensement, y compris celles également "
+                f"rattachées à un autre établissement."
+            )
+        else:
+            intro = (
+                f"This page presents indicators from the Mosar journal survey for "
+                f"**{institution}** ({total} journals). All calculations are based exclusively "
+                f"on journals affiliated with this institution in the survey, including journals "
+                f"also affiliated with another institution."
+            )
 
     return (
         f'# {title} {{.statistics-page-title}}\n\n'

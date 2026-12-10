@@ -19,3 +19,6 @@ __pycache__/
 /docs/downloads/
 # Fichiers intermédiaires générés localement
 /generated/
+
+# Pages statistiques institutionnelles générées depuis le XLSX
+/docs/statistiques/
