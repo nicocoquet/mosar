@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-10T14:20:20+00:00",
+    "generated_at": "2026-12-10T14:48:45+00:00",
     "cluster_id": 146,
     "mirabel_active_titles": 194,
     "mirabel_unique_reviews": 194,
@@ -1538,7 +1538,6 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "MSH Mondes",
           "Université Paris Nanterre",
           "Université Paris 1 Panthéon-Sorbonne"
         ],
@@ -1989,7 +1988,6 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "MSH Mondes",
           "Université Paris Nanterre",
           "Université Paris 1 Panthéon-Sorbonne"
         ],
@@ -5809,7 +5807,6 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "MSH Mondes",
           "Université Paris Nanterre",
           "Université Paris 1 Panthéon-Sorbonne"
         ],
