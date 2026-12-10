@@ -161,7 +161,70 @@ def assert_equal(actual, expected, label):
         )
 
 
+def check_msh_column():
+    """Contrôler l'expurgation réelle puis la jointure XLSX et le périmètre."""
+    from io import BytesIO
+    from tempfile import TemporaryDirectory
+
+    from openpyxl import Workbook, load_workbook
+    from config import load_config
+    from journals_sources import MosarJournalSource, load_mosar_journals
+    from xlsx_preview import prepare_xlsx
+
+    config = load_config()
+    columns = config["columns"]
+    assert_equal(columns["msh"], "MSH Mondes", "Nouvel en-tête de référence")
+    cases = (
+        (["MSH Mondes"], [1], ["MSH Mondes", "Université Paris Nanterre"]),
+        (["MSH"], [1], ["MSH Mondes", "Université Paris Nanterre"]),
+        (["MSH", "MSH Mondes"], [1, 0], ["Université Paris Nanterre"]),
+        (["MSH", "MSH Mondes"], [0, 1], ["MSH Mondes", "Université Paris Nanterre"]),
+        ([], [], ["Université Paris Nanterre"]),
+    )
+    with TemporaryDirectory() as directory:
+        path = Path(directory) / "recensement.xlsx"
+        for msh_headers, msh_values, expected in cases:
+            headers = ["ID_Mosar", columns["mirabel_id"], columns["journal_name"],
+                       columns["upn"], columns["up1"], *msh_headers, "Contacts"]
+            workbook = Workbook()
+            workbook.active.title = config["data"]["sheet"]
+            workbook.active.append(headers)
+            workbook.active.append(["M1", 101, "Revue Alpha", 1, 0, *msh_values, "privé"])
+            workbook.active.append(["M2", 102, "Revue Bêta", 0, 1, *([0] * len(msh_headers)), "privé"])
+            stream = BytesIO()
+            workbook.save(stream)
+            workbook.close()
+            preview = prepare_xlsx(
+                stream.getvalue(),
+                sheet=config["data"]["sheet"],
+                allowed_columns=set(config["privacy"]["allowed_columns"]),
+                forbidden_columns=set(config["privacy"]["forbidden_columns"]),
+            )
+            assert_equal(preview.report["unknown_columns_removed"], [], "En-têtes MSH autorisés")
+            assert_equal(preview.report["private_columns_removed"], ["Contacts"], "Expurgation inchangée")
+            path.write_bytes(preview.content)
+            with_header = load_workbook(path, read_only=True)
+            try:
+                assert_equal(list(next(with_header.active.values)), headers[:-1], "Colonnes conservées")
+            finally:
+                with_header.close()
+            data, label = load_mosar_journals(MosarJournalSource(
+                xlsx=path, sheet=config["data"]["sheet"], columns=columns,
+                project_name="Mosar", fallback_enabled=False,
+                fallback=Path(directory) / "unused.csv",
+            ))
+            records, _ = build_journals_dataset(
+                TITLES[:2], THEMES_BY_JOURNAL, data, cluster_id=15,
+                mosar_source=label, generated_at=GENERATED_AT,
+            )
+            by_id = {record["mirabel_id"]: record for record in records}
+            assert_equal(by_id[101]["mosar"]["perimetre"], expected, f"Périmètre {msh_headers}")
+            assert_equal(by_id[102]["mosar"]["perimetre"], ["Université Paris 1 Panthéon-Sorbonne"], "Autre périmètre inchangé")
+    print("Colonnes MSH / MSH Mondes : 5 scénarios XLSX validés.")
+
+
 def main():
+    check_msh_column()
     records, report = build_journals_dataset(
         TITLES,
         THEMES_BY_JOURNAL,
