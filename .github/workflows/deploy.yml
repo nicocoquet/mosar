@@ -18,7 +18,7 @@ concurrency:
 
 jobs:
   deploy:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
 
     steps:
       - name: Récupérer le dépôt
@@ -36,7 +36,18 @@ jobs:
         run: python -m pip install -r requirements.txt
 
       - name: Installer Chromium pour les exports graphiques
-        run: python -m playwright install --with-deps chromium
+        run: |
+          for attempt in 1 2 3; do
+            if python -m playwright install --with-deps chromium; then
+              exit 0
+            fi
+            if [ "$attempt" -eq 3 ]; then
+              echo "::error::Installation de Chromium impossible après trois tentatives. Relancer le workflow sur une nouvelle machine si le problème persiste."
+              exit 1
+            fi
+            echo "::warning::Échec de l'installation de Chromium (tentative $attempt/3). Nouvelle tentative dans 15 secondes."
+            sleep 15
+          done
 
       - name: Vérifier que le XLSX est expurgé
         run: python scripts/sanitize_xlsx.py --check
