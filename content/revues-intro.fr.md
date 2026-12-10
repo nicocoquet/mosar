@@ -1,6 +1,6 @@
 Sont présentées ici les revues recensées dans le cadre du projet **Mosar**.
 
-Ce recensement s’appuie sur les données de **Mir@bel**, référentiel partagé auquel Mosar contribue par l’ajout de revues et la complétion ou la correction de métadonnées. Ces informations sont ensuite récupérées et croisées avec les données analytiques propres au projet Mosar. L’explorateur permet de filtrer les revues en croisant leurs caractéristiques scientifiques, éditoriales et de diffusion.
+Le recensement Mosar définit le corpus présenté. Les données analytiques sont enrichies, lorsque l’alignement est disponible, par les métadonnées de **Mir@bel**, référentiel partagé auquel Mosar contribue par l’ajout de revues et la complétion ou la correction de métadonnées. Les revues non encore alignées restent consultables à partir des données du recensement. L’explorateur permet de filtrer les revues en croisant leurs caractéristiques scientifiques, éditoriales et de diffusion.
 
 ### Les niveaux de proximité
 

@@ -84,6 +84,7 @@ def validate_sanitized(path: Path):
 
         id_column = require_id_column(headers)
 
+        seen_ids = set()
         for row_number, row in enumerate(
             ws.iter_rows(min_row=2),
             start=2
@@ -96,6 +97,10 @@ def validate_sanitized(path: Path):
                     f"à la ligne {row_number}."
                 )
 
+            key = str(identifier).strip()
+            if key in seen_ids:
+                raise SystemExit(f"ID_Mosar dupliqué ligne {row_number}.")
+            seen_ids.add(key)
             for cell in row:
                 if cell.data_type == "f":
                     raise SystemExit(

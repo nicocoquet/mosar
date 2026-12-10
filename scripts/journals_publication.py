@@ -165,7 +165,7 @@ hide:
       <span>{cluster_link_label}</span>
       <img src="{assets_prefix}logos/logo_mirabel.png" alt="Mir@bel">
     </a>
-    <p class="revues-updated"><span class="revues-updated-label">{labels["updated"]}{colon_space}:</span><span class="revues-updated-value"><strong>{refresh_date}</strong> (API Mir@bel)</span></p>
+    <p class="revues-updated"><span class="revues-updated-label">{labels["updated"]}{colon_space}:</span><span class="revues-updated-value"><strong>{refresh_date}</strong> (Mosar / Mir@bel)</span></p>
   </aside>
 </div>
 

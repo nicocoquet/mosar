@@ -24,7 +24,7 @@ Le recensement des revues reste un tableur XLSX, format adapté au travail quoti
 Mosar participe à l'enrichissement de Mir@bel en y ajoutant des revues et en complétant ou corrigeant leurs métadonnées. Le projet réutilise ensuite ces informations par API pour alimenter ses propres outils. Ce circuit favorise la mutualisation, la qualité et la pérennité des données descriptives, tout en préservant l'autonomie du recensement analytique Mosar.
 
 **Fonder les rapprochements sur des identifiants**
-L’ID numérique Mir@bel constitue la clé de jointure entre le recensement Mosar et les métadonnées récupérées par API.
+`ID_Mosar` est l’identifiant interne unique et stable de chaque revue. L’ID numérique Mir@bel est une clé de jointure externe facultative, non une condition de publication.
 
 **Séparer données, règles métier et publication**
 Les règles d’analyse et de normalisation sont portées par des scripts Python ; les contenus éditoriaux rédigés en Markdown sont séparés des fichiers générés ; MkDocs et Material for MkDocs interviennent dans la couche finale de publication.
@@ -119,7 +119,7 @@ Ces contributions bénéficient ainsi au réseau Mir@bel et à ses autres utilis
 
 **Réutilisation des données Mir@bel**
 
-En retour, Mosar récupère automatiquement, par l'API de Mir@bel, les métadonnées des revues appartenant à la **grappe n° 146 « Mosar »**, qui définit le périmètre de référence du projet.
+En retour, Mosar récupère automatiquement, par l'API de Mir@bel, les métadonnées des revues appartenant à la **grappe n° 146 « Mosar »**, qui fournit les métadonnées documentaires des revues alignées. Le périmètre publié est défini par le XLSX Mosar.
 
 Les données récupérées sont rapprochées de celles du recensement XLSX Mosar à partir de l'identifiant Mir@bel de chaque revue.
 
@@ -208,7 +208,7 @@ docs/revues.md
 docs/revues.en.md
 ```
 
-Le rapport de jointure permet de contrôler les identifiants communs aux deux sources, les revues présentes dans une seule source et les éventuels doublons de titres actifs renvoyés par Mir@bel.
+La jointure gauche conserve chaque revue du XLSX, même sans identifiant Mir@bel ou avec un identifiant hors grappe. Le rapport distingue ces situations, les revues uniquement présentes dans Mir@bel (non publiées), les alignements multiples et les doublons de titres actifs. Le fallback CSV historique est désactivé ; sa réactivation nécessiterait des identifiants `mosar_id` explicites et un corpus conforme au XLSX.
 
 L’interface de consultation est exécutée dans le navigateur. Elle repose principalement sur :
 
