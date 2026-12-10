@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-10T14:48:45+00:00",
+    "generated_at": "2026-12-10T15:21:00+00:00",
     "cluster_id": 146,
     "mirabel_active_titles": 194,
     "mirabel_unique_reviews": 194,
@@ -5807,8 +5807,7 @@
         "issn_print_present": true,
         "issn_electronic_present": true,
         "perimetre": [
-          "Université Paris Nanterre",
-          "Université Paris 1 Panthéon-Sorbonne"
+          "Université Paris Nanterre"
         ],
         "laboratoires": [],
         "associations": [],
@@ -10577,8 +10576,8 @@
       "mosar": {
         "proximity_level": "4",
         "open_access": "Accès ouvert",
-        "discipline": "",
-        "editorial_structure": "",
+        "discipline": "Études des aires culturelles",
+        "editorial_structure": "organisme de recherche public",
         "licence": "CC BY-NC-ND 4.0",
         "licence_mentioned": "oui",
         "issn_print_present": false,
@@ -10594,8 +10593,8 @@
         "diffuseurs_numeriques": [
           "OpenEdition Journals"
         ],
-        "discipline_normalized": null,
-        "editorial_structure_normalized": null,
+        "discipline_normalized": "Études des aires culturelles",
+        "editorial_structure_normalized": "Organisme de recherche public",
         "licence_normalized": "Licence Creative Commons"
       }
     },
@@ -10668,8 +10667,8 @@
       "mosar": {
         "proximity_level": "4",
         "open_access": "Accès ouvert",
-        "discipline": "",
-        "editorial_structure": "",
+        "discipline": "Littérature",
+        "editorial_structure": "organisme de recherche public",
         "licence": "CC BY-NC 4.0",
         "licence_mentioned": "oui",
         "issn_print_present": true,
@@ -10684,8 +10683,8 @@
         "diffuseurs_numeriques": [
           "OpenEdition Journals"
         ],
-        "discipline_normalized": null,
-        "editorial_structure_normalized": null,
+        "discipline_normalized": "Littérature",
+        "editorial_structure_normalized": "Organisme de recherche public",
         "licence_normalized": "Licence Creative Commons"
       }
     },
